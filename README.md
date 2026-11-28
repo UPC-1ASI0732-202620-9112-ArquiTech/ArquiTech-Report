@@ -8352,7 +8352,7 @@ En el Frontend Web, el commit inicial de CI fue [`851a4bb`](https://github.com/U
 
 Los merges verificados de los otros productos corresponden a [`19980dee`](https://github.com/UPC-1ASI0732-202620-9112-ArquiTech/Arquitech-Backend/commit/19980dee0f4945aa76bd1744529d954e7fc7fc68) para Backend, [`3ceed28a`](https://github.com/UPC-1ASI0732-202620-9112-ArquiTech/ArquiTech-FrontendMobile/commit/3ceed28af4bd426dbd97f6e23e42977ae25c8770) para Frontend Mobile y [`844f69d4`](https://github.com/UPC-1ASI0732-202620-9112-ArquiTech/ArquiTech-LandingPage/commit/844f69d40779e3dfa49805f2710cc79a215855c9) para Landing Page. En cada caso, el evento `push` generado por el merge volvió a ejecutar el workflow sobre `main` con resultado exitoso.
 
-El build móvil valida que el APK de depuración puede compilarse automáticamente. El workflow no utiliza `actions/upload-artifact` ni otro paso equivalente; por ello, el APK no se publica como artifact persistente de GitHub Actions y esta validación no constituye Continuous Deployment hacia una tienda.
+En la línea base, el build móvil validaba que el APK de depuración podía compilarse automáticamente sin conservarlo como artefacto. En TB2 se incorporó `actions/upload-artifact` para conservar el APK durante 14 días, según la sección 7.2; esto no constituye Continuous Deployment hacia una tienda.
 
 **Actualización TB2: ejecución y trazabilidad de CI (28/11/2026).**
 
@@ -8390,10 +8390,28 @@ El flujo implementado en CI es: checkout → preparación del entorno → contro
 
 Los cuatro paquetes anteriores se verificaron mediante el registro de artefactos de las ejecuciones del PR; su tamaño corresponde al archivo conservado por GitHub, no necesariamente al tamaño sin compresión. Los cuatro workflows independientes de calidad y seguridad también finalizaron exitosamente. La configuración de conservación se encuentra integrada en los cuatro archivos `ci.yml` de main.
 
-**Evidencia de ejecución posterior a la integración.** La Landing Page registró CI 58, Success, commit `e98f2b3`, duración de 39 segundos y un artefacto de 5,88 MB según la interfaz de GitHub. Las ejecuciones posteriores al merge de calidad y seguridad de Web (19), Mobile (7) y Backend (17) también muestran Success, pero sus informes de auditoría no constituyen paquetes de compilación. Los registros de los PR enlazados en la tabla acreditan la generación de los cuatro paquetes; no se atribuye a las ejecuciones de CI sobre main de Web, Mobile y Backend una comprobación visual que no se ha efectuado.
+**Evidencias de ejecución posteriores a la integración (TB2).** Las cuatro capturas de GitHub Actions del 28/11/2026 muestran ejecuciones de `ci.yml` disparadas por push a `main`, con estado Success y un artefacto de compilación por producto. Los tamaños de la tabla se transcriben tal como aparecen en la interfaz de GitHub y corresponden a estas ejecuciones, no a las ejecuciones de PR de la tabla anterior.
+
+| Producto | CI en main | Commit | Duración total | Artefacto | Tamaño mostrado | Estado |
+| --- | --- | --- | --- | --- | --- | --- |
+| Landing Page | [CI 58](https://github.com/educmz/ArquiTech-LandingPage/actions/workflows/ci.yml) | `e98f2b3` | 39 s | build estático | 5,88 MB | Success |
+| Frontend Web | [CI 98](https://github.com/educmz/ArquiTech-FrontendWeb/actions/workflows/ci.yml) | `fad5f76` | 1 min | build Angular | 1,9 MB | Success |
+| Frontend Mobile | [CI 90](https://github.com/educmz/ArquiTech-FrontendMobile/actions/workflows/ci.yml) | `03e35ca` | 5 min 20 s | APK de depuración | 84,7 MB | Success |
+| Backend | [CI 24](https://github.com/educmz/Arquitech-Backend/actions/workflows/ci.yml) | `f59de5a` | 40 s | JAR | 67,4 MB | Success |
 
 <p align="center"><img src="assets/chapter-7/continuous-delivery/tb2-continuous-delivery-landing.png" alt="CI 58 de Landing Page sobre main con estado Success y un artefacto de compilación" width="850"></p>
-<p align="center"><em>Entrega continua de Landing Page después de integrar el PR 17: CI 58, commit e98f2b3, compilación exitosa y un artefacto conservado. Fuente: GitHub Actions, 28/11/2026.</em></p>
+<p align="center"><em>Entrega continua de Landing Page después de integrar el PR 17: CI 58, commit e98f2b3, build estático conservado y estado Success. Fuente: GitHub Actions, 28/11/2026.</em></p>
+
+<p align="center"><img src="assets/chapter-7/continuous-delivery/tb2-continuous-delivery-web.png" alt="CI 98 de Frontend Web sobre main con estado Success y un artefacto de compilación" width="850"></p>
+<p align="center"><em>Entrega continua de Frontend Web después de integrar el PR 15: CI 98, commit fad5f76, build Angular conservado y estado Success. Fuente: GitHub Actions, 28/11/2026.</em></p>
+
+<p align="center"><img src="assets/chapter-7/continuous-delivery/tb2-continuous-delivery-mobile.png" alt="CI 90 de Frontend Mobile sobre main con estado Success y un artefacto de compilación" width="850"></p>
+<p align="center"><em>Entrega continua de Frontend Mobile después de integrar el PR 13: CI 90, commit 03e35ca, APK de depuración conservado y estado Success. Fuente: GitHub Actions, 28/11/2026.</em></p>
+
+<p align="center"><img src="assets/chapter-7/continuous-delivery/tb2-continuous-delivery-backend.png" alt="CI 24 de Backend sobre main con estado Success y un artefacto de compilación" width="850"></p>
+<p align="center"><em>Entrega continua de Backend después de integrar el PR 16: CI 24, commit f59de5a, JAR conservado y estado Success. Fuente: GitHub Actions, 28/11/2026.</em></p>
+
+Los cuatro pipelines de compilación y conservación finalizaron satisfactoriamente. Las advertencias sobre el runtime Node.js de las acciones y, en Mobile y Backend, sobre la obsolescencia de setup-java v4, no bloquearon las ejecuciones; su actualización se identifica como mantenimiento técnico. El job Playwright E2E de Mobile aparece omitido y no se contabiliza como prueba ejecutada. Los workflows independientes de calidad y seguridad de Web (19), Mobile (7) y Backend (17) también registraron Success después del merge, pero sus informes de auditoría no son paquetes de compilación.
 
 **Entornos de validación y límites.** El Frontend Web tiene evidencia histórica de un Preview Deployment en Cloudflare vinculado al [PR 3](https://github.com/UPC-1ASI0732-202620-9112-ArquiTech/ArquiTech-FrontendWeb/pull/3), con [CI exitoso](https://github.com/UPC-1ASI0732-202620-9112-ArquiTech/ArquiTech-FrontendWeb/actions/runs/37579110367) y [Workers Build exitoso](https://github.com/UPC-1ASI0732-202620-9112-ArquiTech/ArquiTech-FrontendWeb/runs/112654763477). Ambos procesos se disparan independientemente; un preview de frontend no demuestra aislamiento de los datos del Backend. El Backend utiliza pruebas automatizadas en CI, pero no se acredita un servicio de staging independiente en Railway. Mobile dispone de un APK de depuración recuperable y de evidencia histórica de distribución mediante Firebase App Distribution en el capítulo V; no se acredita que este nuevo workflow distribuya automáticamente el APK a Firebase. Playwright Mobile sigue omitido por requerir un Backend de pruebas aislado. La Landing Page conserva su build estático sin que la conservación implique publicar automáticamente en GitHub Pages. Estas distinciones permiten reconocer el alcance real de Continuous Delivery sin confundirlo con Continuous Deployment.
 
