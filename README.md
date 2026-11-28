@@ -10827,9 +10827,9 @@ El caso de referencia favorable de EC05 no anula los errores detectados al busca
 
 | Hipótesis | Implicación de la revisión técnica de TB2 para el próximo ensayo |
 | --- | --- |
-| H01–H02 | Las validaciones de cantidad y las restricciones de asistencia están cubiertas por pruebas de interfaz y API. Debe medirse la primera operación o jornada humana conforme a su unidad, junto con el reproceso. |
+| H01–H02 | Las validaciones de cantidad y las restricciones de asistencia están cubiertas por pruebas de interfaz y API. En EC01 se debe medir el acierto al primer intento de cada operación. En EC02 se debe medir la completitud por jornada. Ambos ensayos registran el reproceso. |
 | H03–H04 | Las vistas de prioridades y seguimiento permiten preparar casos comparables. Se requiere medir respuestas, tiempos y ayuda con los perfiles previstos. |
-| H05 | La normalización de etiquetas y la exposición de campos reducen ambigüedades de presentación. Q13 sigue abierta hasta comprobar el reconocimiento del último uso frente a la última entrada. |
+| H05 | La vista mejorada normaliza las etiquetas de entrada y salida y muestra los campos de trazabilidad. Q13 sigue abierta hasta comprobar el reconocimiento del último uso frente a la última entrada. |
 | H06 | La verificación de reportes y PDF respalda la presentación del resultado. La nueva comparación debe impedir que la condición manual use el consolidado y medir elaboración real, completitud y F02. |
 | H07 | La interfaz muestra y traduce alertas críticas. Sigue pendiente demostrar detección oportuna sin una recarga impuesta y recoger la bitácora longitudinal y F01. |
 | H08 | El contrato posterior permite reconocer reintentos por `clientRequestId` y devolver conflicto si cambia el contenido. El lote histórico corresponde a la versión anterior. Hace falta verificar la integración con la versión distribuida de Android y un API compatible, y ejecutar el ensayo con supervisores después de Q11. |
@@ -10855,7 +10855,7 @@ El caso de referencia favorable de EC05 no anula los errores detectados al busca
 
 <p align="justify">
 
-La matriz de 8.3.4.2 permite registrar por separado la comprobación técnica y la nueva evidencia por participante, incidencia, registro o visita. F01–F03 permanecen sin estimación. No se reconocieron nuevas mediciones humanas que modifiquen las decisiones del análisis original.
+La matriz de 8.3.4.2 permite registrar por separado la comprobación técnica y la nueva evidencia por participante, incidencia, registro o visita. F01–F03 permanecen sin estimación. La revisión local no identificó nuevas mediciones humanas que modifiquen las decisiones del análisis original.
 
 </p>
 
