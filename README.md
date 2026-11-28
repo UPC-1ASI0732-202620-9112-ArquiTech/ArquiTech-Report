@@ -435,6 +435,7 @@ _Commits realizados durante la entrega AV2_
     - [8.3.3.6. Team Collaboration Insights](#8336-team-collaboration-insights)
   - [8.3.4. To-Be Validation Interviews](#834-to-be-validation-interviews)
     - [8.3.4.1. Diseño de Entrevistas](#8341-diseño-de-entrevistas)
+    - [8.3.4.2. Registro de Entrevistas](#8342-registro-de-entrevistas)
 - [8.4. Experiment Aftermath & Analysis](#84-experiment-aftermath--analysis)
   - [8.4.1. Analysis and Interpretation of Results](#841-analysis-and-interpretation-of-results)
     - [8.4.1.1. Fuentes, unidades y procedimiento de análisis](#8411-fuentes-unidades-y-procedimiento-de-análisis)
@@ -10712,6 +10713,32 @@ Las sesiones de inventario, asistencia y tareas se pueden agrupar si se mantiene
 <p align="justify">
 
 Q11 recoge ejemplos recientes de trabajo en campo y oficina antes de EC08. Q12 explora funciones necesarias, alternativas, presupuesto y proceso de compra. La disposición declarada de pago se registra como evidencia cualitativa. Los [guiones para supervisores](docs/validation/to-be-validation-interviews-supervisors.md) y [contratantes](docs/validation/to-be-validation-interviews-contractors.md) especifican tareas, preguntas, controles de versión y evidencia por experimento.
+
+</p>
+</div>
+
+#### 8.3.4.2. Registro de Entrevistas
+
+<div style="text-align: justify;">
+<p align="justify">
+
+La evidencia disponible para EC01–EC10 corresponde a recorridos automatizados o asistidos por inteligencia artificial, ensayos con datos de prueba, un emulador Android y registros funcionales de la Landing Page. Se conserva en 8.3.3 y se interpreta en 8.4.1. La entrevista AV2 de 6.3.2 aporta evidencia de uso general. Al cierre de esta actualización no se identificaron entrevistas humanas To-Be con asignación y mediciones de las condiciones del capítulo VIII.
+
+</p>
+</div>
+
+| Bloque | Evidencia disponible | Evidencia pendiente |
+| --- | --- | --- |
+| EC01–EC06 | Recorridos de laboratorio Web, datos simulados y comprobaciones de interfaz y API. | Sesiones comparables por rol, casos correctos, tiempos, ayuda, errores, reintentos, reportes y costos conforme a la escala de cada tarjeta. |
+| EC07 | Registro del ensayo técnico con incidencias simuladas y evidencia de la interfaz de alertas. | Piloto de dos semanas, bitácora de eventos, confirmación de detección y costo de seguimiento. |
+| EC08 y Q11 | Ensayo técnico Android, conciliación del lote y pruebas del contrato idempotente. | Entrevistas sobre contexto de conectividad, validación del entorno y ensayo con supervisores y costos de reproceso. |
+| EC09 | Recorridos técnicos y evidencia de la guía por rol. | Sesiones con usuarios nuevos, asignación independiente, registro de autonomía, asistencia y capacitación. |
+| EC10 y Q12 | Evidencia de variantes, continuidad del formulario e intención local de contacto. | Visitas únicas, solicitudes realmente recibidas y calificadas, gasto y entrevistas exploratorias con decisores. |
+
+<div style="text-align: justify;">
+<p align="justify">
+
+Después de cada sesión se completa la [ficha de validación To-Be](docs/validation/to-be-validation-record-template.md) con código, segmento, asignación, versión, tiempos, errores, ayuda, resultado, métricas, limitaciones y referencias autorizadas a video y capturas. Los datos de seguimiento, conciliación o adquisición se anexan con su unidad de análisis. El [registro de evidencias pendientes](docs/validation/pending-validation-evidence.md) indica las comprobaciones necesarias antes de consolidar cada bloque.
 
 </p>
 </div>
