@@ -7000,7 +7000,7 @@ El entrevistador se presenta, explica que la sesión forma parte de un trabajo a
 | #   | Escenario que se lee al participante                                                                                                                  | User flow                      |
 | --- | ----------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------ |
 | W1  | "Inicie sesión con la cuenta de supervisor que le entregamos y entre a la obra asignada."                                                             | Acceso y selección de proyecto |
-| W2  | "Llegó una compra de 200 bolsas de cemento. Registre el material en el inventario de la obra."                                                        | UF1: Materiales                |
+| W2  | "Llegó una compra de 200 bolsas de cemento. Identifique si corresponde dar de alta un material nuevo o registrar una entrada sobre el material existente, según el escenario de la sesión."                                                        | UF1: Materiales                |
 | W3  | "Hoy se usaron 30 varillas de fierro corrugado. Registre esa salida e identifique qué materiales están por debajo del stock mínimo."                  | UF1: Materiales                |
 | W4  | "Registre la asistencia de hoy de los trabajadores y revise quién llegó tarde ayer."                                                                  | UF2: Trabajadores y asistencia |
 | W5  | "Asigne a un trabajador la tarea 'Encofrado de columnas del piso 4' con fecha límite el viernes, y luego marque como completada una tarea pendiente." | UF2: Trabajadores y tareas     |
@@ -7044,8 +7044,8 @@ El entrevistador se presenta, explica que la sesión forma parte de un trabajo a
 | W2  | "Quiere saber qué maquinaria tiene asignada la obra y si alguna está en mantenimiento."                         | UF5: Maquinaria                   |
 | W3  | "Revise cuánto cemento se ha usado en la obra y si algún material está por agotarse."                           | UF6: Consumo de materiales        |
 | W4  | "Averigüe si hay incidencias pendientes que puedan retrasar la obra."                                           | UF4: Estado de la obra            |
-| W5  | "Revise el reporte de esta semana y descárguelo en PDF para compartirlo con su socio."                          | UF6: Reportes de avance           |
-| W6  | "Intente registrar un material nuevo en la obra."                                                               | Permisos de solo lectura          |
+| W5  | "Revise el reporte de esta semana e indique qué información compartiría con su socio."                          | UF6: Reportes de avance           |
+| W6  | "Indique qué acciones cree que puede realizar desde su cuenta al consultar los materiales de la obra."                                                               | Permisos de solo lectura          |
 
 **Aplicación móvil**
 
@@ -7069,6 +7069,32 @@ El entrevistador se presenta, explica que la sesión forma parte de un trabajo a
 <p align="justify">
 
 El entrevistador agradece la participación, pregunta si hay algún comentario adicional sobre la experiencia y confirma que la grabación se usará solo con fines académicos. Después de cada sesión, el equipo consolida en una hoja de registro los indicadores de cada tarea y los comentarios del participante, que sirven como insumo para el resumen de la sección 6.3.2 y para la evaluación según heurísticas de la sección 6.3.3.
+
+</p>
+
+#### Aplicación del diseño en la entrega TB2
+
+<p align="justify">
+
+La validación general conserva la selección de 3 a 5 participantes por segmento, las sesiones de 30 a 40 minutos y el protocolo think-aloud. El objetivo es comprobar si cada segmento entiende la propuesta de valor e identifica y completa sus tareas habituales. Se documentan las barreras de comprensión, navegación y uso. Las comparaciones de condiciones y los umbrales de EC01–EC10 se aplican conforme al diseño de la sección [8.3.4.1](#8341-diseño-de-entrevistas).
+
+</p>
+
+| Producto | Supervisor de obra | Contratante de empresa privada | Comprobación |
+| --- | --- | --- | --- |
+| Landing Page | Explicar la propuesta, ubicar los beneficios de control de obra y entrar a la aplicación. | Explicar qué información podría consultar y ubicar el plan, el contacto y el acceso Web. | Registrar idioma inicial, ruta o variante visible, comprensión y destino de la llamada a la acción. Si aparece el formulario de demostración, detener la tarea antes de abrir o enviar el correo. |
+| Frontend Web Application | Abrir una obra propia, registrar una entrada sobre un material existente, registrar la asistencia, reportar una incidencia y descargar el PDF semanal. Como complemento, registrar un uso de material o actualizar una tarea. | Abrir una obra asignada y consultar avance, maquinaria, consumo, incidencias y el reporte semanal. El observador verifica los controles disponibles para el rol. | Comparar el resultado con los datos precargados. El alta de un material y la entrada a inventario se evalúan como operaciones distintas. Se registra la vista Web utilizada. |
+| Aplicación móvil | Consultar stock, personal o incidencias de la obra desde Android. | Consultar avance y estado de la maquinaria de una obra asignada. | Verificar previamente la instalación y registrar versión, dispositivo y conectividad. La consulta general se realiza con red. El ensayo controlado de registro offline se documenta en EC08. |
+
+<p align="justify">
+
+Antes de cada sesión se verifican las cuentas de prueba, la versión accesible de cada producto y el entorno de datos ficticios. El moderador solicita el consentimiento antes de grabar y pausa la captura mientras se ingresan credenciales. El observador cronometra desde el final de la lectura del escenario hasta el logro, el abandono o el cierre de la tarea. Registra los errores y las solicitudes de ayuda por separado de las pistas otorgadas, y clasifica el resultado como completado sin ayuda, completado con ayuda o incompleto. Registra los bloqueos técnicos y las tareas omitidas por separado, junto con la facilidad percibida de 1 a 7 y las observaciones del cierre.
+
+</p>
+
+<p align="justify">
+
+Los guiones de [Supervisores de obra](docs/validation/validation-interviews-supervisors.md) y [Contratantes de empresas privadas](docs/validation/validation-interviews-contractors.md) contienen las instrucciones textuales, los datos de prueba y las comprobaciones de TB2. El formato aplicado en AV2 se conserva como referencia de la sesión ya realizada.
 
 </p>
 
