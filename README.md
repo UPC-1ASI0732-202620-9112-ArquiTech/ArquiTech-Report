@@ -73,6 +73,8 @@ Quispe Barzola, Fabricio Fabian - U202320442
 
 | 4.2 | 28/11/2026 | Espino Rossi, Victor Manuel | <span style="display:block; text-align:justify;">Ajuste de la carátula a los campos del enunciado (universidad, código y nombre completo del curso), incorporación del URL del repositorio en el Project Report Collaboration Insights y corrección de la entrada Conclusiones en la tabla de contenido.</span> |
 
+| 4.3 | 28/11/2026 | Quispe Barzola, Fabricio Fabian | <span style="display:block; text-align:justify;">Consolidación documental de la entrega TB2 (Integrante 3): planificación y registros de entrevistas en 6.3.1 a 6.3.3, validación móvil complementaria de S01, recorridos cualitativos To-Be y trazabilidad en 8.3.4 y 8.4.1, y preparación de About-the-Product Intro Video y Video App Validation.</span> |
+
 # Project Report Collaboration Insights
 
 <p align="justify">
@@ -7109,18 +7111,32 @@ Para la comprobación de los resultados se fijan saldos iniciales, estados de as
 
 <p align="justify">
 
-La planificación comprende cinco entrevistas adicionales con participantes varones, dos del segmento de supervisores de obra y tres del segmento de contratantes de empresas privadas. Si se ejecutan y documentan las cinco sesiones, se alcanzarán tres participantes registrados por segmento, dentro del rango de 3 a 5 establecido en el Project Statement. La cobertura en Android se registra por separado, ya que S01 solo participó en la validación de Landing Page y Web.
+La planificación comprende cinco entrevistas adicionales con participantes varones, dos del segmento de supervisores de obra y tres del segmento de contratantes de empresas privadas. Si se ejecutan y documentan las cinco sesiones, se alcanzarán tres participantes registrados por segmento, dentro del rango de 3 a 5 establecido en el Project Statement. La cobertura en Android se registra por separado e incluye una sesión complementaria con S01, cuya validación de Landing Page y Web se realizó en AV2.
 
 </p>
 
 | Código | Segmento objetivo | Enfoque de validación | Productos evaluados o previstos | Funcionalidades principales | Estado de ejecución |
 | --- | --- | --- | --- | --- | --- |
-| S01 (Oscar Vara) | Supervisores de obra | Validación general de AV2 | Landing Page y Frontend Web Application | Propuesta de valor, acceso, compra de cemento, incidencias y reporte semanal. | Realizada y registrada (AV2) |
+| S01 (Oscar Vara) | Supervisores de obra | Validación general de AV2 y validación móvil complementaria | Landing Page y Frontend Web Application (AV2). Frontend Mobile Application (TB2). | En AV2, propuesta de valor, acceso, compra de cemento, incidencias y reporte semanal. En Android, stock, trabajadores, asistencia e incidencias. | AV2 realizada y registrada. Sesión móvil pendiente de ejecución. |
 | S02 | Supervisores de obra | Materiales, incidencias y reportes | Landing Page, Frontend Web Application y Frontend Mobile Application | Entrada de material existente, saldo, falla de maquinaria, PDF semanal, stock e incidencias en Android y preguntas de conectividad. | Pendiente de ejecución |
 | S03 | Supervisores de obra | Trabajadores, asistencia, tareas prioritarias y conectividad | Landing Page, Frontend Web Application y Frontend Mobile Application | Asistencia e historial, asignación y prioridad de tareas, incidencias, reporte y consultas de personal en Android. | Pendiente de ejecución |
 | C01 | Contratantes de empresas privadas | Seguimiento del avance y transparencia | Landing Page, Frontend Web Application y Frontend Mobile Application | Estado y avance de obra, maquinaria en mantenimiento, incidencias, PDF semanal y seguimiento en Android. | Pendiente de ejecución |
 | C02 | Contratantes de empresas privadas | Materiales, trazabilidad y confiabilidad de los reportes | Landing Page, Frontend Web Application y Frontend Mobile Application | Consumo, historial, responsable y fecha cuando estén visibles, permisos, incidencias, PDF Web y consulta del reporte en Android. | Pendiente de ejecución |
 | C03 | Contratantes de empresas privadas | Facilidad de uso, propuesta de valor e intención de contratación | Landing Page, Frontend Web Application y Frontend Mobile Application | Plan y solicitud de demostración, navegación por obra, maquinaria, materiales, incidencias, PDF Web y seguimiento en Android. | Pendiente de ejecución |
+
+**Validación móvil complementaria de S01**
+
+<p align="justify">
+
+La sesión complementaria de Oscar Vara tendrá una duración estimada de 5 a 10 minutos. Tras ingresar a ArquiTech desde Android y seleccionar la obra asignada, el supervisor consultará el stock de arena gruesa (M1), la información de los trabajadores y sus registros de asistencia (M2), y las incidencias pendientes para identificar cuál requiere mayor atención (M3). Se mantendrá el protocolo Think-Aloud y se registrarán el resultado por tarea, el tiempo, los errores, las solicitudes de ayuda, la facilidad percibida (SEQ), las observaciones y la recomendación.
+
+</p>
+
+<p align="justify">
+
+En el cierre se preguntará «¿Qué diferencias encontró respecto a la aplicación web que usó en AV2?», «¿En qué actividad de supervisión le resultaría útil usar Android?» y «¿Qué dificultad encontró y qué mejoraría?». La sesión conservará el código S01 y aportará evidencia complementaria del mismo participante.
+
+</p>
 
 #### Formato aplicado en la entrega AV2
 
@@ -7221,6 +7237,57 @@ En el cierre indicó que no encontró dificultades, pero recomendó incorporar u
 | Solicitudes de ayuda                   | 1 (repetición del escenario W6)                       |
 | Probabilidad de recomendación (1 a 10) | 10                                                    |
 
+##### Validación móvil complementaria de S01
+
+**Datos del entrevistado**
+
+- **Código del participante:** S01
+- **Nombres y apellidos:** Oscar Vara
+- **Segmento objetivo:** Supervisor de obra
+- **Entrevistador previsto:** Fabricio Fabian Quispe Barzola
+- **Producto previsto:** Frontend Mobile Application (Android)
+- **Fecha de la sesión complementaria:** Pendiente
+- **Timing de inicio:** Pendiente
+- **Duración:** Pendiente
+- **Video:** Pendiente
+- **Estado:** Pendiente de ejecución
+
+**Objetivo y alcance de la sesión**
+
+<p align="justify">
+
+La sesión complementará las observaciones de AV2 con la consulta de información en Android desde una cuenta de Supervisor. Se comparará la facilidad para localizar el stock, la asistencia y las incidencias con la experiencia web anterior y se explorará la utilidad del acceso móvil durante la supervisión de obras.
+
+</p>
+
+**Resumen de la sesión**
+
+<p align="justify">
+
+Pendiente de completar después de la sesión.
+
+</p>
+
+**Resultados por tarea**
+
+| #   | Tarea                                                                             | Inicio en video | Resultado | Tiempo aprox. | Facilidad (SEQ) | Errores   | Solicitudes de ayuda | Observaciones |
+| --- | --------------------------------------------------------------------------------- | :-------------: | --------- | :-----------: | :-------------: | :-------: | :------------------: | ------------- |
+| M1  | Consultar el stock de arena gruesa.                                               |    Pendiente    | Pendiente |   Pendiente   |    Pendiente    | Pendiente |      Pendiente       | Pendiente     |
+| M2  | Consultar los trabajadores y sus registros de asistencia.                         |    Pendiente    | Pendiente |   Pendiente   |    Pendiente    | Pendiente |      Pendiente       | Pendiente     |
+| M3  | Consultar las incidencias pendientes e identificar la que requiere mayor atención. |    Pendiente    | Pendiente |   Pendiente   |    Pendiente    | Pendiente |      Pendiente       | Pendiente     |
+
+**Indicadores consolidados**
+
+| Indicador                              | Resultado |
+| -------------------------------------- | --------- |
+| Tareas completadas sin ayuda           | Pendiente |
+| Facilidad promedio (SEQ, 1 a 7)        | Pendiente |
+| Errores durante las tareas             | Pendiente |
+| Solicitudes de ayuda                   | Pendiente |
+| Probabilidad de recomendación (1 a 10) | Pendiente |
+
+<!-- Pendiente: incorporar captura autorizada de la validación móvil complementaria de S01. -->
+
 ##### Entrevista S02
 
 **Datos del entrevistado**
@@ -7233,7 +7300,7 @@ En el cierre indicó que no encontró dificultades, pero recomendó incorporar u
 - **Ocupación:** Pendiente
 - **Experiencia:** Pendiente
 - **Fecha de entrevista:** Pendiente
-- **Entrevistador:** Pendiente
+- **Entrevistador previsto:** Fabricio Fabian Quispe Barzola
 - **Timing de inicio:** Pendiente
 - **Duración:** Pendiente
 - **Video:** Pendiente
@@ -7293,7 +7360,7 @@ Pendiente de completar después de la sesión.
 - **Ocupación:** Pendiente
 - **Experiencia:** Pendiente
 - **Fecha de entrevista:** Pendiente
-- **Entrevistador:** Pendiente
+- **Entrevistador previsto:** Fabricio Fabian Quispe Barzola
 - **Timing de inicio:** Pendiente
 - **Duración:** Pendiente
 - **Video:** Pendiente
@@ -7365,7 +7432,7 @@ En la entrega AV2 no se registraron entrevistas con contratantes. Su realizació
 - **Ocupación:** Pendiente
 - **Experiencia:** Pendiente
 - **Fecha de entrevista:** Pendiente
-- **Entrevistador:** Pendiente
+- **Entrevistador previsto:** Fabricio Fabian Quispe Barzola
 - **Timing de inicio:** Pendiente
 - **Duración:** Pendiente
 - **Video:** Pendiente
@@ -7428,7 +7495,7 @@ Pendiente de completar después de la sesión.
 - **Ocupación:** Pendiente
 - **Experiencia:** Pendiente
 - **Fecha de entrevista:** Pendiente
-- **Entrevistador:** Pendiente
+- **Entrevistador previsto:** Fabricio Fabian Quispe Barzola
 - **Timing de inicio:** Pendiente
 - **Duración:** Pendiente
 - **Video:** Pendiente
@@ -7492,7 +7559,7 @@ Pendiente de completar después de la sesión.
 - **Ocupación:** Pendiente
 - **Experiencia:** Pendiente
 - **Fecha de entrevista:** Pendiente
-- **Entrevistador:** Pendiente
+- **Entrevistador previsto:** Fabricio Fabian Quispe Barzola
 - **Timing de inicio:** Pendiente
 - **Duración:** Pendiente
 - **Video:** Pendiente
@@ -7556,14 +7623,14 @@ Los resultados corresponden a un solo participante y a una sesión virtual sin l
 
 <p align="justify">
 
-**Estado de ejecución para TB2.** El registro disponible corresponde a la entrevista AV2 de Oscar Vara (S01), con alcance Landing Page y Frontend Web Application. El Project Statement del curso (periodo 202620, sección Validation Interviews) establece de 3 a 5 entrevistas por segmento. Las sesiones S02, S03, C01, C02 y C03 están pendientes de ejecución. Para alcanzar el mínimo de tres personas por segmento se requieren las dos entrevistas de supervisores y las tres de contratantes previstas. El diseño de 6.3.1 prevé de 3 a 5 recorridos Android por segmento. Los recorridos planificados cubrirían a dos supervisores y tres contratantes, por lo que quedaría pendiente un recorrido adicional con un supervisor para alcanzar el mínimo de cobertura móvil. Si S01 participa en una sesión móvil complementaria, se mantiene su código y se contabiliza una sola persona.
+**Estado de ejecución para TB2.** El registro disponible corresponde a la entrevista AV2 de Oscar Vara (S01), con alcance Landing Page y Frontend Web Application. El Project Statement del curso (periodo 202620, sección Validation Interviews) establece de 3 a 5 entrevistas por segmento. Las cinco entrevistas generales de TB2 y la validación móvil complementaria de S01 están pendientes de ejecución. Si se completa el plan, se registrarán seis participantes distintos y se cubrirán tres recorridos Android por segmento, conforme al mínimo previsto en 6.3.1. La segunda sesión de S01 se documentará con su mismo código.
 
 </p>
 
-| Segmento | Participantes registrados | Entrevistas planificadas | Participantes al completar el plan | Evidencia pendiente |
-| --- | ---: | --- | ---: | --- |
-| Supervisores de obra | 1 | S02 y S03 | 3 | Grabaciones, resultados por tarea y recorridos en Android. |
-| Contratantes de empresas privadas | 0 | C01, C02 y C03 | 3 | Grabaciones, resultados de consulta por tarea y recorridos en Android. |
+| Segmento | Participantes registrados | Entrevistas generales pendientes | Recorridos Android pendientes | Participantes al completar el plan |
+| --- | ---: | --- | --- | ---: |
+| Supervisores de obra | 1 | S02 y S03 | S01 (complementario), S02 y S03 | 3 |
+| Contratantes de empresas privadas | 0 | C01, C02 y C03 | C01, C02 y C03 | 3 |
 
 <p align="justify">
 
@@ -7651,9 +7718,10 @@ La tabla identifica aspectos que se observarán en las nuevas sesiones. La sever
 | --- | --- | --- |
 | S02, S03 y C01–C03 · Landing Page (L1–L3 y L5, según la sesión) | Comprensión de la propuesta de valor, consistencia, arquitectura de información, navegación y accesibilidad. | Comprensión espontánea del mensaje, identificación de beneficios según el rol y localización del plan, contacto o solicitud de demostración. Se observarán el idioma, las etiquetas y el acceso a los controles. |
 | S02 · Entrada y saldo (W2, W2a), incidencia (W6) y reporte (W7) | Visibilidad del estado del sistema, prevención de errores y control y libertad del usuario. | Distinción entre alta y entrada de un material, comprensión de la unidad, confirmación del cambio de saldo y reconocimiento del estado de la incidencia y de la descarga. |
-| S03 · Asistencia e historial (W4, W4a) y tareas (W5, W5a) | Visibilidad del estado del sistema, reconocimiento antes que recuerdo, ayuda y documentación. | Comprensión del filtro y del estado vacío, localización del historial e identificación de la prioridad sin depender de instrucciones del moderador. |
+| S03 · Asistencia e historial (W4, W4a) y tareas (W5, W5a) | Visibilidad del estado del sistema, reconocimiento antes que recuerdo, ayuda y documentación. | Comprensión del filtro, de los estados de asistencia y del estado vacío. Localización del historial e identificación de la prioridad y del vencimiento según el escenario. |
 | C01–C03 · Seguimiento de obra, historial y reporte (W1–W6, según la sesión) | Arquitectura de información, consistencia, permisos por rol y trazabilidad. | Identificación de la obra, del avance y de la maquinaria. En C02 se observarán la distinción entre entrada y uso, la consulta del responsable y la fecha cuando estén visibles y la comprensión del alcance de lectura. |
-| S02, S03 y C01–C03 · Consultas Android (M1–M3, según la sesión) y Q11 en supervisores | Navegación, accesibilidad, diseño inclusivo y estados de conectividad. | Legibilidad y localización de funciones en pantallas pequeñas, reconocimiento del estado de la información en Android y dificultades de conectividad referidas por los supervisores en Q11. |
+| S01–S03 y C01–C03 · Consultas Android (M1–M3, según la sesión) y Q11 en S02 y S03 | Navegación, accesibilidad, diseño inclusivo y estados de conectividad. | Legibilidad y localización de funciones en pantallas pequeñas. En S01 se observará la facilidad para cambiar entre las consultas de stock, asistencia e incidencias y reconocer la de mayor atención. Q11 recogerá dificultades de conectividad en supervisión. |
+| Recorridos To-Be · Incidencias (EC07), reportes (EC04 y EC06) y borradores (EC08) | Visibilidad del estado del sistema, arquitectura de información y retroalimentación. | Identificación de incidencias prioritarias y del reporte de la obra y periodo correctos. En Android se observará si el supervisor distingue un borrador pendiente de uno sincronizado y cómo interpreta la confirmación o el error de envío cuando el entorno admite la sincronización. |
 
 ## 6.4. Auditoría de Experiencias de Usuario
 
@@ -11027,7 +11095,12 @@ Las ejecuciones de 8.3.3 aportan evidencia técnica sobre las variantes y orient
 </p>
 <p align="justify">
 
-Las cinco entrevistas generales planificadas en 6.3.1 incluirán observaciones cualitativas sobre flujos relacionados con el To-Be y preguntas exploratorias de acuerdo con el segmento. La validación general examinará la comprensión y la usabilidad del producto disponible. La observación cualitativa To-Be ayudará a identificar barreras y a precisar preguntas para los ensayos. La verificación técnica de 8.3.3 seguirá vinculada a los recorridos y entornos en que se obtuvo. Una sesión general podrá aportar a ambos registros cualitativos, pero solo se incorporará a un experimento controlado si cumple su protocolo de selección, asignación, condiciones, escala y medición. El contraste de hipótesis y la evaluación financiera se mantienen sujetos a sus indicadores y fuentes previstas.
+Las cinco entrevistas generales planificadas en 6.3.1 incluirán observaciones cualitativas sobre flujos relacionados con el To-Be y preguntas exploratorias de acuerdo con el segmento. La validación general examinará la comprensión y la usabilidad del producto disponible. La observación cualitativa To-Be se organizará en un recorrido para supervisores, con 15 a 20 minutos adicionales, y otro para contratantes, con 10 a 15 minutos adicionales. Podrán participar las mismas personas y se mantendrán registros diferenciados para ambos propósitos.
+
+</p>
+<p align="justify">
+
+Los tiempos indicados corresponden a la planificación de los recorridos cualitativos. La verificación técnica de 8.3.3 seguirá vinculada a los entornos en que se obtuvo. Para contabilizar una sesión en un experimento controlado se aplicarán los requisitos de selección, asignación, condiciones, escala y medición de la tarjeta correspondiente. El contraste de hipótesis y la evaluación financiera conservan sus indicadores y fuentes previstas.
 
 </p>
 </div>
@@ -11065,30 +11138,38 @@ Las sesiones de inventario, asistencia y tareas se pueden agrupar si se mantiene
 
 **Escenarios, tareas y preguntas por experimento**
 
+<div style="text-align: justify;">
+<p align="justify">
+
+El recorrido para supervisores se concentra en materiales, personal, prioridades, reportes, incidencias y conectividad. El de contratantes se centra en consulta de obra, trazabilidad, incidencias, primer uso y propuesta de valor. EC05 y EC07 ofrecen escenarios para ambos roles, según la disponibilidad de los datos y la planificación individual. Las actividades cualitativas de la tabla complementan los escenarios de contraste formal.
+
+</p>
+</div>
+
 | Experimento | Escenario y tarea | Preguntas de seguimiento | Comprobación |
 | --- | --- | --- | --- |
-| EC01 | En una obra con saldo conocido, el supervisor registra las entradas y los usos indicados y verifica el saldo después de cada movimiento. | ¿Qué le indicó que la cantidad y el tipo de movimiento eran correctos? | Contrastar la primera confirmación, el historial y el saldo esperado. Registrar intentos y correcciones. |
-| EC02 | Para una jornada sin asistencia previa, el supervisor registra los estados de los 12 trabajadores de una nómina ficticia. | ¿Cómo se aseguró de que todos quedaron registrados? | Contrastar cada trabajador y estado con la nómina y registrar el tiempo de corrección. |
-| EC03 | Con varias tareas pendientes y vencimientos distintos, el supervisor identifica la tarea que requiere atención primero e indica su fecha límite según la regla de prioridad del caso. | ¿Qué dato le permitió decidir qué atender primero? | Comparar la respuesta del caso de referencia con la prioridad y el vencimiento esperados. |
-| EC04 | En una obra asignada, el contratante consulta el estado, el avance y el reporte semanal vigente sin contactar al supervisor. | ¿Qué revisó primero? ¿Qué información habría consultado al supervisor? | Verificar las respuestas, el periodo del reporte y las solicitudes de ayuda. |
-| EC05 | Ante una diferencia de stock, el participante localiza el último uso aunque exista una entrada más reciente, e identifica quién lo registró y en qué fecha. | ¿Qué dato le permitió distinguir un uso de una entrada? | Contrastar el tipo de movimiento, el responsable y la fecha con los datos de referencia. |
-| EC06 | El supervisor prepara un reporte semanal con los campos requeridos y datos de complejidad equivalente. En A consolida los datos fuente sin acceso al reporte generado. En B utiliza la generación asistida. | ¿Qué verificó antes de darlo por terminado? | Comprobar el método empleado, la completitud del reporte y los tiempos de elaboración, revisión y corrección. |
-| EC07 | Durante el periodo asignado, el participante revisa su obra y confirma qué incidencia crítica detectó y cuándo la vio. | ¿En qué se basó para identificar qué requería atención? | Registrar las horas del evento y de su detección, y verificar que los avisos de B se actualicen sin una recarga impuesta. |
-| EC08 | Con el catálogo cargado en Android y ante cortes de red equivalentes, el supervisor procesa cinco movimientos por condición y comprueba el resultado al recuperar la conexión. | ¿Cómo supo qué quedó guardado y qué estaba pendiente? | Confirmar que el API admite la sincronización idempotente para B. Contrastar el reingreso en A y la persistencia, el historial, el saldo y la unicidad de los movimientos en B. |
-| EC09 | En su primer uso, el participante abre la obra asignada y averigua cuánto material está disponible para una partida. | ¿Qué le indicó por dónde empezar? | Comprobar el saldo consultado y registrar el tiempo, la ayuda y el esfuerzo de capacitación. |
-| EC10 | Los visitantes navegan la página según la variante asignada. Una revisión moderada independiente evalúa la comprensión del mensaje y de la solicitud de demostración. | ¿Qué beneficio reconoce para su rol? ¿Qué espera que ocurra al solicitar una demostración? ¿Llegó a enviar la solicitud? | En el experimento comercial, registrar visitas únicas, solicitudes recibidas y calificadas y gasto por variante. Las respuestas de la revisión moderada se analizan por separado. |
+| EC01 | En una obra con saldo conocido, el supervisor registra las entradas y los usos indicados y verifica el saldo después de cada movimiento. | ¿Qué le indicó que la cantidad y el tipo de movimiento eran correctos? ¿Qué diferencias encuentra respecto a su procedimiento habitual de control de materiales? | Contrastar la primera confirmación, el historial y el saldo esperado. Registrar intentos y correcciones. |
+| EC02 | Para una jornada sin asistencia previa, el supervisor registra los estados de los 12 trabajadores de una nómina ficticia. | ¿Cómo se aseguró de que todos quedaron registrados? ¿Qué le ayudaría a registrar la asistencia con rapidez y orden? | Contrastar cada trabajador y estado con la nómina y registrar el tiempo de corrección. |
+| EC03 | Con varias tareas pendientes y vencimientos distintos, el supervisor identifica la tarea que requiere atención primero e indica su fecha límite según la regla de prioridad del caso. | ¿Qué dato le permitió decidir qué atender primero? ¿Qué utilidad tendría ese dato al coordinar una obra? | Comparar la respuesta del caso de referencia con la prioridad y el vencimiento esperados. |
+| EC04 | En una obra asignada, el contratante consulta el estado, el avance y el reporte semanal vigente sin contactar al supervisor. | ¿Qué revisó primero? ¿Qué información habría consultado al supervisor? ¿Cómo influye esta presentación en el seguimiento de la obra? | Verificar las respuestas, el periodo del reporte y las solicitudes de ayuda. |
+| EC05 | Ante una diferencia de stock, el participante localiza el último uso aunque exista una entrada más reciente, e identifica quién lo registró y en qué fecha. En el recorrido cualitativo de Contratante se consulta la fecha y el responsable cuando los permisos del rol lo permiten. | ¿Qué dato le permitió distinguir un uso de una entrada? ¿Qué utilidad tiene consultar el historial y conocer quién registró el movimiento? ¿Qué aumentaría su confianza en los registros? | Contrastar el tipo de movimiento, el responsable y la fecha con los datos de referencia. |
+| EC06 | El supervisor prepara un reporte semanal con los campos requeridos y datos de complejidad equivalente. En A consolida los datos fuente sin acceso al reporte generado. En B utiliza la generación asistida. En el recorrido cualitativo obtiene el reporte, lo descarga en PDF y revisa su contenido. | ¿Qué verificó antes de darlo por terminado? ¿Qué diferencias encuentra respecto a la elaboración manual? | Comprobar el método empleado, la completitud del reporte y los tiempos de elaboración, revisión y corrección. |
+| EC07 | Durante el periodo asignado, el participante revisa su obra y confirma qué incidencia crítica detectó y cuándo la vio. En el recorrido cualitativo, ambos roles consultan las incidencias e identifican la que requiere mayor atención. | ¿En qué se basó para identificar qué requería atención? ¿Qué características debería tener un aviso para resultarle útil? | Registrar las horas del evento y de su detección, y verificar que los avisos de B se actualicen sin una recarga impuesta. |
+| EC08 | Con el catálogo cargado en Android y ante cortes de red equivalentes, el supervisor procesa cinco movimientos por condición y comprueba el resultado al recuperar la conexión. En el recorrido cualitativo se observa la persistencia de un borrador al perder la conexión y se comprueba su estado al recuperar la red, con envío solo si el APK y el Backend son compatibles. | ¿Cómo supo qué quedó guardado y qué estaba pendiente? ¿Qué utilidad tendría conservar los registros cuando se interrumpe la conexión? | Confirmar que el API admite la sincronización idempotente para B. Contrastar el reingreso en A y la persistencia, el historial, el saldo y la unicidad de los movimientos en B. |
+| EC09 | En su primer uso, el participante abre la obra asignada y averigua cuánto material está disponible para una partida. Si el contratante ya utilizó ArquiTech, la tarea solo aporta evidencia cualitativa. | ¿Qué le indicó por dónde empezar? ¿Qué utilidad tendría una guía inicial? ¿En qué parte de la navegación encontró dificultades? | Comprobar el saldo consultado y registrar el tiempo, la ayuda y el esfuerzo de capacitación. |
+| EC10 | Los visitantes navegan la página según la variante asignada. Una revisión moderada independiente evalúa la comprensión del mensaje y de la solicitud de demostración. En esta revisión, el contratante identifica los beneficios y localiza el mecanismo de contacto sin enviar una solicitud comercial. | ¿Qué beneficio reconoce para su rol? ¿Qué espera que ocurra al solicitar una demostración? ¿Qué información necesitaría antes de solicitar una demostración? | En el experimento comercial, registrar visitas únicas, solicitudes recibidas y calificadas y gasto por variante. Las respuestas de la revisión moderada se analizan por separado. |
 
 **Preguntas exploratorias del Question Backlog (8.1.3–8.1.4)**
 
 - **Q11 — Supervisores:** ¿En qué momentos de la jornada, desde qué dispositivo y con qué conectividad registran los supervisores la información de obra?
   - ¿Cómo realizó su último registro de obra, desde que ocurrió el hecho hasta que quedó guardado? ¿Qué hizo la última vez que perdió la señal? ¿Tuvo que registrar el dato de nuevo?
 - **Q12 — Responsables de contratación o decisión de compra:** ¿Qué precio mensual y qué funcionalidades consideran suficientes las pymes constructoras para pagar la suscripción de ArquiTech?
-  - ¿Qué herramientas pagan hoy y cómo tomaron esa decisión? ¿Qué funciones serían imprescindibles? ¿Qué importe podrían evaluar y bajo qué condiciones? ¿Quién aprueba el gasto? ¿Qué impediría contratar?
+  - ¿Qué herramientas utiliza actualmente y cuáles requieren algún pago? ¿Qué funciones serían imprescindibles? ¿Qué factores tomaría en cuenta antes de contratar una suscripción mensual? ¿Qué precio mensual podría evaluar y bajo qué condiciones? ¿Quién aprueba la contratación? ¿Qué impediría contratar?
 
 <div style="text-align: justify;">
 <p align="justify">
 
-Q11 recoge ejemplos recientes de trabajo en campo y oficina antes de EC08. Q12 explora funciones necesarias, alternativas, presupuesto y proceso de compra. La disposición declarada de pago se registra como evidencia cualitativa. Al cierre de las sesiones moderadas se pregunta «¿En qué paso necesitó apoyo?», «¿Qué tuvo que hacer dos veces?» y «¿Qué información faltó para confiar en su respuesta?».
+Q11 recoge ejemplos recientes de trabajo en campo y oficina antes de EC08. Q12 explora funciones necesarias, alternativas, presupuesto y proceso de compra. La disposición declarada de pago se registra como evidencia cualitativa. Al cierre de ambos recorridos se preguntará «¿Qué funcionalidad le resultó más útil?», «¿En qué paso necesitó apoyo?», «¿Qué dificultades encontró o qué tuvo que hacer dos veces?», «¿Qué información adicional necesitaría para confiar en la plataforma?» y «¿Qué aspectos mejoraría?».
 
 </p>
 </div>
@@ -11142,7 +11223,7 @@ Después de cada sesión se registran el código del participante, el segmento, 
 <div style="text-align: justify;">
 <p align="justify">
 
-Los códigos remiten a los registros individuales de 6.3.2. Las cinco sesiones se han planificado para observación cualitativa y carecen de una asignación experimental. La condición se consignará únicamente cuando exista una asignación conforme al protocolo aplicable. El timing identificará el inicio del fragmento To-Be dentro de la grabación consolidada.
+Los códigos y las tareas referenciadas remiten a los registros individuales de 6.3.2. Las cinco sesiones se han planificado para observación cualitativa y carecen de una asignación experimental. La condición se consignará únicamente cuando exista una asignación conforme al protocolo aplicable. Cuando ambos recorridos formen parte de una misma sesión, se utilizará el enlace de la grabación compartida. El timing y la duración permitirán localizar el fragmento To-Be dentro de la grabación consolidada.
 
 </p>
 </div>
@@ -11155,13 +11236,13 @@ Los códigos remiten a los registros individuales de 6.3.2. Las cinco sesiones s
 | [C02](#entrevista-c02) | Contratante | EC04, EC05 y EC10. | Consumo, movimientos, historial, reporte, permisos y propuesta de valor. | Observar si distingue entradas y usos e interpreta los datos de trazabilidad disponibles para su rol. | Observación cualitativa de tareas y respuestas de cierre. | Sin asignación | Pendiente de ejecución |
 | [C03](#entrevista-c03) | Contratante | EC04, EC09, EC10 y Q12. | Navegación, seguimiento, propuesta de valor, demostración y criterios de contratación. | Explorar la facilidad de navegación, la comprensión del mecanismo de contacto y las condiciones de una posible contratación. | Observación cualitativa de tareas y respuestas exploratorias a Q12. | Sin asignación | Pendiente de ejecución |
 
-| Participante | Resultados observados | Tiempo | Errores | Solicitudes de ayuda | Respuestas a preguntas exploratorias | Limitaciones | Captura | Enlace del video | Timing |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| S02 | Pendiente | Pendiente | Pendiente | Pendiente | Pendiente (Q11) | Pendiente | Pendiente <!-- Pendiente: incorporar captura To-Be autorizada de S02. --> | Pendiente | Pendiente |
-| S03 | Pendiente | Pendiente | Pendiente | Pendiente | Pendiente (Q11) | Pendiente | Pendiente <!-- Pendiente: incorporar captura To-Be autorizada de S03. --> | Pendiente | Pendiente |
-| C01 | Pendiente | Pendiente | Pendiente | Pendiente | Pendiente (preguntas de cierre) | Pendiente | Pendiente <!-- Pendiente: incorporar captura To-Be autorizada de C01. --> | Pendiente | Pendiente |
-| C02 | Pendiente | Pendiente | Pendiente | Pendiente | Pendiente (preguntas de cierre) | Pendiente | Pendiente <!-- Pendiente: incorporar captura To-Be autorizada de C02. --> | Pendiente | Pendiente |
-| C03 | Pendiente | Pendiente | Pendiente | Pendiente | Pendiente (Q12) | Pendiente | Pendiente <!-- Pendiente: incorporar captura To-Be autorizada de C03. --> | Pendiente | Pendiente |
+| Participante | Tareas relacionadas en 6.3.2 | Resultados observados | Tiempo | Errores | Solicitudes de ayuda | Respuestas a preguntas exploratorias | Limitaciones | Captura | Enlace del video | Timing | Duración del fragmento |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| [S02](#entrevista-s02) | W2, W2a, W6, W7 y Q11 | Pendiente | Pendiente | Pendiente | Pendiente | Pendiente (Q11) | Pendiente | Pendiente <!-- Pendiente: incorporar captura To-Be autorizada de S02. --> | Pendiente | Pendiente | Pendiente |
+| [S03](#entrevista-s03) | W4, W4a, W5, W5a, W6 y Q11 | Pendiente | Pendiente | Pendiente | Pendiente | Pendiente (Q11) | Pendiente | Pendiente <!-- Pendiente: incorporar captura To-Be autorizada de S03. --> | Pendiente | Pendiente | Pendiente |
+| [C01](#entrevista-c01) | L1–L3, W1a, W4, W5 y PC | Pendiente | Pendiente | Pendiente | Pendiente | Pendiente (preguntas de cierre) | Pendiente | Pendiente <!-- Pendiente: incorporar captura To-Be autorizada de C01. --> | Pendiente | Pendiente | Pendiente |
+| [C02](#entrevista-c02) | L1, L3, W1, W3–W3c, W5 y PC | Pendiente | Pendiente | Pendiente | Pendiente | Pendiente (preguntas de cierre) | Pendiente | Pendiente <!-- Pendiente: incorporar captura To-Be autorizada de C02. --> | Pendiente | Pendiente | Pendiente |
+| [C03](#entrevista-c03) | L1, L3, L5, W1a, W3, W5 y Q12a–Q12d | Pendiente | Pendiente | Pendiente | Pendiente | Pendiente (Q12) | Pendiente | Pendiente <!-- Pendiente: incorporar captura To-Be autorizada de C03. --> | Pendiente | Pendiente | Pendiente |
 
 ## 8.4. Experiment Aftermath & Analysis
 
@@ -11266,13 +11347,13 @@ Una vez realizadas las sesiones, las observaciones de 8.3.4.2 se contrastarán c
 | EC01 | S02. Distinción entre alta y entrada, y verificación del saldo. | Operaciones comparables por condición, acierto al primer intento y costo de corrección (M01, F01). |
 | EC02 | S03. Registro de asistencia y consulta de tardanzas en el historial. | Completitud por jornada, condiciones comparables y costo de registro y corrección (M02, F01). |
 | EC03 | S03. Asignación de una actividad e identificación de una tarea prioritaria. | Acierto y tiempo en los casos de referencia, junto con el costo de coordinación (M03, F01). |
-| EC04 | C01–C03. Consulta de la obra, localización de su estado y acceso al reporte por el rol Contratante. | Consultas comparables con registro de autonomía, tiempo y costo de atención (M04, F01). |
+| EC04 | C01–C03. Consulta del estado, del avance y del reporte de una obra asignada. Se registrará si el participante localiza los datos sin ayuda y qué consultas habría trasladado al supervisor. | Consultas comparables con registro de autonomía, tiempo y costo de atención (M04, F01). |
 | EC05 | C02. Distinción entre último uso y entrada reciente y reconocimiento del responsable y la fecha cuando estén visibles. | Casos comparables con respuestas de referencia, tiempo de resolución y costo de búsqueda (M05, F01). |
 | EC06 | S02. Generación, verificación y utilidad percibida del reporte. | Comparación entre preparación manual y asistida con registro de tiempo, completitud y costo (M06, M07, F02). |
-| EC07 | S02, S03 y C01. Comprensión del registro o la consulta de incidencias. | Piloto longitudinal de dos semanas con eventos, tiempos de detección y costos de seguimiento (M08, F01). |
-| EC08 | S02 y S03. Respuestas a Q11 sobre registro en obra, dispositivos y cortes de conexión. | Ensayo con cortes comparables, verificación de persistencia y sincronización íntegra y costo de reproceso (M09, F01). |
+| EC07 | S02, S03 y C01. Comprensión del registro o la consulta de incidencias y de los datos que indican su prioridad. | Piloto longitudinal de dos semanas con eventos, tiempos de detección y costos de seguimiento (M08, F01). |
+| EC08 | S02 y S03. Respuestas a Q11 sobre registro en obra, dispositivos y cortes de conexión. Si el recorrido cualitativo incluye un borrador, se registrará el estado observado durante el corte y al volver la red, con la versión y compatibilidad del entorno. | Ensayo con cortes comparables, verificación de persistencia y sincronización íntegra y costo de reproceso (M09, F01). |
 | EC09 | C03. Observación exploratoria de la facilidad de navegación. | Usuarios nuevos, asignación previa, primera tarea y registro de ayuda y costo de capacitación (M10, F01). |
-| EC10 | C01–C03. Comprensión de la propuesta de valor y, en C03, respuestas a Q12 sobre contratación y disposición de pago. | Visitas únicas por variante, solicitudes recibidas y calificadas, y gasto atribuible (M11, F03). |
+| EC10 | C01–C03. Comprensión de la propuesta de valor y, en C03, localización del mecanismo de contacto y respuestas a Q12 sobre funcionalidades, precio y decisión de contratación. | Visitas únicas por variante, solicitudes recibidas y calificadas, y gasto atribuible (M11, F03). |
 
 <p align="justify">
 
@@ -11491,29 +11572,31 @@ La sesión permitió que todo el equipo compartiera una misma interpretación de
 <div style="text-align: justify;">
 <p align="justify">
 
-El video introductorio de Foundex presenta ArquiTech como apoyo para el control y seguimiento de proyectos de construcción. Parte de la dispersión de registros entre hojas de cálculo, mensajes y documentos, y retoma la propuesta de 5.3. La secuencia muestra cómo el supervisor reúne información de materiales, asistencia, tareas e incidencias y cómo el contratante consulta el estado de las obras a las que está asignado.
+El video introductorio presentará a Foundex y ArquiTech como una solución para el control y seguimiento de proyectos de construcción. Partirá de la dispersión de registros entre hojas de cálculo, mensajes y documentos, y retomará la propuesta de valor de 5.3 para supervisores de obra y contratantes de empresas privadas. A continuación, mostrará la Landing Page y los puntos de acceso al producto.
 
 </p>
 <p align="justify">
 
-El recorrido comienza en la Landing Page, con los beneficios por segmento y las vías de contacto y acceso. Continúa con una obra ficticia en Web para mostrar el registro de operaciones y el reporte semanal. En Android, presenta la consulta desde el campo y explica los borradores de movimientos de materiales como capacidad de evaluación. La guía por rol y la vista mejorada de asistencia se muestran usando una versión identificada. La escena de sincronización requiere un entorno que confirme la capacidad del API.
+La demostración Web partirá de una obra ficticia. Desde el rol Supervisor se mostrarán la selección de proyectos, el inventario y los movimientos de materiales, la gestión de trabajadores y asistencia, el seguimiento de tareas, el registro de maquinaria e incidencias y el reporte semanal en PDF. Desde el rol Contratante se mostrarán el estado y el avance de la obra asignada, la consulta de materiales, maquinaria, incidencias y reportes, y el alcance de sus permisos de consulta.
 
 </p>
 <p align="justify">
 
-El alcance previsto relaciona la propuesta de valor de Foundex con las funciones de la Frontend Web Application y la Frontend Mobile Application. Desde el rol Supervisor se mostrará la gestión de materiales, trabajadores y asistencia, el seguimiento de tareas y el registro de maquinaria e incidencias, así como la generación de reportes. Desde el rol Contratante se mostrará el seguimiento de una obra asignada mediante la consulta del avance, la maquinaria, las incidencias y el reporte semanal.
+Después de la demostración Web se presentará la Frontend Mobile Application en Android con las funciones disponibles para cada rol. El recorrido mostrará la consulta de obra y, para el Supervisor, los borradores de movimientos de materiales. Una demostración de sincronización quedará sujeta a la compatibilidad del APK y el Backend. Tras las opiniones autorizadas de ambos segmentos, el cierre retomará el aporte de ArquiTech al trabajo de campo y al seguimiento de la obra.
 
 </p>
 <p align="justify">
 
-La actualización del video está pendiente de grabación. La edición final incorporará opiniones autorizadas de participantes de ambos segmentos, de acuerdo con el Anexo C del Project Statement. Quedan pendientes la opinión del contratante, la autorización de uso del extracto del supervisor o su nueva grabación, la duración definitiva, las publicaciones y la captura del video.
+La actualización del video está pendiente de grabación. La duración estimada corresponde al material previsto. La edición de entrega se ajustará al rango de 1 a 3 minutos indicado en el Anexo C del Project Statement e incorporará opiniones autorizadas de ambos segmentos. Para el supervisor se podrá utilizar un extracto de AV2 si se autoriza su uso o se grabará una nueva opinión.
 
 </p>
 </div>
 
 - **Nombre oficial del video:** Pendiente.
+- **Presentador previsto:** Fabricio Fabian Quispe Barzola (u202320442).
+- **Duración estimada del material previsto:** 5 a 6 minutos.
+- **Duración definitiva:** Pendiente.
 - **Enlace:** Pendiente.
-- **Duración:** Pendiente.
 - **Fecha de publicación:** Pendiente.
 - **Testimonio autorizado de un supervisor:** Pendiente.
 - **Testimonio autorizado de un contratante:** Pendiente.
@@ -11606,34 +11689,43 @@ Finalmente, ArquiTech cuenta con una base funcional y con una primera evaluació
 
 <p align="justify">
 
-El Video App Validation documentará la evaluación de ArquiTech con usuarios en dispositivos Android mediante Firebase App Distribution. El Project Statement lo ubica en Conclusiones, después de Conclusiones y recomendaciones. El recorrido comprende el acceso del tester a la versión distribuida, la aceptación de la invitación, la instalación y las tareas según la cuenta de Supervisor o Contratante.
+El Video App Validation documentará la evaluación de ArquiTech Mobile Application con usuarios en dispositivos Android mediante Firebase App Distribution. El Project Statement lo ubica en Conclusiones, después de Conclusiones y recomendaciones. El recorrido comenzará con la presentación del propósito, el acceso a Firebase App Distribution y la identificación de la versión que se distribuirá. Los testers autorizados serán invitados a aceptar el acceso, descargar el APK, instalarlo en Android, iniciar sesión y seleccionar la obra asignada.
 
 </p>
 
 <p align="justify">
 
-La evidencia de 5.2.5 corresponde a la distribución de un APK anterior. El workflow de Frontend Mobile compila un APK de depuración y lo conserva como artefacto de CI. Para la nueva validación se debe registrar qué compilación se distribuye, el identificador de la versión, su API de prueba y el acceso efectivo del tester. La prueba de conectividad comprueba primero la persistencia del borrador en Android. Si el Backend declara la capacidad idempotente, el video puede mostrar el envío y la conciliación con historial y saldo en una obra de pruebas.
+La evidencia de 5.2.5 corresponde a la distribución de un APK anterior. El workflow de Frontend Mobile compila un APK de depuración y lo conserva como artefacto de CI. Para la nueva validación se registrarán la compilación distribuida, el identificador de la versión, el API de prueba y el acceso efectivo de los testers.
 
 </p>
 
 <p align="justify">
 
-En la validación prevista se invitará a los testers mediante Firebase App Distribution. Tras aceptar la invitación, descargarán el APK, lo instalarán en Android e iniciarán sesión con la cuenta asignada. El Supervisor gestionará registros de una obra de prueba y el Contratante consultará la información permitida de su obra. Se anotarán el resultado de las tareas, los errores de acceso o instalación y las observaciones por dispositivo y rol. En la comprobación de conectividad se registrarán el estado durante la pérdida y la recuperación de red, la persistencia del borrador y, cuando el entorno lo permita, el resultado de la sincronización.
+El Supervisor consultará el stock de arena gruesa, los trabajadores, la asistencia y las incidencias pendientes de la obra de prueba. El Contratante consultará sus obras asignadas, el estado y el avance de la obra seleccionada y el estado operativo de su maquinaria. En ambos recorridos se registrarán la facilidad de navegación, las dificultades y las observaciones por dispositivo y rol.
 
 </p>
 
 <p align="justify">
 
-La grabación y la validación con testers de esta versión están pendientes. El registro de la sesión incluirá los dispositivos, la versión distribuida, la comprobación de instalación e inicio de sesión, el resultado de las tareas por rol y las limitaciones de conectividad. La evidencia del video incluirá la duración, una captura y el enlace autorizado.
+La comprobación de conectividad partirá del saldo inicial de un material. Tras interrumpir la conexión se verificará la persistencia de un borrador y se documentará su estado. Al recuperar la red se comprobará la sincronización si el APK y el Backend son compatibles y el API declara la capacidad idempotente. Cuando se compruebe el envío, se contrastarán el historial, el saldo y la unicidad del movimiento.
+
+</p>
+
+<p align="justify">
+
+La grabación y la validación de esta versión están pendientes. El video concluirá con los resultados observados, los errores y las limitaciones de la sesión, incluida la instalación y el acceso de ambos roles. Se incorporarán la duración definitiva, una captura y el enlace autorizado cuando estén disponibles.
 
 </p>
 
 - **Versión de la aplicación:** Pendiente.
+- **Responsable previsto:** Fabricio Fabian Quispe Barzola (u202320442).
 - **Fecha de validación:** Pendiente.
 - **Testers participantes:** Pendiente.
-- **Dispositivos utilizados:** Pendiente.
+- **Dispositivos Android:** Pendiente.
 - **Resultados:** Pendiente.
-- **Duración del video:** Pendiente.
+- **Errores identificados:** Pendiente.
+- **Duración estimada:** 7 a 9 minutos.
+- **Duración definitiva:** Pendiente.
 - **Enlace:** Pendiente.
 - **Captura:** Pendiente.
 
