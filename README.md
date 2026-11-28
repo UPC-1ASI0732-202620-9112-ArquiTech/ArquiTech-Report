@@ -7105,6 +7105,23 @@ Para la comprobación de los resultados se fijan saldos iniciales, estados de as
 
 </p>
 
+**Planificación de las entrevistas**
+
+<p align="justify">
+
+La planificación comprende cinco entrevistas adicionales con participantes varones, dos del segmento de supervisores de obra y tres del segmento de contratantes de empresas privadas. Si se ejecutan y documentan las cinco sesiones, se alcanzarán tres participantes registrados por segmento, dentro del rango de 3 a 5 establecido en el Project Statement. La cobertura en Android se registra por separado, ya que S01 solo participó en la validación de Landing Page y Web.
+
+</p>
+
+| Código | Segmento objetivo | Enfoque de validación | Productos evaluados o previstos | Funcionalidades principales | Estado de ejecución |
+| --- | --- | --- | --- | --- | --- |
+| S01 (Oscar Vara) | Supervisores de obra | Validación general de AV2 | Landing Page y Frontend Web Application | Propuesta de valor, acceso, compra de cemento, incidencias y reporte semanal. | Realizada y registrada (AV2) |
+| S02 | Supervisores de obra | Materiales, incidencias y reportes | Landing Page, Frontend Web Application y Frontend Mobile Application | Entrada de material existente, saldo, falla de maquinaria, PDF semanal, stock e incidencias en Android y preguntas de conectividad. | Pendiente de ejecución |
+| S03 | Supervisores de obra | Trabajadores, asistencia, tareas prioritarias y conectividad | Landing Page, Frontend Web Application y Frontend Mobile Application | Asistencia e historial, asignación y prioridad de tareas, incidencias, reporte y consultas de personal en Android. | Pendiente de ejecución |
+| C01 | Contratantes de empresas privadas | Seguimiento del avance y transparencia | Landing Page, Frontend Web Application y Frontend Mobile Application | Estado y avance de obra, maquinaria en mantenimiento, incidencias, PDF semanal y seguimiento en Android. | Pendiente de ejecución |
+| C02 | Contratantes de empresas privadas | Materiales, trazabilidad y confiabilidad de los reportes | Landing Page, Frontend Web Application y Frontend Mobile Application | Consumo, historial, responsable y fecha cuando estén visibles, permisos, incidencias, PDF Web y consulta del reporte en Android. | Pendiente de ejecución |
+| C03 | Contratantes de empresas privadas | Facilidad de uso, propuesta de valor e intención de contratación | Landing Page, Frontend Web Application y Frontend Mobile Application | Plan y solicitud de demostración, navegación por obra, maquinaria, materiales, incidencias, PDF Web y seguimiento en Android. | Pendiente de ejecución |
+
 #### Formato aplicado en la entrega AV2
 
 <p align="justify">
@@ -7204,6 +7221,130 @@ En el cierre indicó que no encontró dificultades, pero recomendó incorporar u
 | Solicitudes de ayuda                   | 1 (repetición del escenario W6)                       |
 | Probabilidad de recomendación (1 a 10) | 10                                                    |
 
+##### Entrevista S02
+
+**Datos del entrevistado**
+
+- **Código del participante:** S02
+- **Nombres y apellidos:** Pendiente
+- **Edad:** Pendiente
+- **Distrito de residencia:** Pendiente
+- **Segmento objetivo:** Supervisor de obra
+- **Ocupación:** Pendiente
+- **Experiencia:** Pendiente
+- **Fecha de entrevista:** Pendiente
+- **Entrevistador:** Pendiente
+- **Timing de inicio:** Pendiente
+- **Duración:** Pendiente
+- **Video:** Pendiente
+- **Estado:** Pendiente de ejecución
+
+**Objetivo y alcance de la entrevista**
+
+<p align="justify">
+
+La sesión estará orientada a evaluar la comprensión de la propuesta de valor y de los beneficios para supervisores, el registro de una entrada para un material existente, la exactitud del saldo y el registro de una falla de maquinaria. Se comprobará la generación y descarga del reporte semanal en Web y la consulta de stock e incidencias pendientes en Android. La conversación de cierre explorará en qué momentos y con qué dispositivos se registra información de obra, así como las dificultades de conectividad abordadas en Q11.
+
+</p>
+
+**Resumen de la entrevista**
+
+<p align="justify">
+
+Pendiente de completar después de la sesión.
+
+</p>
+
+**Resultados por tarea**
+
+| #   | Tarea                                                                                                      | Producto                    | Inicio en video | Resultado | Tiempo aprox. | Facilidad (SEQ) | Errores   | Solicitudes de ayuda | Observaciones |
+| --- | ---------------------------------------------------------------------------------------------------------- | --------------------------- | :-------------: | --------- | :-----------: | :-------------: | :-------: | :------------------: | ------------- |
+| L1  | Identificar la propuesta de valor de ArquiTech.                                                            | Landing Page                | Pendiente       | Pendiente | Pendiente     | Pendiente       | Pendiente | Pendiente            | Pendiente |
+| L2  | Localizar los beneficios dirigidos a supervisores.                                                         | Landing Page                | Pendiente       | Pendiente | Pendiente     | Pendiente       | Pendiente | Pendiente            | Pendiente |
+| W2  | Registrar la entrada de 200 bolsas de cemento sobre un material existente cuya unidad de medida sea bolsa. | Frontend Web Application    | Pendiente       | Pendiente | Pendiente     | Pendiente       | Pendiente | Pendiente            | Pendiente |
+| W2a | Comprobar que el saldo del material refleja la entrada registrada.                                         | Frontend Web Application    | Pendiente       | Pendiente | Pendiente     | Pendiente       | Pendiente | Pendiente            | Pendiente |
+| W6  | Registrar la falla de la mezcladora como una incidencia de maquinaria.                                     | Frontend Web Application    | Pendiente       | Pendiente | Pendiente     | Pendiente       | Pendiente | Pendiente            | Pendiente |
+| W7  | Generar y descargar el reporte semanal en PDF.                                                             | Frontend Web Application    | Pendiente       | Pendiente | Pendiente     | Pendiente       | Pendiente | Pendiente            | Pendiente |
+| M1  | Consultar el stock de arena gruesa en Android.                                                             | Frontend Mobile Application | Pendiente       | Pendiente | Pendiente     | Pendiente       | Pendiente | Pendiente            | Pendiente |
+| M3  | Localizar las incidencias pendientes en Android.                                                           | Frontend Mobile Application | Pendiente       | Pendiente | Pendiente     | Pendiente       | Pendiente | Pendiente            | Pendiente |
+| Q11 | Describir cuándo registra información de obra, con qué dispositivo y qué hace ante cortes de conexión.     | Entrevista                  | Pendiente       | Pendiente | Pendiente     | Pendiente       | Pendiente | Pendiente            | Pendiente |
+
+**Indicadores consolidados**
+
+| Indicador                              | Resultado |
+| -------------------------------------- | --------- |
+| Tareas completadas sin ayuda           | Pendiente |
+| Facilidad promedio (SEQ, 1 a 7)        | Pendiente |
+| Errores durante las tareas             | Pendiente |
+| Solicitudes de ayuda                   | Pendiente |
+| Probabilidad de recomendación (1 a 10) | Pendiente |
+
+<!-- Pendiente: incorporar captura autorizada de la entrevista S02. -->
+
+##### Entrevista S03
+
+**Datos del entrevistado**
+
+- **Código del participante:** S03
+- **Nombres y apellidos:** Pendiente
+- **Edad:** Pendiente
+- **Distrito de residencia:** Pendiente
+- **Segmento objetivo:** Supervisor de obra
+- **Ocupación:** Pendiente
+- **Experiencia:** Pendiente
+- **Fecha de entrevista:** Pendiente
+- **Entrevistador:** Pendiente
+- **Timing de inicio:** Pendiente
+- **Duración:** Pendiente
+- **Video:** Pendiente
+- **Estado:** Pendiente de ejecución
+
+**Objetivo y alcance de la entrevista**
+
+<p align="justify">
+
+La sesión evaluará la comprensión de la Landing Page y los flujos de personal, asistencia y tareas del Supervisor en una obra de prueba. Comprenderá el registro y la consulta histórica de asistencia, la asignación de una actividad y la identificación de una tarea prioritaria. También se observará el registro de incidencias de maquinaria, la consulta del reporte semanal y el acceso desde Android a personal, asistencia e incidencias. Q11 permitirá explorar las dificultades de registro cuando se interrumpe la conexión.
+
+</p>
+
+**Resumen de la entrevista**
+
+<p align="justify">
+
+Pendiente de completar después de la sesión.
+
+</p>
+
+**Resultados por tarea**
+
+| #   | Tarea                                                                             | Producto                    | Inicio en video | Resultado | Tiempo aprox. | Facilidad (SEQ) | Errores   | Solicitudes de ayuda | Observaciones |
+| --- | --------------------------------------------------------------------------------- | --------------------------- | :-------------: | --------- | :-----------: | :-------------: | :-------: | :------------------: | ------------- |
+| L1  | Revisar la Landing Page y explicar qué ofrece ArquiTech.                          | Landing Page                | Pendiente       | Pendiente | Pendiente     | Pendiente       | Pendiente | Pendiente            | Pendiente |
+| L2  | Localizar los beneficios para supervisores.                                       | Landing Page                | Pendiente       | Pendiente | Pendiente     | Pendiente       | Pendiente | Pendiente            | Pendiente |
+| L3  | Localizar la información del servicio.                                            | Landing Page                | Pendiente       | Pendiente | Pendiente     | Pendiente       | Pendiente | Pendiente            | Pendiente |
+| W1  | Iniciar sesión como Supervisor y abrir la obra asignada.                          | Frontend Web Application    | Pendiente       | Pendiente | Pendiente     | Pendiente       | Pendiente | Pendiente            | Pendiente |
+| W4  | Registrar la asistencia de los trabajadores de la obra.                           | Frontend Web Application    | Pendiente       | Pendiente | Pendiente     | Pendiente       | Pendiente | Pendiente            | Pendiente |
+| W4a | Consultar el historial e identificar quién llegó tarde el día anterior.           | Frontend Web Application    | Pendiente       | Pendiente | Pendiente     | Pendiente       | Pendiente | Pendiente            | Pendiente |
+| W5  | Asignar «Encofrado de columnas del piso 4» con fecha límite el viernes.           | Frontend Web Application    | Pendiente       | Pendiente | Pendiente     | Pendiente       | Pendiente | Pendiente            | Pendiente |
+| W5a | Identificar qué tarea pendiente requiere atención prioritaria.                    | Frontend Web Application    | Pendiente       | Pendiente | Pendiente     | Pendiente       | Pendiente | Pendiente            | Pendiente |
+| W6  | Registrar una incidencia relacionada con maquinaria.                              | Frontend Web Application    | Pendiente       | Pendiente | Pendiente     | Pendiente       | Pendiente | Pendiente            | Pendiente |
+| W7  | Consultar el reporte semanal.                                                     | Frontend Web Application    | Pendiente       | Pendiente | Pendiente     | Pendiente       | Pendiente | Pendiente            | Pendiente |
+| M2  | Consultar en Android la lista de trabajadores y sus registros de asistencia.      | Frontend Mobile Application | Pendiente       | Pendiente | Pendiente     | Pendiente       | Pendiente | Pendiente            | Pendiente |
+| M3  | Consultar las incidencias pendientes en Android.                                  | Frontend Mobile Application | Pendiente       | Pendiente | Pendiente     | Pendiente       | Pendiente | Pendiente            | Pendiente |
+| Q11 | Describir cómo registra y recupera información de obra cuando pierde la conexión. | Entrevista                  | Pendiente       | Pendiente | Pendiente     | Pendiente       | Pendiente | Pendiente            | Pendiente |
+
+**Indicadores consolidados**
+
+| Indicador                              | Resultado |
+| -------------------------------------- | --------- |
+| Tareas completadas sin ayuda           | Pendiente |
+| Facilidad promedio (SEQ, 1 a 7)        | Pendiente |
+| Errores durante las tareas             | Pendiente |
+| Solicitudes de ayuda                   | Pendiente |
+| Probabilidad de recomendación (1 a 10) | Pendiente |
+
+<!-- Pendiente: incorporar captura autorizada de la entrevista S03. -->
+
 #### Segmento objetivo #2: Contratantes de empresas privadas
 
 <p align="justify">
@@ -7211,6 +7352,199 @@ En el cierre indicó que no encontró dificultades, pero recomendó incorporar u
 En la entrega AV2 no se registraron entrevistas con contratantes. Su realización queda programada para la siguiente iteración, junto con las preguntas exploratorias Q11 y Q12 del Question Backlog.
 
 </p>
+
+##### Entrevista C01
+
+**Datos del entrevistado**
+
+- **Código del participante:** C01
+- **Nombres y apellidos:** Pendiente
+- **Edad:** Pendiente
+- **Distrito de residencia:** Pendiente
+- **Segmento objetivo:** Contratante de empresa privada
+- **Ocupación:** Pendiente
+- **Experiencia:** Pendiente
+- **Fecha de entrevista:** Pendiente
+- **Entrevistador:** Pendiente
+- **Timing de inicio:** Pendiente
+- **Duración:** Pendiente
+- **Video:** Pendiente
+- **Estado:** Pendiente de ejecución
+
+**Objetivo y alcance de la entrevista**
+
+<p align="justify">
+
+La sesión estará orientada a evaluar si el contratante comprende la propuesta de valor de ArquiTech y localiza los beneficios y medios de contacto de la Landing Page. En Web se observará cómo consulta el estado y avance de una obra asignada, reconoce la maquinaria en mantenimiento y accede a las incidencias y al reporte semanal en PDF. La consulta desde Android y las preguntas de cierre permitirán explorar la utilidad percibida del seguimiento digital, la transparencia y la confianza en los datos.
+
+</p>
+
+**Resumen de la entrevista**
+
+<p align="justify">
+
+Pendiente de completar después de la sesión.
+
+</p>
+
+**Resultados por tarea**
+
+| #   | Tarea                                                                                 | Producto                    | Inicio en video | Resultado | Tiempo aprox. | Facilidad (SEQ) | Errores   | Solicitudes de ayuda | Observaciones |
+| --- | ------------------------------------------------------------------------------------- | --------------------------- | :-------------: | --------- | :-----------: | :-------------: | :-------: | :------------------: | ------------- |
+| L1  | Revisar la Landing Page e identificar la propuesta de valor.                          | Landing Page                | Pendiente       | Pendiente | Pendiente     | Pendiente       | Pendiente | Pendiente            | Pendiente |
+| L2  | Identificar los beneficios dirigidos a contratantes.                                  | Landing Page                | Pendiente       | Pendiente | Pendiente     | Pendiente       | Pendiente | Pendiente            | Pendiente |
+| L3  | Localizar la información de contacto.                                                 | Landing Page                | Pendiente       | Pendiente | Pendiente     | Pendiente       | Pendiente | Pendiente            | Pendiente |
+| W1  | Iniciar sesión con una cuenta de Contratante y abrir la obra asignada.                | Frontend Web Application    | Pendiente       | Pendiente | Pendiente     | Pendiente       | Pendiente | Pendiente            | Pendiente |
+| W1a | Consultar el estado y el avance de la obra.                                           | Frontend Web Application    | Pendiente       | Pendiente | Pendiente     | Pendiente       | Pendiente | Pendiente            | Pendiente |
+| W2  | Consultar la maquinaria asignada a la obra.                                           | Frontend Web Application    | Pendiente       | Pendiente | Pendiente     | Pendiente       | Pendiente | Pendiente            | Pendiente |
+| W2a | Identificar qué maquinaria se encuentra en mantenimiento.                             | Frontend Web Application    | Pendiente       | Pendiente | Pendiente     | Pendiente       | Pendiente | Pendiente            | Pendiente |
+| W4  | Consultar las incidencias pendientes.                                                 | Frontend Web Application    | Pendiente       | Pendiente | Pendiente     | Pendiente       | Pendiente | Pendiente            | Pendiente |
+| W5  | Consultar y descargar el reporte semanal en PDF.                                      | Frontend Web Application    | Pendiente       | Pendiente | Pendiente     | Pendiente       | Pendiente | Pendiente            | Pendiente |
+| M1  | Consultar el estado de la obra en Android.                                            | Frontend Mobile Application | Pendiente       | Pendiente | Pendiente     | Pendiente       | Pendiente | Pendiente            | Pendiente |
+| M2  | Consultar la maquinaria de la obra en Android.                                        | Frontend Mobile Application | Pendiente       | Pendiente | Pendiente     | Pendiente       | Pendiente | Pendiente            | Pendiente |
+| PC  | Explicar qué información aporta transparencia, le resulta útil y le genera confianza. | Entrevista                  | Pendiente       | Pendiente | Pendiente     | Pendiente       | Pendiente | Pendiente            | Pendiente |
+
+**Indicadores consolidados**
+
+| Indicador                              | Resultado |
+| -------------------------------------- | --------- |
+| Tareas completadas sin ayuda           | Pendiente |
+| Facilidad promedio (SEQ, 1 a 7)        | Pendiente |
+| Errores durante las tareas             | Pendiente |
+| Solicitudes de ayuda                   | Pendiente |
+| Probabilidad de recomendación (1 a 10) | Pendiente |
+
+<!-- Pendiente: incorporar captura autorizada de la entrevista C01. -->
+
+##### Entrevista C02
+
+**Datos del entrevistado**
+
+- **Código del participante:** C02
+- **Nombres y apellidos:** Pendiente
+- **Edad:** Pendiente
+- **Distrito de residencia:** Pendiente
+- **Segmento objetivo:** Contratante de empresa privada
+- **Ocupación:** Pendiente
+- **Experiencia:** Pendiente
+- **Fecha de entrevista:** Pendiente
+- **Entrevistador:** Pendiente
+- **Timing de inicio:** Pendiente
+- **Duración:** Pendiente
+- **Video:** Pendiente
+- **Estado:** Pendiente de ejecución
+
+**Objetivo y alcance de la entrevista**
+
+<p align="justify">
+
+La sesión evaluará la comprensión de los beneficios de ArquiTech para contratantes y el acceso al plan de servicio y a los medios de contacto. En la obra asignada se observará la consulta del consumo de cemento y la capacidad de distinguir un uso de una entrada reciente en el historial. Se explorará la identificación del responsable y la fecha cuando los datos estén disponibles para el rol, así como la confiabilidad percibida del PDF semanal y la comprensión de los permisos de consulta. En Android se observará el acceso al estado de la obra y al reporte disponible.
+
+</p>
+
+**Resumen de la entrevista**
+
+<p align="justify">
+
+Pendiente de completar después de la sesión.
+
+</p>
+
+**Resultados por tarea**
+
+| #   | Tarea                                                                                               | Producto                    | Inicio en video | Resultado | Tiempo aprox. | Facilidad (SEQ) | Errores   | Solicitudes de ayuda | Observaciones |
+| --- | --------------------------------------------------------------------------------------------------- | --------------------------- | :-------------: | --------- | :-----------: | :-------------: | :-------: | :------------------: | ------------- |
+| L1  | Revisar la Landing Page y explicar qué beneficios ofrece al contratante.                            | Landing Page                | Pendiente       | Pendiente | Pendiente     | Pendiente       | Pendiente | Pendiente            | Pendiente |
+| L3  | Localizar el plan de servicio y los medios de contacto.                                             | Landing Page                | Pendiente       | Pendiente | Pendiente     | Pendiente       | Pendiente | Pendiente            | Pendiente |
+| W1  | Iniciar sesión con una cuenta de Contratante y abrir la obra asignada.                              | Frontend Web Application    | Pendiente       | Pendiente | Pendiente     | Pendiente       | Pendiente | Pendiente            | Pendiente |
+| W3  | Consultar el consumo de cemento.                                                                    | Frontend Web Application    | Pendiente       | Pendiente | Pendiente     | Pendiente       | Pendiente | Pendiente            | Pendiente |
+| W3a | Localizar y revisar el historial de movimientos de materiales.                                      | Frontend Web Application    | Pendiente       | Pendiente | Pendiente     | Pendiente       | Pendiente | Pendiente            | Pendiente |
+| W3b | Diferenciar el último uso de una entrada reciente.                                                  | Frontend Web Application    | Pendiente       | Pendiente | Pendiente     | Pendiente       | Pendiente | Pendiente            | Pendiente |
+| W3c | Consultar el responsable y la fecha del movimiento cuando esos datos estén disponibles para el rol. | Frontend Web Application    | Pendiente       | Pendiente | Pendiente     | Pendiente       | Pendiente | Pendiente            | Pendiente |
+| W4  | Consultar las incidencias pendientes.                                                               | Frontend Web Application    | Pendiente       | Pendiente | Pendiente     | Pendiente       | Pendiente | Pendiente            | Pendiente |
+| W5  | Consultar y descargar el reporte semanal en PDF.                                                    | Frontend Web Application    | Pendiente       | Pendiente | Pendiente     | Pendiente       | Pendiente | Pendiente            | Pendiente |
+| W6  | Identificar qué acciones están disponibles para el Contratante.                                     | Frontend Web Application    | Pendiente       | Pendiente | Pendiente     | Pendiente       | Pendiente | Pendiente            | Pendiente |
+| M1  | Consultar el estado de la obra en Android.                                                          | Frontend Mobile Application | Pendiente       | Pendiente | Pendiente     | Pendiente       | Pendiente | Pendiente            | Pendiente |
+| M3  | Consultar el reporte disponible en Android.                                                         | Frontend Mobile Application | Pendiente       | Pendiente | Pendiente     | Pendiente       | Pendiente | Pendiente            | Pendiente |
+| PC  | Explicar qué datos sustentan la confianza, la trazabilidad y la utilidad del reporte.               | Entrevista                  | Pendiente       | Pendiente | Pendiente     | Pendiente       | Pendiente | Pendiente            | Pendiente |
+
+**Indicadores consolidados**
+
+| Indicador                              | Resultado |
+| -------------------------------------- | --------- |
+| Tareas completadas sin ayuda           | Pendiente |
+| Facilidad promedio (SEQ, 1 a 7)        | Pendiente |
+| Errores durante las tareas             | Pendiente |
+| Solicitudes de ayuda                   | Pendiente |
+| Probabilidad de recomendación (1 a 10) | Pendiente |
+
+<!-- Pendiente: incorporar captura autorizada de la entrevista C02. -->
+
+##### Entrevista C03
+
+**Datos del entrevistado**
+
+- **Código del participante:** C03
+- **Nombres y apellidos:** Pendiente
+- **Edad:** Pendiente
+- **Distrito de residencia:** Pendiente
+- **Segmento objetivo:** Contratante de empresa privada
+- **Ocupación:** Pendiente
+- **Experiencia:** Pendiente
+- **Fecha de entrevista:** Pendiente
+- **Entrevistador:** Pendiente
+- **Timing de inicio:** Pendiente
+- **Duración:** Pendiente
+- **Video:** Pendiente
+- **Estado:** Pendiente de ejecución
+
+**Objetivo y alcance de la entrevista**
+
+<p align="justify">
+
+La sesión estará orientada a explorar la comprensión de la propuesta de valor y la facilidad de navegación desde la Landing Page hasta la consulta de una obra con el rol Contratante. Se observará la localización del plan, la comprensión del mecanismo de solicitud de demostración y el acceso en Web al estado, la maquinaria, los materiales, las incidencias y el PDF semanal. La consulta del avance y la maquinaria en Android se complementará con preguntas de Q12 sobre funcionalidades indispensables, criterios de contratación, precio mensual y aprobación de la compra.
+
+</p>
+
+**Resumen de la entrevista**
+
+<p align="justify">
+
+Pendiente de completar después de la sesión.
+
+</p>
+
+**Resultados por tarea**
+
+| #    | Tarea                                                                                                 | Producto                    | Inicio en video | Resultado | Tiempo aprox. | Facilidad (SEQ) | Errores   | Solicitudes de ayuda | Observaciones |
+| ---- | ----------------------------------------------------------------------------------------------------- | --------------------------- | :-------------: | --------- | :-----------: | :-------------: | :-------: | :------------------: | ------------- |
+| L1   | Revisar la Landing Page e identificar la propuesta de valor y los beneficios para contratantes.       | Landing Page                | Pendiente       | Pendiente | Pendiente     | Pendiente       | Pendiente | Pendiente            | Pendiente |
+| L3   | Localizar el plan de servicio.                                                                        | Landing Page                | Pendiente       | Pendiente | Pendiente     | Pendiente       | Pendiente | Pendiente            | Pendiente |
+| L5   | Identificar cómo se solicita una demostración cuando la opción esté visible, sin enviar la solicitud. | Landing Page                | Pendiente       | Pendiente | Pendiente     | Pendiente       | Pendiente | Pendiente            | Pendiente |
+| W1   | Iniciar sesión como Contratante y abrir la obra asignada.                                             | Frontend Web Application    | Pendiente       | Pendiente | Pendiente     | Pendiente       | Pendiente | Pendiente            | Pendiente |
+| W1a  | Consultar el estado de la obra.                                                                       | Frontend Web Application    | Pendiente       | Pendiente | Pendiente     | Pendiente       | Pendiente | Pendiente            | Pendiente |
+| W2   | Consultar la maquinaria asignada.                                                                     | Frontend Web Application    | Pendiente       | Pendiente | Pendiente     | Pendiente       | Pendiente | Pendiente            | Pendiente |
+| W3   | Consultar la información de materiales de la obra.                                                    | Frontend Web Application    | Pendiente       | Pendiente | Pendiente     | Pendiente       | Pendiente | Pendiente            | Pendiente |
+| W4   | Consultar las incidencias pendientes.                                                                 | Frontend Web Application    | Pendiente       | Pendiente | Pendiente     | Pendiente       | Pendiente | Pendiente            | Pendiente |
+| W5   | Consultar y descargar el reporte semanal en PDF.                                                      | Frontend Web Application    | Pendiente       | Pendiente | Pendiente     | Pendiente       | Pendiente | Pendiente            | Pendiente |
+| M1   | Consultar el avance de la obra en Android.                                                            | Frontend Mobile Application | Pendiente       | Pendiente | Pendiente     | Pendiente       | Pendiente | Pendiente            | Pendiente |
+| M2   | Consultar la maquinaria de la obra en Android.                                                        | Frontend Mobile Application | Pendiente       | Pendiente | Pendiente     | Pendiente       | Pendiente | Pendiente            | Pendiente |
+| Q12a | Indicar qué funcionalidades considera indispensables para contratar.                                  | Entrevista                  | Pendiente       | Pendiente | Pendiente     | Pendiente       | Pendiente | Pendiente            | Pendiente |
+| Q12b | Explicar qué factores influyen en la contratación.                                                    | Entrevista                  | Pendiente       | Pendiente | Pendiente     | Pendiente       | Pendiente | Pendiente            | Pendiente |
+| Q12c | Indicar qué precio mensual consideraría razonable y bajo qué condiciones.                             | Entrevista                  | Pendiente       | Pendiente | Pendiente     | Pendiente       | Pendiente | Pendiente            | Pendiente |
+| Q12d | Identificar quién aprueba la contratación en la empresa.                                              | Entrevista                  | Pendiente       | Pendiente | Pendiente     | Pendiente       | Pendiente | Pendiente            | Pendiente |
+
+**Indicadores consolidados**
+
+| Indicador                              | Resultado |
+| -------------------------------------- | --------- |
+| Tareas completadas sin ayuda           | Pendiente |
+| Facilidad promedio (SEQ, 1 a 7)        | Pendiente |
+| Errores durante las tareas             | Pendiente |
+| Solicitudes de ayuda                   | Pendiente |
+| Probabilidad de recomendación (1 a 10) | Pendiente |
+
+<!-- Pendiente: incorporar captura autorizada de la entrevista C03. -->
 
 #### Limitaciones de la sesión
 
@@ -7222,14 +7556,14 @@ Los resultados corresponden a un solo participante y a una sesión virtual sin l
 
 <p align="justify">
 
-**Estado de ejecución para TB2.** El registro disponible corresponde a la entrevista AV2 de Oscar Vara, con alcance Landing Page y Frontend Web Application. El Project Statement del curso (periodo 202620, sección Validation Interviews) establece de 3 a 5 entrevistas por segmento. En el conteo de personas con entrevista registrada faltan de 2 a 4 supervisores y de 3 a 5 contratantes para llegar al rango oficial. Para cubrir Mobile según el diseño de 6.3.1, se planifican de 3 a 5 recorridos Android por segmento, ya que la sesión registrada no incluyó la aplicación móvil. Si el participante histórico vuelve para una sesión móvil, se conserva el mismo código para evitar duplicar personas.
+**Estado de ejecución para TB2.** El registro disponible corresponde a la entrevista AV2 de Oscar Vara (S01), con alcance Landing Page y Frontend Web Application. El Project Statement del curso (periodo 202620, sección Validation Interviews) establece de 3 a 5 entrevistas por segmento. Las sesiones S02, S03, C01, C02 y C03 están pendientes de ejecución. Para alcanzar el mínimo de tres personas por segmento se requieren las dos entrevistas de supervisores y las tres de contratantes previstas. El diseño de 6.3.1 prevé de 3 a 5 recorridos Android por segmento. Los recorridos planificados cubrirían a dos supervisores y tres contratantes, por lo que quedaría pendiente un recorrido adicional con un supervisor para alcanzar el mínimo de cobertura móvil. Si S01 participa en una sesión móvil complementaria, se mantiene su código y se contabiliza una sola persona.
 
 </p>
 
-| Segmento | Participantes registrados | Personas adicionales para el rango oficial | Evidencia pendiente |
-| --- | ---: | ---: | --- |
-| Supervisores de obra | 1 | 2 a 4 | Entrevistas con perfiles de distinta experiencia digital y recorridos con Android. |
-| Contratantes de empresas privadas | 0 | 3 a 5 | Entrevistas con cuentas de consulta y recorridos Web y Mobile. |
+| Segmento | Participantes registrados | Entrevistas planificadas | Participantes al completar el plan | Evidencia pendiente |
+| --- | ---: | --- | ---: | --- |
+| Supervisores de obra | 1 | S02 y S03 | 3 | Grabaciones, resultados por tarea y recorridos en Android. |
+| Contratantes de empresas privadas | 0 | C01, C02 y C03 | 3 | Grabaciones, resultados de consulta por tarea y recorridos en Android. |
 
 <p align="justify">
 
@@ -7304,6 +7638,22 @@ Las severidades de la entrevista se mantienen en la escala de 1 a 4 de la secci�
 Las primeras verificaciones con usuarios priorizan la asistencia por su severidad observada, la distinción entre alta y movimiento de materiales y la orientación inicial en personas con menor experiencia digital. Para cada verificación se registra el producto, la versión, el rol, la tarea, el resultado observado, la severidad y la heurística o principio correspondiente.
 
 </p>
+
+**Criterios de observación para las entrevistas planificadas**
+
+<p align="justify">
+
+La tabla identifica aspectos que se observarán en las nuevas sesiones. La severidad se asignará a los problemas que se documenten durante la evaluación. Los hallazgos de AV2 y las comprobaciones técnicas previas conservan su propio registro.
+
+</p>
+
+| Participantes y tareas | Heurística o criterio | Qué se observará |
+| --- | --- | --- |
+| S02, S03 y C01–C03 · Landing Page (L1–L3 y L5, según la sesión) | Comprensión de la propuesta de valor, consistencia, arquitectura de información, navegación y accesibilidad. | Comprensión espontánea del mensaje, identificación de beneficios según el rol y localización del plan, contacto o solicitud de demostración. Se observarán el idioma, las etiquetas y el acceso a los controles. |
+| S02 · Entrada y saldo (W2, W2a), incidencia (W6) y reporte (W7) | Visibilidad del estado del sistema, prevención de errores y control y libertad del usuario. | Distinción entre alta y entrada de un material, comprensión de la unidad, confirmación del cambio de saldo y reconocimiento del estado de la incidencia y de la descarga. |
+| S03 · Asistencia e historial (W4, W4a) y tareas (W5, W5a) | Visibilidad del estado del sistema, reconocimiento antes que recuerdo, ayuda y documentación. | Comprensión del filtro y del estado vacío, localización del historial e identificación de la prioridad sin depender de instrucciones del moderador. |
+| C01–C03 · Seguimiento de obra, historial y reporte (W1–W6, según la sesión) | Arquitectura de información, consistencia, permisos por rol y trazabilidad. | Identificación de la obra, del avance y de la maquinaria. En C02 se observarán la distinción entre entrada y uso, la consulta del responsable y la fecha cuando estén visibles y la comprensión del alcance de lectura. |
+| S02, S03 y C01–C03 · Consultas Android (M1–M3, según la sesión) y Q11 en supervisores | Navegación, accesibilidad, diseño inclusivo y estados de conectividad. | Legibilidad y localización de funciones en pantallas pequeñas, reconocimiento del estado de la información en Android y dificultades de conectividad referidas por los supervisores en Q11. |
 
 ## 6.4. Auditoría de Experiencias de Usuario
 
@@ -10675,6 +11025,11 @@ Las sesiones generales de 6.3 evalúan la comprensión y usabilidad del producto
 Las ejecuciones de 8.3.3 aportan evidencia técnica sobre las variantes y orientan el diseño de las tareas. La ejecución con participantes, la medición financiera y el seguimiento comercial permanecen pendientes de acuerdo con el alcance de cada tarjeta. La unidad observada, la versión, el entorno y las exclusiones se conservan para la interpretación de 8.4.1.
 
 </p>
+<p align="justify">
+
+Las cinco entrevistas generales planificadas en 6.3.1 incluirán observaciones cualitativas sobre flujos relacionados con el To-Be y preguntas exploratorias de acuerdo con el segmento. La validación general examinará la comprensión y la usabilidad del producto disponible. La observación cualitativa To-Be ayudará a identificar barreras y a precisar preguntas para los ensayos. La verificación técnica de 8.3.3 seguirá vinculada a los recorridos y entornos en que se obtuvo. Una sesión general podrá aportar a ambos registros cualitativos, pero solo se incorporará a un experimento controlado si cumple su protocolo de selección, asignación, condiciones, escala y medición. El contraste de hipótesis y la evaluación financiera se mantienen sujetos a sus indicadores y fuentes previstas.
+
+</p>
 </div>
 
 #### 8.3.4.1. Diseño de Entrevistas
@@ -10738,6 +11093,24 @@ Q11 recoge ejemplos recientes de trabajo en campo y oficina antes de EC08. Q12 e
 </p>
 </div>
 
+**Trazabilidad de las entrevistas planificadas**
+
+| Participante | Segmento | Funcionalidades evaluadas | Experimentos y preguntas relacionados | Tipo de evidencia |
+| --- | --- | --- | --- | --- |
+| S02 | Supervisor | Materiales, reportes, incidencias y conectividad. | EC01, EC06, EC07, EC08 y Q11. | Cualitativa y observación de tareas. EC07 se explora mediante el flujo de incidencias y EC08 mediante Q11. |
+| S03 | Supervisor | Asistencia, tareas prioritarias, incidencias y conectividad. | EC02, EC03, EC07, EC08 y Q11. | Cualitativa y observación de tareas. EC07 se explora mediante el flujo de incidencias y EC08 mediante Q11. |
+| C01 | Contratante | Seguimiento, maquinaria, incidencias y reportes. | EC04, EC07 y EC10. | Cualitativa y observación de tareas, con revisión de la propuesta de valor y de la consulta de incidencias. |
+| C02 | Contratante | Historial, materiales y trazabilidad. | EC04, EC05 y EC10. | Cualitativa y observación de tareas, con revisión de la propuesta de valor y de los datos de trazabilidad visibles para el rol. |
+| C03 | Contratante | Facilidad de uso, propuesta de valor e intención de contratación. | EC04, EC09, EC10 y Q12. | Cualitativa y exploratoria. La observación de facilidad de uso solo será parte de EC09 si se cumplen los requisitos de primer uso y asignación previa. |
+
+<div style="text-align: justify;">
+<p align="justify">
+
+La revisión cualitativa de incidencias mantiene pendiente el piloto de dos semanas de EC07. Las respuestas a Q11 orientarán el ensayo de EC08, que requiere condiciones comparables de desconexión, recuperación de red y verificación de integridad y sincronización. La revisión de la Landing Page y las respuestas a Q12 se interpretarán en su alcance cualitativo. Para EC10 se requieren visitas únicas, solicitudes recibidas y calificadas y gasto atribuible a cada variante. F01–F03 se calcularán con los registros operativos y económicos definidos en 8.2.
+
+</p>
+</div>
+
 #### 8.3.4.2. Registro de Entrevistas
 
 <div style="text-align: justify;">
@@ -10759,10 +11132,36 @@ La evidencia disponible para EC01–EC10 corresponde a recorridos automatizados 
 <div style="text-align: justify;">
 <p align="justify">
 
-Después de cada sesión se registran el código del participante, el segmento, la condición asignada, la versión, las tareas, los tiempos, los errores, la ayuda, los resultados, las limitaciones y las referencias autorizadas a video y capturas. Los datos de seguimiento, conciliación o adquisición se vinculan con su unidad de análisis. Para cada experimento se documentan los denominadores, las exclusiones y los costos aplicables antes de interpretar los resultados.
+Después de cada sesión se registran el código del participante, el segmento, la versión, las tareas, los tiempos, los errores, la ayuda, los resultados, las limitaciones y las referencias autorizadas a video y capturas. Cuando corresponda, se registra también la condición asignada. Los datos de seguimiento, conciliación o adquisición se vinculan con su unidad de análisis. Para cada experimento se documentan los denominadores, las exclusiones y los costos aplicables antes de interpretar los resultados.
 
 </p>
 </div>
+
+**Observaciones To-Be previstas por participante**
+
+<div style="text-align: justify;">
+<p align="justify">
+
+Los códigos remiten a los registros individuales de 6.3.2. Las cinco sesiones se han planificado para observación cualitativa y carecen de una asignación experimental. La condición se consignará únicamente cuando exista una asignación conforme al protocolo aplicable. El timing identificará el inicio del fragmento To-Be dentro de la grabación consolidada.
+
+</p>
+</div>
+
+| Participante | Segmento | Experimentos y preguntas relacionados | Funcionalidades previstas | Objetivo de la observación | Tipo de evidencia esperada | Condición experimental | Estado de ejecución |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| [S02](#entrevista-s02) | Supervisor | EC01, EC06, EC07, EC08 y Q11. | Inventario, reporte semanal, incidencias y conectividad. | Observar cómo verifica la entrada, el saldo y el reporte, y conocer cómo registra información con conectividad limitada. | Observación cualitativa de tareas y respuestas a Q11. | Sin asignación | Pendiente de ejecución |
+| [S03](#entrevista-s03) | Supervisor | EC02, EC03, EC07, EC08 y Q11. | Asistencia, historial, tareas prioritarias, incidencias y conectividad. | Observar el registro de asistencia y el criterio de prioridad, y conocer las prácticas de registro sin conexión. | Observación cualitativa de tareas y respuestas a Q11. | Sin asignación | Pendiente de ejecución |
+| [C01](#entrevista-c01) | Contratante | EC04, EC07 y EC10. | Seguimiento de obra, maquinaria, incidencias, reporte y propuesta de valor. | Observar el acceso a la información de obra y explorar cómo se forma la confianza en el seguimiento digital. | Observación cualitativa de tareas y respuestas de cierre. | Sin asignación | Pendiente de ejecución |
+| [C02](#entrevista-c02) | Contratante | EC04, EC05 y EC10. | Consumo, movimientos, historial, reporte, permisos y propuesta de valor. | Observar si distingue entradas y usos e interpreta los datos de trazabilidad disponibles para su rol. | Observación cualitativa de tareas y respuestas de cierre. | Sin asignación | Pendiente de ejecución |
+| [C03](#entrevista-c03) | Contratante | EC04, EC09, EC10 y Q12. | Navegación, seguimiento, propuesta de valor, demostración y criterios de contratación. | Explorar la facilidad de navegación, la comprensión del mecanismo de contacto y las condiciones de una posible contratación. | Observación cualitativa de tareas y respuestas exploratorias a Q12. | Sin asignación | Pendiente de ejecución |
+
+| Participante | Resultados observados | Tiempo | Errores | Solicitudes de ayuda | Respuestas a preguntas exploratorias | Limitaciones | Captura | Enlace del video | Timing |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| S02 | Pendiente | Pendiente | Pendiente | Pendiente | Pendiente (Q11) | Pendiente | Pendiente <!-- Pendiente: incorporar captura To-Be autorizada de S02. --> | Pendiente | Pendiente |
+| S03 | Pendiente | Pendiente | Pendiente | Pendiente | Pendiente (Q11) | Pendiente | Pendiente <!-- Pendiente: incorporar captura To-Be autorizada de S03. --> | Pendiente | Pendiente |
+| C01 | Pendiente | Pendiente | Pendiente | Pendiente | Pendiente (preguntas de cierre) | Pendiente | Pendiente <!-- Pendiente: incorporar captura To-Be autorizada de C01. --> | Pendiente | Pendiente |
+| C02 | Pendiente | Pendiente | Pendiente | Pendiente | Pendiente (preguntas de cierre) | Pendiente | Pendiente <!-- Pendiente: incorporar captura To-Be autorizada de C02. --> | Pendiente | Pendiente |
+| C03 | Pendiente | Pendiente | Pendiente | Pendiente | Pendiente (Q12) | Pendiente | Pendiente <!-- Pendiente: incorporar captura To-Be autorizada de C03. --> | Pendiente | Pendiente |
 
 ## 8.4. Experiment Aftermath & Analysis
 
@@ -10853,6 +11252,33 @@ El caso de referencia favorable de EC05 no anula los errores detectados al busca
 | H08 | El contrato posterior permite reconocer reintentos por `clientRequestId` y devolver conflicto si cambia el contenido. El lote histórico corresponde a la versión anterior. Hace falta verificar la integración con la versión distribuida de Android y un API compatible, y ejecutar el ensayo con supervisores después de Q11. |
 | H09 | La guía de la vista mejorada identifica la obra de trabajo. El estudio de primer uso aún requiere personas nuevas, asignación independiente y medición de ayuda. |
 | H10 | Se corrigió la continuidad de la página, del idioma y del contacto. Faltan atribución, recepción, calificación y gasto comercial para M11/F03. |
+
+**Incorporación de la evidencia de las entrevistas planificadas**
+
+<p align="justify">
+
+Una vez realizadas las sesiones, las observaciones de 8.3.4.2 se contrastarán con los criterios de cada Experiment Card y con los resultados técnicos documentados. El análisis cualitativo identificará qué tareas se comprendieron, qué dificultades surgieron y qué limitaciones se observaron por rol. La incorporación de estas observaciones conservará la procedencia y la unidad de cada evidencia.
+
+</p>
+
+| Experimento | Observaciones previstas para el análisis | Evidencia necesaria para contrastar la hipótesis |
+| --- | --- | --- |
+| EC01 | S02. Distinción entre alta y entrada, y verificación del saldo. | Operaciones comparables por condición, acierto al primer intento y costo de corrección (M01, F01). |
+| EC02 | S03. Registro de asistencia y consulta de tardanzas en el historial. | Completitud por jornada, condiciones comparables y costo de registro y corrección (M02, F01). |
+| EC03 | S03. Asignación de una actividad e identificación de una tarea prioritaria. | Acierto y tiempo en los casos de referencia, junto con el costo de coordinación (M03, F01). |
+| EC04 | C01–C03. Consulta de la obra, localización de su estado y acceso al reporte por el rol Contratante. | Consultas comparables con registro de autonomía, tiempo y costo de atención (M04, F01). |
+| EC05 | C02. Distinción entre último uso y entrada reciente y reconocimiento del responsable y la fecha cuando estén visibles. | Casos comparables con respuestas de referencia, tiempo de resolución y costo de búsqueda (M05, F01). |
+| EC06 | S02. Generación, verificación y utilidad percibida del reporte. | Comparación entre preparación manual y asistida con registro de tiempo, completitud y costo (M06, M07, F02). |
+| EC07 | S02, S03 y C01. Comprensión del registro o la consulta de incidencias. | Piloto longitudinal de dos semanas con eventos, tiempos de detección y costos de seguimiento (M08, F01). |
+| EC08 | S02 y S03. Respuestas a Q11 sobre registro en obra, dispositivos y cortes de conexión. | Ensayo con cortes comparables, verificación de persistencia y sincronización íntegra y costo de reproceso (M09, F01). |
+| EC09 | C03. Observación exploratoria de la facilidad de navegación. | Usuarios nuevos, asignación previa, primera tarea y registro de ayuda y costo de capacitación (M10, F01). |
+| EC10 | C01–C03. Comprensión de la propuesta de valor y, en C03, respuestas a Q12 sobre contratación y disposición de pago. | Visitas únicas por variante, solicitudes recibidas y calificadas, y gasto atribuible (M11, F03). |
+
+<p align="justify">
+
+Las observaciones y las intenciones declaradas se incorporarán como evidencia cualitativa. Las conversiones comerciales se medirán mediante solicitudes recibidas y calificadas, y los indicadores financieros mediante los registros de costos o de gasto de adquisición correspondientes. H01–H10 permanecen inconclusas hasta contar con evidencia suficiente en las condiciones y escalas previstas.
+
+</p>
 
 #### 8.4.1.4. Matriz de medición, incertidumbre y decisión
 
@@ -11075,10 +11501,25 @@ El recorrido comienza en la Landing Page, con los beneficios por segmento y las 
 </p>
 <p align="justify">
 
+El alcance previsto relaciona la propuesta de valor de Foundex con las funciones de la Frontend Web Application y la Frontend Mobile Application. Desde el rol Supervisor se mostrará la gestión de materiales, trabajadores y asistencia, el seguimiento de tareas y el registro de maquinaria e incidencias, así como la generación de reportes. Desde el rol Contratante se mostrará el seguimiento de una obra asignada mediante la consulta del avance, la maquinaria, las incidencias y el reporte semanal.
+
+</p>
+<p align="justify">
+
 La actualización del video está pendiente de grabación. La edición final incorporará opiniones autorizadas de participantes de ambos segmentos, de acuerdo con el Anexo C del Project Statement. Quedan pendientes la opinión del contratante, la autorización de uso del extracto del supervisor o su nueva grabación, la duración definitiva, las publicaciones y la captura del video.
 
 </p>
 </div>
+
+- **Nombre oficial del video:** Pendiente.
+- **Enlace:** Pendiente.
+- **Duración:** Pendiente.
+- **Fecha de publicación:** Pendiente.
+- **Testimonio autorizado de un supervisor:** Pendiente.
+- **Testimonio autorizado de un contratante:** Pendiente.
+- **Captura:** Pendiente.
+
+<!-- Pendiente: incorporar captura de About-the-Product Intro Video. -->
 
 # Conclusiones
 
@@ -11177,9 +11618,26 @@ La evidencia de 5.2.5 corresponde a la distribución de un APK anterior. El work
 
 <p align="justify">
 
+En la validación prevista se invitará a los testers mediante Firebase App Distribution. Tras aceptar la invitación, descargarán el APK, lo instalarán en Android e iniciarán sesión con la cuenta asignada. El Supervisor gestionará registros de una obra de prueba y el Contratante consultará la información permitida de su obra. Se anotarán el resultado de las tareas, los errores de acceso o instalación y las observaciones por dispositivo y rol. En la comprobación de conectividad se registrarán el estado durante la pérdida y la recuperación de red, la persistencia del borrador y, cuando el entorno lo permita, el resultado de la sincronización.
+
+</p>
+
+<p align="justify">
+
 La grabación y la validación con testers de esta versión están pendientes. El registro de la sesión incluirá los dispositivos, la versión distribuida, la comprobación de instalación e inicio de sesión, el resultado de las tareas por rol y las limitaciones de conectividad. La evidencia del video incluirá la duración, una captura y el enlace autorizado.
 
 </p>
+
+- **Versión de la aplicación:** Pendiente.
+- **Fecha de validación:** Pendiente.
+- **Testers participantes:** Pendiente.
+- **Dispositivos utilizados:** Pendiente.
+- **Resultados:** Pendiente.
+- **Duración del video:** Pendiente.
+- **Enlace:** Pendiente.
+- **Captura:** Pendiente.
+
+<!-- Pendiente: incorporar captura autorizada de Video App Validation. -->
 
 # Bibliografía
 
