@@ -6983,6 +6983,7 @@ El entrevistador se presenta, explica que la sesión forma parte de un trabajo a
 
 </p>
 
+- ¿Autoriza que se graben la pantalla y el audio para la revisión académica de la sesión?
 - ¿Cuál es su nombre y apellido?
 - ¿Cuántos años tiene?
 - ¿En qué distrito reside?
@@ -7100,7 +7101,7 @@ Antes de cada sesión se verifican las cuentas de prueba, la versión accesible 
 
 <p align="justify">
 
-Los guiones de [Supervisores de obra](docs/validation/validation-interviews-supervisors.md) y [Contratantes de empresas privadas](docs/validation/validation-interviews-contractors.md) contienen las instrucciones textuales, los datos de prueba y las comprobaciones de TB2. El formato aplicado en AV2 se conserva como referencia de la sesión ya realizada.
+Para la comprobación de los resultados se fijan saldos iniciales, estados de asistencia, incidentes y periodos del reporte antes de cada sesión. El observador verifica el saldo después de W2 para el supervisor y comprueba la obra y la semana que figuran en el PDF de W5 para el contratante. Ante una pausa, el moderador puede preguntar «¿Qué está pensando ahora?». Al finalizar cada tarea pregunta «Del 1, muy difícil, al 7, muy fácil, ¿qué tan fácil fue esta tarea?».
 
 </p>
 
@@ -7232,7 +7233,7 @@ Los resultados corresponden a un solo participante y a una sesión virtual sin l
 
 <p align="justify">
 
-La [ficha de registro de validación general](docs/validation/validation-interview-record-template.md) se completa después de cada sesión. La evidencia autorizada se consolida en Microsoft Stream con enlace privado, captura, timing y duración por entrevista, según el Anexo C. Se conserva el enlace histórico de AV2.
+Para cada nueva entrevista se registran el código y los datos autorizados del participante, el segmento, la fecha, el entrevistador, el producto y la versión evaluada. El resumen incluye el resultado por tarea, los tiempos, los errores, la ayuda solicitada, la facilidad percibida y las limitaciones. La evidencia autorizada se consolida en Microsoft Stream con enlace privado, captura, timing y duración por entrevista, según el Anexo C. Se conserva el enlace histórico de AV2.
 
 </p>
 
@@ -7300,7 +7301,7 @@ Las severidades de la entrevista se mantienen en la escala de 1 a 4 de la secci�
 
 <p align="justify">
 
-El seguimiento utiliza la [lista de comprobación heurística](docs/validation/heuristic-evaluation-checklist.md). Las primeras verificaciones con usuarios priorizan la asistencia por su severidad observada, la distinción entre alta y movimiento de materiales y la orientación inicial en personas con menor experiencia digital.
+Las primeras verificaciones con usuarios priorizan la asistencia por su severidad observada, la distinción entre alta y movimiento de materiales y la orientación inicial en personas con menor experiencia digital. Para cada verificación se registra el producto, la versión, el rol, la tarea, el resultado observado, la severidad y la heurística o principio correspondiente.
 
 </p>
 
@@ -10671,7 +10672,7 @@ Las sesiones generales de 6.3 evalúan la comprensión y usabilidad del producto
 </p>
 <p align="justify">
 
-Las ejecuciones de 8.3.3 aportan evidencia técnica sobre las variantes y orientan el guion. La ejecución con participantes, la medición financiera y el seguimiento comercial permanecen pendientes de acuerdo con el alcance de cada tarjeta. La unidad observada, la versión, el entorno y las exclusiones se conservan para la interpretación de 8.4.1.
+Las ejecuciones de 8.3.3 aportan evidencia técnica sobre las variantes y orientan el diseño de las tareas. La ejecución con participantes, la medición financiera y el seguimiento comercial permanecen pendientes de acuerdo con el alcance de cada tarjeta. La unidad observada, la versión, el entorno y las exclusiones se conservan para la interpretación de 8.4.1.
 
 </p>
 </div>
@@ -10707,15 +10708,32 @@ Las sesiones de inventario, asistencia y tareas se pueden agrupar si se mantiene
 </p>
 </div>
 
+**Escenarios, tareas y preguntas por experimento**
+
+| Experimento | Escenario y tarea | Preguntas de seguimiento | Comprobación |
+| --- | --- | --- | --- |
+| EC01 | En una obra con saldo conocido, el supervisor registra las entradas y los usos indicados y verifica el saldo después de cada movimiento. | ¿Qué le indicó que la cantidad y el tipo de movimiento eran correctos? | Contrastar la primera confirmación, el historial y el saldo esperado. Registrar intentos y correcciones. |
+| EC02 | Para una jornada sin asistencia previa, el supervisor registra los estados de los 12 trabajadores de una nómina ficticia. | ¿Cómo se aseguró de que todos quedaron registrados? | Contrastar cada trabajador y estado con la nómina y registrar el tiempo de corrección. |
+| EC03 | Con varias tareas pendientes y vencimientos distintos, el supervisor identifica la tarea que requiere atención primero e indica su fecha límite según la regla de prioridad del caso. | ¿Qué dato le permitió decidir qué atender primero? | Comparar la respuesta del caso de referencia con la prioridad y el vencimiento esperados. |
+| EC04 | En una obra asignada, el contratante consulta el estado, el avance y el reporte semanal vigente sin contactar al supervisor. | ¿Qué revisó primero? ¿Qué información habría consultado al supervisor? | Verificar las respuestas, el periodo del reporte y las solicitudes de ayuda. |
+| EC05 | Ante una diferencia de stock, el participante localiza el último uso aunque exista una entrada más reciente, e identifica quién lo registró y en qué fecha. | ¿Qué dato le permitió distinguir un uso de una entrada? | Contrastar el tipo de movimiento, el responsable y la fecha con los datos de referencia. |
+| EC06 | El supervisor prepara un reporte semanal con los campos requeridos y datos de complejidad equivalente. En A consolida los datos fuente sin acceso al reporte generado. En B utiliza la generación asistida. | ¿Qué verificó antes de darlo por terminado? | Comprobar el método empleado, la completitud del reporte y los tiempos de elaboración, revisión y corrección. |
+| EC07 | Durante el periodo asignado, el participante revisa su obra y confirma qué incidencia crítica detectó y cuándo la vio. | ¿En qué se basó para identificar qué requería atención? | Registrar las horas del evento y de su detección, y verificar que los avisos de B se actualicen sin una recarga impuesta. |
+| EC08 | Con el catálogo cargado en Android y ante cortes de red equivalentes, el supervisor procesa cinco movimientos por condición y comprueba el resultado al recuperar la conexión. | ¿Cómo supo qué quedó guardado y qué estaba pendiente? | Confirmar que el API admite la sincronización idempotente para B. Contrastar el reingreso en A y la persistencia, el historial, el saldo y la unicidad de los movimientos en B. |
+| EC09 | En su primer uso, el participante abre la obra asignada y averigua cuánto material está disponible para una partida. | ¿Qué le indicó por dónde empezar? | Comprobar el saldo consultado y registrar el tiempo, la ayuda y el esfuerzo de capacitación. |
+| EC10 | Los visitantes navegan la página según la variante asignada. Una revisión moderada independiente evalúa la comprensión del mensaje y de la solicitud de demostración. | ¿Qué beneficio reconoce para su rol? ¿Qué espera que ocurra al solicitar una demostración? ¿Llegó a enviar la solicitud? | En el experimento comercial, registrar visitas únicas, solicitudes recibidas y calificadas y gasto por variante. Las respuestas de la revisión moderada se analizan por separado. |
+
 **Preguntas exploratorias del Question Backlog (8.1.3–8.1.4)**
 
 - **Q11 — Supervisores:** ¿En qué momentos de la jornada, desde qué dispositivo y con qué conectividad registran los supervisores la información de obra?
+  - ¿Cómo realizó su último registro de obra, desde que ocurrió el hecho hasta que quedó guardado? ¿Qué hizo la última vez que perdió la señal? ¿Tuvo que registrar el dato de nuevo?
 - **Q12 — Responsables de contratación o decisión de compra:** ¿Qué precio mensual y qué funcionalidades consideran suficientes las pymes constructoras para pagar la suscripción de ArquiTech?
+  - ¿Qué herramientas pagan hoy y cómo tomaron esa decisión? ¿Qué funciones serían imprescindibles? ¿Qué importe podrían evaluar y bajo qué condiciones? ¿Quién aprueba el gasto? ¿Qué impediría contratar?
 
 <div style="text-align: justify;">
 <p align="justify">
 
-Q11 recoge ejemplos recientes de trabajo en campo y oficina antes de EC08. Q12 explora funciones necesarias, alternativas, presupuesto y proceso de compra. La disposición declarada de pago se registra como evidencia cualitativa. Los [guiones para supervisores](docs/validation/to-be-validation-interviews-supervisors.md) y [contratantes](docs/validation/to-be-validation-interviews-contractors.md) especifican tareas, preguntas, controles de versión y evidencia por experimento.
+Q11 recoge ejemplos recientes de trabajo en campo y oficina antes de EC08. Q12 explora funciones necesarias, alternativas, presupuesto y proceso de compra. La disposición declarada de pago se registra como evidencia cualitativa. Al cierre de las sesiones moderadas se pregunta «¿En qué paso necesitó apoyo?», «¿Qué tuvo que hacer dos veces?» y «¿Qué información faltó para confiar en su respuesta?».
 
 </p>
 </div>
@@ -10741,7 +10759,7 @@ La evidencia disponible para EC01–EC10 corresponde a recorridos automatizados 
 <div style="text-align: justify;">
 <p align="justify">
 
-Después de cada sesión se completa la [ficha de validación To-Be](docs/validation/to-be-validation-record-template.md) con código, segmento, asignación, versión, tiempos, errores, ayuda, resultado, métricas, limitaciones y referencias autorizadas a video y capturas. Los datos de seguimiento, conciliación o adquisición se anexan con su unidad de análisis. El [registro de evidencias pendientes](docs/validation/pending-validation-evidence.md) indica las comprobaciones necesarias antes de consolidar cada bloque.
+Después de cada sesión se registran el código del participante, el segmento, la condición asignada, la versión, las tareas, los tiempos, los errores, la ayuda, los resultados, las limitaciones y las referencias autorizadas a video y capturas. Los datos de seguimiento, conciliación o adquisición se vinculan con su unidad de análisis. Para cada experimento se documentan los denominadores, las exclusiones y los costos aplicables antes de interpretar los resultados.
 
 </p>
 </div>
@@ -10840,7 +10858,7 @@ El caso de referencia favorable de EC05 no anula los errores detectados al busca
 
 | Indicador              | Evidencia disponible                                                                         | Qué falta para concluir conforme al diseño                                                                                             |
 | ---------------------- | -------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------- |
-| **M01, M02, M03, M05** | Cocientes técnicos en casos de la cohorte; EC05 además presenta errores en tareas múltiples. | Ejecución con unidades humanas previstas, intentos y tiempos del guion, respuestas completas y comprobación por participante.          |
+| **M01, M02, M03, M05** | Cocientes técnicos en casos de la cohorte; EC05 además presenta errores en tareas múltiples. | Ejecución con las unidades previstas, registro de intentos y tiempos por tarea, respuestas completas y comprobación por participante.     |
 | **M04, M10**           | Objetivos técnicos cumplidos, sin registro independiente de ayuda.                           | Tareas moderadas con participantes y medición externa de solicitudes de ayuda.                                                         |
 | **M06**                | Dos pares de tiempos de reportes correctos, registrados en recorridos asistidos por IA.      | Ocho sesiones previstas, tiempo de elaboración manual y asistida realmente comparable, con orden contrabalanceado.                     |
 | **M07**                | Campos verificados en **2/2 A** y **7/7 B** reportes válidos por método.                     | Denominadores completos del ensayo operativo y verificación de todos los reportes, también los intentos incorrectos.                   |
@@ -11057,7 +11075,7 @@ El recorrido comienza en la Landing Page, con los beneficios por segmento y las 
 </p>
 <p align="justify">
 
-La actualización del video está pendiente de grabación. El [guion de About-the-Product](docs/validation/about-the-product-video-script.md) especifica escenas, narración y capturas requeridas. La edición final incorporará opiniones autorizadas de participantes de ambos segmentos, de acuerdo con el Anexo C del Project Statement. Quedan pendientes la opinión del contratante, la autorización de uso del extracto del supervisor o su nueva grabación, la duración definitiva, las publicaciones y la captura del video.
+La actualización del video está pendiente de grabación. La edición final incorporará opiniones autorizadas de participantes de ambos segmentos, de acuerdo con el Anexo C del Project Statement. Quedan pendientes la opinión del contratante, la autorización de uso del extracto del supervisor o su nueva grabación, la duración definitiva, las publicaciones y la captura del video.
 
 </p>
 </div>
@@ -11159,7 +11177,7 @@ La evidencia de 5.2.5 corresponde a la distribución de un APK anterior. El work
 
 <p align="justify">
 
-La grabación y la validación con testers de esta versión están pendientes. El [guion de Video App Validation](docs/validation/app-validation-video-script.md) contiene la pauta de distribución, instalación, recorrido por rol y comprobación de resultados. Una vez ejecutada la sesión se registrarán los dispositivos, la versión, los resultados, las limitaciones, la duración, la captura y el enlace autorizado del video.
+La grabación y la validación con testers de esta versión están pendientes. El registro de la sesión incluirá los dispositivos, la versión distribuida, la comprobación de instalación e inicio de sesión, el resultado de las tareas por rol y las limitaciones de conectividad. La evidencia del video incluirá la duración, una captura y el enlace autorizado.
 
 </p>
 
