@@ -7213,6 +7213,23 @@ Los resultados corresponden a un solo participante y a una sesión virtual sin l
 
 </p>
 
+<p align="justify">
+
+**Estado de ejecución para TB2.** El registro disponible corresponde a la entrevista AV2 de Oscar Vara, con alcance Landing Page y Frontend Web Application. La planificación vigente de 6.3.1 contempla de 3 a 5 personas por segmento. Para completar esa cobertura prevista faltan de 2 a 4 supervisores y de 3 a 5 contratantes. Para el recorrido móvil de validación general faltan de 3 a 5 sesiones por segmento con el APK, ya que la sesión registrada no incluyó Mobile. Si el participante histórico vuelve para una sesión móvil, se conserva el mismo código para evitar duplicar personas. Las cantidades son de planificación del equipo y se deben contrastar con el Project Statement oficial, cuya copia no se encontró en las fuentes locales revisadas.
+
+</p>
+
+| Segmento | Participantes registrados | Sesiones adicionales previstas | Evidencia pendiente |
+| --- | ---: | ---: | --- |
+| Supervisores de obra | 1 | 2 a 4 | Entrevistas con perfiles de distinta experiencia digital y recorridos con Android. |
+| Contratantes de empresas privadas | 0 | 3 a 5 | Entrevistas con cuentas de consulta y recorridos Web y Mobile. |
+
+<p align="justify">
+
+La [ficha de registro de validación general](docs/validation/validation-interview-record-template.md) se completa después de cada sesión. El informe incorpora únicamente registros y capturas que cuenten con respaldo y autorización.
+
+</p>
+
 ### 6.3.3. Evaluaciones según heurísticas
 
 <p align="justify">
