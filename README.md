@@ -7268,6 +7268,36 @@ En conjunto, la sesión aporta evidencia favorable sobre la facilidad de uso de 
 
 </p>
 
+**Seguimiento de los hallazgos de AV2 en TB2**
+
+<p align="justify">
+
+Las severidades de la entrevista se mantienen en la escala de 1 a 4 de la sección 6.4.2.3. Las observaciones de AV2 se compararon con la implementación local de Landing Page y Web, y con las pruebas y capturas documentadas en 6.1 y 8.3.3.2–8.3.3.3. La inspección Mobile se incorpora como nueva evidencia técnica. Su impacto en usuarios permanece pendiente de observación.
+
+</p>
+
+| Hallazgo de AV2 | Severidad | Implementación y verificación disponible | Validación pendiente y trazabilidad |
+| --- | :---: | --- | --- |
+| 1. Idioma inicial | 2 | Landing recuerda el idioma elegido y usa el idioma preferido del navegador, con español cuando la preferencia principal no es inglés. El contraste de interfaz y el cambio de idioma se documentan en 6.1 y 6.4.2.4, hallazgo 14. | Repetir el primer vistazo con perfiles hispanohablantes y revisar en ambos idiomas que navegación, CTA y formulario sean coherentes. EC10 / TB-HU10. |
+| 2. Alta en lugar de entrada | 2 | Web distingue las columnas «Ingresado» y «Disponible» y el flujo guiado valida cantidad y stock. Los cambios de formulación y validación tienen respaldo técnico en 6.1 y 6.4.2.4. La sugerencia de materiales de nombre similar sigue pendiente de verificar. | Observar si se registra una compra en el material existente y si el usuario distingue alta, entrada y uso. HS1, EC01 / TB-HU01; EC05 para historial. |
+| 3. Formato de RUC | 1 | La auditoría documenta texto de ayuda y un ejemplo de longitud antes del error. Debe comprobarse en el formulario y estado en que se produjo la dificultad. Véase el hallazgo 19 de 6.4.2.4. | Verificar comprensión del formato, prefijos y recuperación ante un dato inválido con teclado y lector de pantalla. |
+| 4. Orientación inicial | 2 | La vista mejorada de Web incluye «Primeros pasos» por rol e identifica la obra de la guía. La corrección se documenta en 8.3.3.3 y 6.4.2.4, hallazgo 11. | Aplicar EC09 con usuarios nuevos y registrar ayuda, tiempo y autonomía. TB-HU09. |
+| 5. Estado vacío de Asistencia | 3 | Web ofrece «Mostrando: hoy», un estado vacío específico y acciones para registrar asistencia o ver días anteriores. La prueba unitaria UT-32 y la prueba de integración de 6.1 respaldan este estado con datos controlados. | Observar si el supervisor distingue ausencia de registros, filtro activo y fallo de conexión, y si el contratante entiende el alcance de su acceso. EC02 / TB-HU02. |
+
+**Inspección técnica por producto**
+
+| Producto | Heurísticas y elementos inspeccionados | Comprobación pendiente |
+| --- | --- | --- |
+| Landing Page | Coherencia de mensajes ES/EN, acceso Web en navegación móvil y visibilidad del formulario EC10. El formulario anuncia que abrirá un correo y ofrece copiar el destino. | Revisar orden de foco, estados de validación y continuidad con y sin un cliente de correo configurado. El envío y la recepción se verifican por separado. EC10 / Q15. |
+| Frontend Web Application | Vista de tarjetas en pantallas estrechas, campos obligatorios con `aria-required`, acciones por rol y aviso para seleccionar una obra. Las pruebas de auditoría cubren estos comportamientos en escenarios controlados. | Confirmar con ambos roles la navegación por teclado, la lectura de etiquetas y errores y la comprensión de la jerarquía de obra y módulos. EC04 / EC09. |
+| Aplicación móvil | Navegación por obra y rol, texto ampliado, alto contraste, reducción de movimiento e idioma. Mobile incluye estados de borrador y verificación de conexión para Supervisor. Las suites de roles y navegación y la evidencia histórica EC08 respaldan escenarios técnicos acotados. | Evaluar en Android físico la navegación con TalkBack, la lectura con texto ampliado y la comprensión de estados sin red, pendiente de envío y conflicto. Conciliar historial y saldo en un entorno compatible. EC08 / TB-HU08. |
+
+<p align="justify">
+
+El seguimiento utiliza la [lista de comprobación heurística](docs/validation/heuristic-evaluation-checklist.md). Las primeras verificaciones con usuarios priorizan la asistencia por su severidad observada, la distinción entre alta y movimiento de materiales y la orientación inicial en personas con menor experiencia digital.
+
+</p>
+
 ## 6.4. Auditoría de Experiencias de Usuario
 
 ### 6.4.1. Auditoría realizada
