@@ -446,6 +446,8 @@ _Commits realizados durante la entrega AV2_
   - [8.4.2. Re-scored and Re-prioritized Question Backlog](#842-re-scored-and-re-prioritized-question-backlog)
 - [8.5. Continuous Learning](#85-continuous-learning)
   - [8.5.1. Shareback Session Artifacts: Learning Workflow](#851-shareback-session-artifacts-learning-workflow)
+- [8.6. To-Be Software Platform Pre-launch](#86-to-be-software-platform-pre-launch)
+  - [8.6.1. About-the-Product Intro Video](#861-about-the-product-intro-video)
 
 ### [Conclusiones](#conclusiones-1)
 
@@ -11033,6 +11035,28 @@ _Sesión de Shareback del equipo ArquiTech en Google Meet_
 <p align="justify">
 
 La sesión permitió que todo el equipo compartiera una misma interpretación de los resultados: la plataforma demostró capacidades técnicas verificables, pero todavía no existe evidencia suficiente para afirmar cambios en el comportamiento de los usuarios ni en los costos. Por ello, la siguiente iteración prioriza corregir los defectos detectados, medir con personas y registrar costos, de modo que las nuevas ejecuciones puedan aceptar o refutar las hipótesis conforme a sus metas.
+
+</p>
+</div>
+
+## 8.6. To-Be Software Platform Pre-launch
+
+### 8.6.1. About-the-Product Intro Video
+
+<div style="text-align: justify;">
+<p align="justify">
+
+El video introductorio de Foundex presenta ArquiTech como apoyo para el control y seguimiento de proyectos de construcción. Parte de la dispersión de registros entre hojas de cálculo, mensajes y documentos, y retoma la propuesta de 5.3. La secuencia muestra cómo el supervisor reúne información de materiales, asistencia, tareas e incidencias y cómo el contratante consulta el estado de las obras a las que está asignado.
+
+</p>
+<p align="justify">
+
+El recorrido comienza en la Landing Page, con los beneficios por segmento y las vías de contacto y acceso. Continúa con una obra ficticia en Web para mostrar el registro de operaciones y el reporte semanal. En Android, presenta la consulta desde el campo y explica los borradores de movimientos de materiales como capacidad de evaluación. La guía por rol y la vista mejorada de asistencia se muestran usando una versión identificada. La escena de sincronización requiere un entorno que confirme la capacidad del API.
+
+</p>
+<p align="justify">
+
+La actualización del video está pendiente de grabación. El [guion de About-the-Product](docs/validation/about-the-product-video-script.md) especifica escenas, narración y capturas requeridas. La edición final incorporará opiniones autorizadas de participantes de ambos segmentos, de acuerdo con el Anexo C del Project Statement. Quedan pendientes la opinión del contratante, la autorización de uso del extracto del supervisor o su nueva grabación, la duración definitiva, las publicaciones y la captura del video.
 
 </p>
 </div>
