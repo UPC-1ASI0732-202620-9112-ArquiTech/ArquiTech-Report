@@ -20,3 +20,5 @@ Revise por separado Landing Page, Frontend Web y Android. Por caso anote fecha, 
 Use la escala de 6.4.2.3. **1** superficial y fácil de superar, **2** menor, **3** mayor de alta prioridad, **4** muy grave e impide continuar. Justifique el nivel por frecuencia, impacto y recuperación. Conserve la severidad del hallazgo histórico en su registro.
 
 Identifique la fuente de cada resultado como observación de entrevista, inspección técnica, corrección localizada en código, corrección verificada o validación con usuarios pendiente. Adjunte versión y referencia de la prueba o grabación cuando exista. Si una prueba cubre un estado distinto al observado originalmente, registre la diferencia.
+
+Al trasladar los resultados al formato del Anexo D del Project Statement, indique el producto evaluado y las tareas incluidas y excluidas. En la tabla resumen indique problema, severidad y heurística o principio. Para cada problema agregue descripción, evidencia disponible y recomendación.

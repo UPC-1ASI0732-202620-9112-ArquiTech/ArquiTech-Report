@@ -2,9 +2,8 @@
 
 ## Entrevistas y alcance académico
 
-- Verificar la cantidad oficial de entrevistas, la denominación padre de 8.6.1 y la ubicación de Video App Validation con el Project Statement del curso.
-- Validación general: existe un supervisor de AV2 con sesiones Landing y Web. Faltan 2 a 4 supervisores y 3 a 5 contratantes para la planificación total. Para la cobertura móvil prevista en ambos segmentos, faltan 3 a 5 recorridos con Android por segmento, incluidos participantes nuevos o una sesión complementaria del supervisor de AV2. Conservar el mismo código para una sesión complementaria.
-- Recolectar consentimientos, ficha, claves de datos de prueba, resultados por tarea, tiempos, ayuda, facilidad y video/captura autorizados. Usar la [ficha general](validation-interview-record-template.md).
+- El Project Statement, sección Validation Interviews, establece de 3 a 5 entrevistas por segmento. Hay un supervisor de AV2 con tareas en Landing y Web. Para llegar al rango oficial faltan de 2 a 4 supervisores y de 3 a 5 contratantes en el conteo de personas. La cobertura Android se planifica con 3 a 5 recorridos por segmento. Para contar el supervisor de AV2 entre quienes completaron Mobile, programar una sesión complementaria con el mismo código.
+- Recolectar consentimientos, ficha, claves de datos de prueba, resultados por tarea, tiempos, ayuda, facilidad y capturas autorizadas. Consolidar las sesiones autorizadas en Microsoft Stream con enlace privado, rótulo por persona/segmento/fecha, timing y duración, según el Anexo C. El enlace histórico se conserva en el informe y queda pendiente su inclusión en la entrega consolidada con la autorización correspondiente. Usar la [ficha general](validation-interview-record-template.md).
 - Revalidar idioma inicial, alta/entrada de material, formato RUC, guía inicial y estado vacío de asistencia. Documentar navegación por teclado y TalkBack, texto ampliado, acceso por rol y estados de conectividad con la [lista heurística](heuristic-evaluation-checklist.md).
 
 ## Validación To-Be

@@ -7218,18 +7218,18 @@ Los resultados corresponden a un solo participante y a una sesión virtual sin l
 
 <p align="justify">
 
-**Estado de ejecución para TB2.** El registro disponible corresponde a la entrevista AV2 de Oscar Vara, con alcance Landing Page y Frontend Web Application. La planificación vigente de 6.3.1 contempla de 3 a 5 personas por segmento. Para completar esa cobertura prevista faltan de 2 a 4 supervisores y de 3 a 5 contratantes. Para el recorrido móvil de validación general faltan de 3 a 5 sesiones por segmento con el APK, ya que la sesión registrada no incluyó Mobile. Si el participante histórico vuelve para una sesión móvil, se conserva el mismo código para evitar duplicar personas. Las cantidades son de planificación del equipo y se deben contrastar con el Project Statement oficial, cuya copia no se encontró en las fuentes locales revisadas.
+**Estado de ejecución para TB2.** El registro disponible corresponde a la entrevista AV2 de Oscar Vara, con alcance Landing Page y Frontend Web Application. El Project Statement del curso (periodo 202620, sección Validation Interviews) establece de 3 a 5 entrevistas por segmento. En el conteo de personas con entrevista registrada faltan de 2 a 4 supervisores y de 3 a 5 contratantes para llegar al rango oficial. Para cubrir Mobile según el diseño de 6.3.1, se planifican de 3 a 5 recorridos Android por segmento, ya que la sesión registrada no incluyó la aplicación móvil. Si el participante histórico vuelve para una sesión móvil, se conserva el mismo código para evitar duplicar personas.
 
 </p>
 
-| Segmento | Participantes registrados | Sesiones adicionales previstas | Evidencia pendiente |
+| Segmento | Participantes registrados | Personas adicionales para el rango oficial | Evidencia pendiente |
 | --- | ---: | ---: | --- |
 | Supervisores de obra | 1 | 2 a 4 | Entrevistas con perfiles de distinta experiencia digital y recorridos con Android. |
 | Contratantes de empresas privadas | 0 | 3 a 5 | Entrevistas con cuentas de consulta y recorridos Web y Mobile. |
 
 <p align="justify">
 
-La [ficha de registro de validación general](docs/validation/validation-interview-record-template.md) se completa después de cada sesión. El informe incorpora únicamente registros y capturas que cuenten con respaldo y autorización.
+La [ficha de registro de validación general](docs/validation/validation-interview-record-template.md) se completa después de cada sesión. La evidencia autorizada se consolida en Microsoft Stream con enlace privado, captura, timing y duración por entrevista, según el Anexo C. Se conserva el enlace histórico de AV2.
 
 </p>
 
@@ -7275,7 +7275,7 @@ En conjunto, la sesión aporta evidencia favorable sobre la facilidad de uso de 
 
 <p align="justify">
 
-Las severidades de la entrevista se mantienen en la escala de 1 a 4 de la sección 6.4.2.3. Las observaciones de AV2 se compararon con la implementación local de Landing Page y Web, y con las pruebas y capturas documentadas en 6.1 y 8.3.3.2–8.3.3.3. La inspección Mobile se incorpora como nueva evidencia técnica. Su impacto en usuarios permanece pendiente de observación.
+Las severidades de la entrevista se mantienen en la escala de 1 a 4 de la sección 6.4.2.3, conforme al Anexo D del Project Statement. Las observaciones de AV2 se compararon con la implementación local de Landing Page y Web, y con las pruebas y capturas documentadas en 6.1 y 8.3.3.2–8.3.3.3. La inspección Mobile se incorpora como nueva evidencia técnica. Su impacto en usuarios permanece pendiente de observación.
 
 </p>
 

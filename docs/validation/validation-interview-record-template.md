@@ -25,3 +25,4 @@ Duplique la fila para cada tarea. Cronometre desde el fin de la lectura hasta el
 - Resuma tiempos y facilidad solo para las tareas comparables, con su denominador. Registre errores recurrentes, solicitudes de ayuda, hallazgos y preguntas de cierre. Distinga las palabras del participante de la interpretación del equipo.
 - Registre la captura autorizada, su ruta real en el informe, el instante de origen, la descripción y cualquier recorte para ocultar datos personales. Si solo existen notas, documente el tipo de respaldo.
 - Revise coincidencia entre el código, la grabación y la ficha antes de trasladar el resumen al informe.
+- Al consolidar las entrevistas para la entrega, use un video privado en Microsoft Stream, rótulos con participante, segmento y fecha, y registre el inicio y la duración del extracto de cada persona. El Anexo C del Project Statement prevé una edición de 3 a 5 minutos por entrevista.
