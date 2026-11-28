@@ -19,7 +19,7 @@ Inicie el cronómetro tras leer cada escenario. Registre desvíos, dudas, errore
 | L4 | «¿Dónde abriría la aplicación para consultar su obra?» | Llega al inicio de sesión Web. |
 | W1 | «Inicie sesión con la cuenta de prueba y averigüe el estado y avance de la obra asignada». | Accede al proyecto correcto e identifica el estado y el avance esperados. |
 | W3 | «Averigüe cuánto cemento se utilizó y si hay algún material por agotarse». | Cita usos del historial y stock disponible según la clave. |
-| W5 | «Abra el reporte de esta semana y dígame qué información compartiría con su socio». | Ubica el reporte y cita un dato verificable de la semana. |
+| W5 | «Abra el reporte de esta semana, descárguelo y dígame qué información compartiría con su socio». | Ubica el reporte, verifica obra y semana en el PDF y cita un dato del documento. |
 | M1 | «Desde su celular, compruebe el estado y el avance de la obra asignada». | Abre el proyecto y verifica los valores esperados. |
 | M2 | «Revise si hay una máquina en mantenimiento y diga cuál es». | Identifica el equipo y su estado. |
 
