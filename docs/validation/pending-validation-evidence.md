@@ -19,3 +19,8 @@
 | F01–F03 | Fijar tarifa por rol antes de las pruebas y recoger minutos de trabajo, apoyo y reproceso; costos directos de reportes; gasto de adquisición y prospectos calificados por variante. |
 
 Complete la [ficha To-Be](to-be-validation-record-template.md) con la versión de cada ensayo y una referencia verificable de su evidencia. Conserve por separado las líneas base y las regresiones técnicas.
+
+## Videos
+
+- [About-the-Product Intro Video](about-the-product-video-script.md). Grabar Landing, Web y Android con la versión identificada. Obtener una opinión real y autorización de publicación por segmento. Registrar duración, captura y enlaces publicados, e incrustar el video de YouTube en la Landing Page cuando corresponda.
+- [Video App Validation](app-validation-video-script.md). Confirmar un APK apto para Firebase y distribuirlo a testers autorizados. Conservar evidencia de aceptación, descarga, instalación Android, sesión y recorridos por rol. Documentar persistencia sin red, verificar el contrato antes del envío y conciliar el historial, el stock y los duplicados. Guardar la grabación, notas de los testers, duración, captura y enlace de acceso autorizado.

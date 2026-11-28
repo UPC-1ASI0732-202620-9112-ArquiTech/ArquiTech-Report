@@ -452,6 +452,7 @@ _Commits realizados durante la entrega AV2_
 ### [Conclusiones](#conclusiones-1)
 
 - [Conclusiones y recomendaciones](#conclusiones-y-recomendaciones)
+- [Video App Validation](#video-app-validation)
 
 ### [Bibliografía](#bibliografía-1)
 
@@ -11141,6 +11142,26 @@ Finalmente, ArquiTech cuenta con una base funcional y con una primera evaluació
 - Definir una estrategia de distribución para la aplicación Mobile que permita conservar versiones del APK y, posteriormente, evaluar un mecanismo controlado de publicación.
 - Mantener sincronizados el Product Backlog, el Question Backlog, la documentación técnica y el estado real de los repositorios a medida que se obtengan nuevos resultados de validación.
 - Utilizar los resultados de los siguientes experimentos para repriorizar el Product Backlog y definir el Roadmap de ArquiTech con base en evidencia sobre el valor para los usuarios y la viabilidad del modelo de negocio.
+
+## Video App Validation
+
+<p align="justify">
+
+El Video App Validation documentará la evaluación de ArquiTech con usuarios en dispositivos Android mediante Firebase App Distribution. El Project Statement lo ubica en Conclusiones, después de Conclusiones y recomendaciones. El recorrido comprende el acceso del tester a la versión distribuida, la aceptación de la invitación, la instalación y las tareas según la cuenta de Supervisor o Contratante.
+
+</p>
+
+<p align="justify">
+
+La evidencia de 5.2.5 corresponde a la distribución de un APK anterior. El workflow de Frontend Mobile compila un APK de depuración y lo conserva como artefacto de CI. Para la nueva validación se debe registrar qué compilación se distribuye, el identificador de la versión, su API de prueba y el acceso efectivo del tester. La prueba de conectividad comprueba primero la persistencia del borrador en Android. Si el Backend declara la capacidad idempotente, el video puede mostrar el envío y la conciliación con historial y saldo en una obra de pruebas.
+
+</p>
+
+<p align="justify">
+
+La grabación y la validación con testers de esta versión están pendientes. El [guion de Video App Validation](docs/validation/app-validation-video-script.md) contiene la pauta de distribución, instalación, recorrido por rol y comprobación de resultados. Una vez ejecutada la sesión se registrarán los dispositivos, la versión, los resultados, las limitaciones, la duración, la captura y el enlace autorizado del video.
+
+</p>
 
 # Bibliografía
 
