@@ -2,17 +2,19 @@
 
 ![Upc Logo](./assets/cover/upc-logo.png)
 
+**Universidad Peruana de Ciencias Aplicadas**
+
 **Carrera**: Ingeniería de Software
 
-**Periodo**: 2026-20
+**Ciclo**: 2026-20
 
-**Curso**: Diseño de Experimentos
+**Curso**: 1ASI0732 - Diseño de Experimentos de Ingeniería de Software
 
 **NRC**: 9112
 
 **Profesor**: Lennin Percy Cenas Vasquez
 
-**Informe del Trabajo Final**
+**Informe de Trabajo Final**
 
 **Startup**: Foundex
 
@@ -24,7 +26,7 @@ Chacaliaza Minaya, Eduardo Fabian - U202324129
 
 Espino Rossi, Victor Manuel - U202411567
 
-Garcia Cerpa, Braden Raid - u202415618
+Garcia Cerpa, Braden Raid - U202415618
 
 Quispe Barzola, Fabricio Fabian - U202320442
 
@@ -66,7 +68,10 @@ Quispe Barzola, Fabricio Fabian - U202320442
 |  3.13   | 11/11/2026 | Chacaliaza Minaya, Eduardo Fabian | <span style="display:block; text-align:justify;">Incorporación de evidencias visuales en las secciones 8.3.3.2 Implemented To-Be Landing Page Evidence, 8.3.3.3 Implemented To-Be Frontend-Web Application Evidence y 8.3.3.4 Implemented To-Be Native-Mobile Application Evidence, con la actualización de la numeración de figuras y sus referencias.</span>                                                                                                                                                                                                             |
 |  3.14   | 11/11/2026 | Garcia Cerpa, Braden Raid         | <span style="display:block; text-align:justify;">Ejecución y registro de la entrevista de validación con un supervisor de obra (6.3.2), evaluación según heurísticas de sus resultados (6.3.3) y formato aplicado en 6.3.1; actualización del índice, las Conclusiones y el Student Outcome, y corrección de la carátula.</span>                                                                                                                                                                                                                                           |
 |   4.0   | 27/11/2026 | Garcia Cerpa, Braden Raid         | <span style="display:block; text-align:justify;">Entrega TB2 (Integrante 1): actualización de 6.1.1 a 6.1.4 con las pruebas unitarias, de integración, BDD y de sistema de las mejoras To-Be y de las correcciones de la auditoría; 6.4.2.4 con los 26 hallazgos corregidos y sus commits; 8.3.1 con TB-HU11 a TB-HU13 y criterios derivados de la auditoría; 8.3.2 con la repriorización TB2; 8.3.3.1 con el Sprint Backlog TB2; y 8.3.3.2 a 8.3.3.4 con nuevas evidencias.</span>                                                                                        |
-|   4.1   | 27/11/2026 | Espino Rossi, Victor Manuel       | <span style="display:block; text-align:justify;">Revisión de las secciones 8.1.1 a 8.2.7 y de los cálculos de 8.2.5, con la incorporación del contraste entre la escala diseñada y la escala ejecutada; corrección de la regla de confianza en 8.4.2; corrección del formato del Registro de Versiones y del rango de versiones del AV2 en el Project Report Collaboration Insights; y actualización de las referencias de PRODUCE, INEI y Swan et al. en la Bibliografía.</span>                                                                                          |
+
+| 4.1 | 27/11/2026 | Espino Rossi, Victor Manuel | <span style="display:block; text-align:justify;">Revisión de las secciones 8.1.1 a 8.2.7 y de los cálculos de 8.2.5, con la incorporación del contraste entre la escala diseñada y la escala ejecutada; corrección de la regla de confianza en 8.4.2; corrección del formato del Registro de Versiones y del rango de versiones del AV2 en el Project Report Collaboration Insights; y actualización de las referencias de PRODUCE, INEI y Swan et al. en la Bibliografía.</span> |
+
+| 4.2 | 28/11/2026 | Espino Rossi, Victor Manuel | <span style="display:block; text-align:justify;">Ajuste de la carátula a los campos del enunciado (universidad, código y nombre completo del curso), incorporación del URL del repositorio en el Project Report Collaboration Insights y corrección de la entrada Conclusiones en la tabla de contenido.</span> |
 
 # Project Report Collaboration Insights
 
@@ -75,6 +80,8 @@ Quispe Barzola, Fabricio Fabian - U202320442
 Para la elaboración del Project Report de ArquiTech se utilizó un repositorio compartido en GitHub, en el cual los integrantes del equipo realizaron sus contribuciones mediante ramas individuales, commits y procesos de integración. Este mecanismo permitió mantener la trazabilidad de los cambios efectuados durante el desarrollo del informe y organizar de manera colaborativa las actividades correspondientes a cada entrega.
 
 </p>
+
+**Repositorio del Project Report:** [https://github.com/UPC-1ASI0732-202620-9112-ArquiTech/ArquiTech-Report](https://github.com/UPC-1ASI0732-202620-9112-ArquiTech/ArquiTech-Report)
 
 ## Entrega Nº1: AV1
 
@@ -437,7 +444,9 @@ _Commits realizados durante la entrega AV2_
 - [8.5. Continuous Learning](#85-continuous-learning)
   - [8.5.1. Shareback Session Artifacts: Learning Workflow](#851-shareback-session-artifacts-learning-workflow)
 
-### [Conclusion](#conclusiones)
+### [Conclusiones](#conclusiones-1)
+
+- [Conclusiones y recomendaciones](#conclusiones-y-recomendaciones)
 
 ### [Bibliografía](#bibliografía-1)
 
@@ -6722,25 +6731,25 @@ La Landing Page aplica la nomenclatura Angular y TypeScript con archivos funcion
 </p>
 </div>
 
-| Criterio                    | Backend                                                                        | Frontend Web                                                          | Frontend Mobile                                         | Landing Page                                                 |
-| --------------------------- | ------------------------------------------------------------------------------ | --------------------------------------------------------------------- | ------------------------------------------------------- | ------------------------------------------------------------ |
-| Nombres y archivos          | Convención Java observada; paquetes minúsculos y tipos `PascalCase`            | `kebab-case` y sufijos Angular; tipos `PascalCase`                    | `snake_case` y `UpperCamelCase` conforme a Dart         | Convención Angular observada                                 |
-| Modularidad                 | Capas y módulos funcionales; controladores, servicios y repositorios separados | Capacidades funcionales y módulo `shared`                             | Organización por feature con `data/domain/presentation` | Componentes pequeños separados por responsabilidad           |
-| Formato                     | Indentación consistente observada en las fuentes                               | Dos espacios y Prettier; 31 archivos corregidos en TB2    | `flutter_lints` y `dart format`; 15 archivos formateados     | Prettier; 15 archivos corregidos en TB2        |
-| Tipado                      | Java 17 y validación Jakarta; compilación satisfactoria                        | TypeScript y plantillas estrictas; compilación satisfactoria          | Dart sound typing y analyzer satisfactorio              | TypeScript y plantillas estrictas; compilación satisfactoria |
-| Comentarios y documentación | Javadoc selectivo y comentarios de intención                                   | TSDoc/comentarios en servicios y utilidades; no sustituyen el formato | Documentación breve en contratos y widgets complejos    | Comentarios mínimos, proporcionales al tamaño                |
-| Evaluación                  | Checkstyle y Maven Verify aprobados en el PR del TB2                              | Formato, pruebas y compilación aprobados en el PR del TB2        | Analyzer, formato, pruebas y APK aprobados en el PR del TB2 | Formato, pruebas y compilación aprobados en el PR del TB2                 |
+| Criterio                    | Backend                                                                        | Frontend Web                                                          | Frontend Mobile                                             | Landing Page                                                 |
+| --------------------------- | ------------------------------------------------------------------------------ | --------------------------------------------------------------------- | ----------------------------------------------------------- | ------------------------------------------------------------ |
+| Nombres y archivos          | Convención Java observada; paquetes minúsculos y tipos `PascalCase`            | `kebab-case` y sufijos Angular; tipos `PascalCase`                    | `snake_case` y `UpperCamelCase` conforme a Dart             | Convención Angular observada                                 |
+| Modularidad                 | Capas y módulos funcionales; controladores, servicios y repositorios separados | Capacidades funcionales y módulo `shared`                             | Organización por feature con `data/domain/presentation`     | Componentes pequeños separados por responsabilidad           |
+| Formato                     | Indentación consistente observada en las fuentes                               | Dos espacios y Prettier; 31 archivos corregidos en TB2                | `flutter_lints` y `dart format`; 15 archivos formateados    | Prettier; 15 archivos corregidos en TB2                      |
+| Tipado                      | Java 17 y validación Jakarta; compilación satisfactoria                        | TypeScript y plantillas estrictas; compilación satisfactoria          | Dart sound typing y analyzer satisfactorio                  | TypeScript y plantillas estrictas; compilación satisfactoria |
+| Comentarios y documentación | Javadoc selectivo y comentarios de intención                                   | TSDoc/comentarios en servicios y utilidades; no sustituyen el formato | Documentación breve en contratos y widgets complejos        | Comentarios mínimos, proporcionales al tamaño                |
+| Evaluación                  | Checkstyle y Maven Verify aprobados en el PR del TB2                           | Formato, pruebas y compilación aprobados en el PR del TB2             | Analyzer, formato, pruebas y APK aprobados en el PR del TB2 | Formato, pruebas y compilación aprobados en el PR del TB2    |
 
 **Actualización TB2: verificación automatizada de convenciones.**
 
 Se incorporaron controles permanentes en GitHub Actions mediante ramas `feature/tb2-coding-standards` y Pull Requests independientes. Los controles se ejecutan antes de las pruebas y la compilación. En total se formatearon 61 archivos (15 Landing Page, 31 Frontend Web y 15 Frontend Mobile). En Mobile se corrigió además la observación `curly_braces_in_flow_control_structures` en `ec08_draft_store.dart`, sin cambiar la condición ni el comportamiento de la validación de duplicados. El Backend incorporó Checkstyle 3.6.0 (plugin Maven) con reglas de nomenclatura de paquetes, tipos, métodos, miembros, variables y constantes, así como importaciones no utilizadas; no requirió correcciones de fuentes para superar ese conjunto de reglas. No se desactivaron las comprobaciones para obtener resultados favorables.
 
-| Producto | Control automatizado | Evidencia de ejecución exitosa previa al merge | Integración a main |
-| --- | --- | --- | --- |
-| Landing Page | Prettier 3.9.9; TypeScript, HTML, CSS y traducciones en `src/assets/i18n` | [CI 46099673668](https://github.com/educmz/ArquiTech-LandingPage/actions/runs/46099673668): formato, pruebas y build aprobados | [PR 14](https://github.com/educmz/ArquiTech-LandingPage/pull/14), `6e76268` |
-| Frontend Web | Prettier; TypeScript, HTML, CSS y traducciones | [CI 46099524115](https://github.com/educmz/ArquiTech-FrontendWeb/actions/runs/46099524115): formato, pruebas y build aprobados | [PR 12](https://github.com/educmz/ArquiTech-FrontendWeb/pull/12), `32afe60` |
+| Producto        | Control automatizado                                                           | Evidencia de ejecución exitosa previa al merge                                                                                            | Integración a main                                                             |
+| --------------- | ------------------------------------------------------------------------------ | ----------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------ |
+| Landing Page    | Prettier 3.9.9; TypeScript, HTML, CSS y traducciones en `src/assets/i18n`      | [CI 46099673668](https://github.com/educmz/ArquiTech-LandingPage/actions/runs/46099673668): formato, pruebas y build aprobados            | [PR 14](https://github.com/educmz/ArquiTech-LandingPage/pull/14), `6e76268`    |
+| Frontend Web    | Prettier; TypeScript, HTML, CSS y traducciones                                 | [CI 46099524115](https://github.com/educmz/ArquiTech-FrontendWeb/actions/runs/46099524115): formato, pruebas y build aprobados            | [PR 12](https://github.com/educmz/ArquiTech-FrontendWeb/pull/12), `32afe60`    |
 | Frontend Mobile | `flutter analyze` y `dart format --output=none --set-exit-if-changed lib test` | [CI 46099879975](https://github.com/educmz/ArquiTech-FrontendMobile/actions/runs/46099879975): análisis, formato, pruebas y APK aprobados | [PR 10](https://github.com/educmz/ArquiTech-FrontendMobile/pull/10), `f1143bd` |
-| Backend | Checkstyle y `./mvnw clean verify` | [CI 46098842124](https://github.com/educmz/Arquitech-Backend/actions/runs/46098842124): convenciones y verificación Maven aprobadas | [PR 11](https://github.com/educmz/Arquitech-Backend/pull/11), `0fec3b9` |
+| Backend         | Checkstyle y `./mvnw clean verify`                                             | [CI 46098842124](https://github.com/educmz/Arquitech-Backend/actions/runs/46098842124): convenciones y verificación Maven aprobadas       | [PR 11](https://github.com/educmz/Arquitech-Backend/pull/11), `0fec3b9`        |
 
 Las cuatro integraciones a `main` fueron confirmadas por GitHub. Las ejecuciones correspondientes a los commits de integración están disponibles en [Landing Page](https://github.com/educmz/ArquiTech-LandingPage/actions/runs/46101549420), [Frontend Web](https://github.com/educmz/ArquiTech-FrontendWeb/actions/runs/46101561296), [Frontend Mobile](https://github.com/educmz/ArquiTech-FrontendMobile/actions/runs/46101566428) y [Backend](https://github.com/educmz/Arquitech-Backend/actions/runs/46101555691). Los resultados anteriores acreditan los controles configurados, no una certificación de todas las convenciones posibles. Las pruebas Playwright E2E del Mobile permanecen deshabilitadas en el workflow por requerir un backend aislado; no se contabilizan como pruebas aprobadas.
 
@@ -6820,21 +6829,21 @@ El alcance del AV2 no incluyó una calificación global de mantenibilidad ni una
 
 Se incorporó el workflow `code-quality-security.yml` en los cuatro repositorios para ejecutar jscpd 4.0.5 (mínimo de cinco líneas y 50 tokens) y auditorías de dependencias con conservación de informes JSON como artefactos de GitHub Actions. El análisis de duplicación comprende TypeScript y CSS en Landing Page y Frontend Web, Dart en Frontend Mobile y Java en Backend; no incluye HTML. Los resultados de AV2 se conservan como referencia histórica, sin asumir que las variaciones de porcentaje equivalen a una mejora o deterioro causal, debido a cambios de alcance y tamaño del código.
 
-| Producto | Archivos | Líneas analizadas | Clones | Líneas duplicadas | Resultado de auditoría en main |
-| --- | ---: | ---: | ---: | --- | --- |
-| Landing Page | 17 | 1957 | 1 | 9 (0,46 %) | npm audit de producción: 0 hallazgos |
-| Frontend Web | 137 | 10889 | 27 | 317 (2,91 %) | npm audit de producción: 0 hallazgos |
-| Frontend Mobile | 148 | 10927 | 36 | 428 (3,92 %) | OSV: 100 paquetes del pubspec.lock, sin hallazgos |
-| Backend | 142 | 3237 | 22 | 158 (4,88 %) | OSV: 22 paquetes identificados a partir del pom.xml; auditoría aprobada (código de salida 0) |
+| Producto        | Archivos | Líneas analizadas | Clones | Líneas duplicadas | Resultado de auditoría en main                                                               |
+| --------------- | -------: | ----------------: | -----: | ----------------- | -------------------------------------------------------------------------------------------- |
+| Landing Page    |       17 |              1957 |      1 | 9 (0,46 %)        | npm audit de producción: 0 hallazgos                                                         |
+| Frontend Web    |      137 |             10889 |     27 | 317 (2,91 %)      | npm audit de producción: 0 hallazgos                                                         |
+| Frontend Mobile |      148 |             10927 |     36 | 428 (3,92 %)      | OSV: 100 paquetes del pubspec.lock, sin hallazgos                                            |
+| Backend         |      142 |              3237 |     22 | 158 (4,88 %)      | OSV: 22 paquetes identificados a partir del pom.xml; auditoría aprobada (código de salida 0) |
 
 **Acciones correctivas y trazabilidad.**
 
-| Producto | Diagnóstico inicial TB2 | Corrección / resultado | Evidencia |
-| --- | --- | --- | --- |
-| Landing Page | 6 hallazgos altos de producción | Actualización compatible de Angular 20 y lockfile; 0 hallazgos de producción | [PR 15](https://github.com/educmz/ArquiTech-LandingPage/pull/15), [auditoría final](https://github.com/educmz/ArquiTech-LandingPage/actions/runs/46106197260), [CI](https://github.com/educmz/ArquiTech-LandingPage/actions/runs/46106197266) |
-| Frontend Web | 8 hallazgos: 1 bajo, 3 moderados y 4 altos | Actualización de DOMPurify y migración coordinada Angular 19 a 20, retirando la dependencia directa no utilizada platform-browser-dynamic; 0 hallazgos de producción | [PR 13](https://github.com/educmz/ArquiTech-FrontendWeb/pull/13), [migración y pruebas](https://github.com/educmz/ArquiTech-FrontendWeb/actions/runs/46108804206), [auditoría final](https://github.com/educmz/ArquiTech-FrontendWeb/actions/runs/46119481520), [CI](https://github.com/educmz/ArquiTech-FrontendWeb/actions/runs/46119481417) |
-| Frontend Mobile | Sin hallazgos en el lockfile analizado | Se mantuvieron las dependencias y se incorporó la auditoría OSV | [PR 11](https://github.com/educmz/ArquiTech-FrontendMobile/pull/11), [auditoría final](https://github.com/educmz/ArquiTech-FrontendMobile/actions/runs/46106205018), [CI](https://github.com/educmz/ArquiTech-FrontendMobile/actions/runs/46106204984) |
-| Backend | Avisos en dependencias Maven | Actualización inicial a Spring Boot 3.5.16 y posterior migración a 4.0.10, con springdoc 3.0.3 y adaptación de pruebas y compatibilidad Jackson 2; auditoría aprobada | [PR 12](https://github.com/educmz/Arquitech-Backend/pull/12), [PR 15](https://github.com/educmz/Arquitech-Backend/pull/15), [auditoría del PR](https://github.com/educmz/Arquitech-Backend/actions/runs/46152089964), [CI del PR](https://github.com/educmz/Arquitech-Backend/actions/runs/46152089922) |
+| Producto        | Diagnóstico inicial TB2                    | Corrección / resultado                                                                                                                                                | Evidencia                                                                                                                                                                                                                                                                                                                                      |
+| --------------- | ------------------------------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Landing Page    | 6 hallazgos altos de producción            | Actualización compatible de Angular 20 y lockfile; 0 hallazgos de producción                                                                                          | [PR 15](https://github.com/educmz/ArquiTech-LandingPage/pull/15), [auditoría final](https://github.com/educmz/ArquiTech-LandingPage/actions/runs/46106197260), [CI](https://github.com/educmz/ArquiTech-LandingPage/actions/runs/46106197266)                                                                                                  |
+| Frontend Web    | 8 hallazgos: 1 bajo, 3 moderados y 4 altos | Actualización de DOMPurify y migración coordinada Angular 19 a 20, retirando la dependencia directa no utilizada platform-browser-dynamic; 0 hallazgos de producción  | [PR 13](https://github.com/educmz/ArquiTech-FrontendWeb/pull/13), [migración y pruebas](https://github.com/educmz/ArquiTech-FrontendWeb/actions/runs/46108804206), [auditoría final](https://github.com/educmz/ArquiTech-FrontendWeb/actions/runs/46119481520), [CI](https://github.com/educmz/ArquiTech-FrontendWeb/actions/runs/46119481417) |
+| Frontend Mobile | Sin hallazgos en el lockfile analizado     | Se mantuvieron las dependencias y se incorporó la auditoría OSV                                                                                                       | [PR 11](https://github.com/educmz/ArquiTech-FrontendMobile/pull/11), [auditoría final](https://github.com/educmz/ArquiTech-FrontendMobile/actions/runs/46106205018), [CI](https://github.com/educmz/ArquiTech-FrontendMobile/actions/runs/46106204984)                                                                                         |
+| Backend         | Avisos en dependencias Maven               | Actualización inicial a Spring Boot 3.5.16 y posterior migración a 4.0.10, con springdoc 3.0.3 y adaptación de pruebas y compatibilidad Jackson 2; auditoría aprobada | [PR 12](https://github.com/educmz/Arquitech-Backend/pull/12), [PR 15](https://github.com/educmz/Arquitech-Backend/pull/15), [auditoría del PR](https://github.com/educmz/Arquitech-Backend/actions/runs/46152089964), [CI del PR](https://github.com/educmz/Arquitech-Backend/actions/runs/46152089922)                                        |
 
 Los cuatro CI posteriores a la integración inicial finalizaron exitosamente. En el Backend, los avisos [GHSA-j9f9-w8pj-32f8](https://github.com/advisories/GHSA-j9f9-w8pj-32f8) y [GHSA-pc63-qcmh-9cmg](https://github.com/advisories/GHSA-pc63-qcmh-9cmg) motivaron la migración posterior a Spring Boot 4.0.10, integrada mediante el PR 15. El CI del PR aprobó convenciones Java, pruebas y empaquetado; OSV examinó 22 paquetes del POM y finalizó con código de salida 0. La medición de duplicación mantuvo 142 archivos, 3237 líneas, 22 clones y 158 líneas duplicadas (4,88 %). Después del merge del PR 14, la ejecución 15 de calidad y seguridad en main (commit `9e6a468`) registró Success en duplicación, auditoría de dependencias y revisión de exposición MVC, con tres artefactos. El 28/11/2026 se comprobó también que el [endpoint de salud de producción](https://arquitech-backend-production-cfc2.up.railway.app/actuator/health) respondió `{"status":"UP"}`. Esta comprobación acredita disponibilidad del servicio, no una regresión funcional completa ni la versión desplegada. Los resultados de npm se limitan a dependencias de producción y la revisión Maven a los paquetes identificados por el escáner a partir del POM; no garantizan ausencia de vulnerabilidades en todo el sistema. Las advertencias de obsolescencia del runtime Node.js de las acciones se mantienen como tarea de mantenimiento.
 
@@ -6887,12 +6896,12 @@ En el AV2 no se encontraron aprobaciones ni observaciones técnicas humanas veri
 
 Se incorporó una plantilla común de Pull Request en los cuatro repositorios, con objetivo, alcance, criterios de aceptación, evidencias de CI y seguridad, listas de verificación del autor y del revisor, registro de riesgos residuales y aprobación independiente. Los cuatro cambios documentales fueron revisados y aprobados por un integrante del equipo mediante GitHub Review antes de su integración. La siguiente tabla registra las aprobaciones y los merges verificables.
 
-| Repositorio | Pull Request | Aprobación humana | Merge |
-| --- | --- | --- | --- |
-| Landing Page | [PR 16](https://github.com/educmz/ArquiTech-LandingPage/pull/16) | [Approved](https://github.com/educmz/ArquiTech-LandingPage/pull/16#pullrequestreview-6098107605) | `0bd0fc1` |
-| Frontend Web | [PR 14](https://github.com/educmz/ArquiTech-FrontendWeb/pull/14) | [Approved](https://github.com/educmz/ArquiTech-FrontendWeb/pull/14#pullrequestreview-6098110498) | `bdd4cd7` |
+| Repositorio     | Pull Request                                                        | Aprobación humana                                                                                   | Merge     |
+| --------------- | ------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------- | --------- |
+| Landing Page    | [PR 16](https://github.com/educmz/ArquiTech-LandingPage/pull/16)    | [Approved](https://github.com/educmz/ArquiTech-LandingPage/pull/16#pullrequestreview-6098107605)    | `0bd0fc1` |
+| Frontend Web    | [PR 14](https://github.com/educmz/ArquiTech-FrontendWeb/pull/14)    | [Approved](https://github.com/educmz/ArquiTech-FrontendWeb/pull/14#pullrequestreview-6098110498)    | `bdd4cd7` |
 | Frontend Mobile | [PR 12](https://github.com/educmz/ArquiTech-FrontendMobile/pull/12) | [Approved](https://github.com/educmz/ArquiTech-FrontendMobile/pull/12#pullrequestreview-6098113217) | `e297ba2` |
-| Backend | [PR 14](https://github.com/educmz/Arquitech-Backend/pull/14) | [Approved](https://github.com/educmz/Arquitech-Backend/pull/14#pullrequestreview-6098114393) | `9e6a468` |
+| Backend         | [PR 14](https://github.com/educmz/Arquitech-Backend/pull/14)        | [Approved](https://github.com/educmz/Arquitech-Backend/pull/14#pullrequestreview-6098114393)        | `9e6a468` |
 
 Resultado: cuatro de cuatro PR de estandarización aprobados e integrados. La revisión del Backend dejó constancia de los avisos residuales previos, posteriormente abordados mediante el [PR 15](https://github.com/educmz/Arquitech-Backend/pull/15), merge `c19eb3d`, con CI y auditoría de dependencias satisfactorios. Este quinto merge corresponde a una corrección técnica y no se contabiliza como una quinta aprobación humana. Las aprobaciones documentadas se refieren a los cambios de plantilla; no constituyen una certificación integral del código ni implican que se hayan configurado reglas de protección de rama obligatorias. Como seguimiento se recomienda mantener las revisiones independientes, las pruebas de regresión y los controles automatizados en futuros cambios.
 
@@ -8356,12 +8365,12 @@ En la línea base, el build móvil validaba que el APK de depuración podía com
 
 **Actualización TB2: ejecución y trazabilidad de CI (28/11/2026).**
 
-| Producto | Configuración vigente | Verificaciones y compilación | Resultado de pruebas | Evidencia CI del PR |
-| --- | --- | --- | --- | --- |
-| Landing Page | [ci.yml](https://github.com/educmz/ArquiTech-LandingPage/blob/main/.github/workflows/ci.yml) | Node 20, npm ci, Prettier 3.9.9, ChromeHeadless, npm run build | 14/14 aprobadas | [PR 16: CI](https://github.com/educmz/ArquiTech-LandingPage/actions/runs/46148196964) |
-| Frontend Web | [ci.yml](https://github.com/educmz/ArquiTech-FrontendWeb/blob/main/.github/workflows/ci.yml) | Node 20, npm ci, Prettier local, npm run test:ci, npm run build | 56/56 aprobadas | [PR 14: CI](https://github.com/educmz/ArquiTech-FrontendWeb/actions/runs/46148199801) |
-| Frontend Mobile | [ci.yml](https://github.com/educmz/ArquiTech-FrontendMobile/blob/main/.github/workflows/ci.yml) | Java 17, Flutter 3.47.6, pub get, analyze, dart format, flutter test, build apk --debug | 114/114 aprobadas; Playwright omitido | [PR 12: CI](https://github.com/educmz/ArquiTech-FrontendMobile/actions/runs/46148210414) |
-| Backend | [ci.yml](https://github.com/educmz/Arquitech-Backend/blob/main/.github/workflows/ci.yml) | Temurin 17, Checkstyle 3.6.0, Maven Wrapper clean verify, Spring Boot 4.0.10 | 18/18 aprobadas; 0 fallos, errores u omisiones | [PR 15: CI](https://github.com/educmz/Arquitech-Backend/actions/runs/46152089922) |
+| Producto        | Configuración vigente                                                                           | Verificaciones y compilación                                                            | Resultado de pruebas                           | Evidencia CI del PR                                                                      |
+| --------------- | ----------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------- | ---------------------------------------------- | ---------------------------------------------------------------------------------------- |
+| Landing Page    | [ci.yml](https://github.com/educmz/ArquiTech-LandingPage/blob/main/.github/workflows/ci.yml)    | Node 20, npm ci, Prettier 3.9.9, ChromeHeadless, npm run build                          | 14/14 aprobadas                                | [PR 16: CI](https://github.com/educmz/ArquiTech-LandingPage/actions/runs/46148196964)    |
+| Frontend Web    | [ci.yml](https://github.com/educmz/ArquiTech-FrontendWeb/blob/main/.github/workflows/ci.yml)    | Node 20, npm ci, Prettier local, npm run test:ci, npm run build                         | 56/56 aprobadas                                | [PR 14: CI](https://github.com/educmz/ArquiTech-FrontendWeb/actions/runs/46148199801)    |
+| Frontend Mobile | [ci.yml](https://github.com/educmz/ArquiTech-FrontendMobile/blob/main/.github/workflows/ci.yml) | Java 17, Flutter 3.47.6, pub get, analyze, dart format, flutter test, build apk --debug | 114/114 aprobadas; Playwright omitido          | [PR 12: CI](https://github.com/educmz/ArquiTech-FrontendMobile/actions/runs/46148210414) |
+| Backend         | [ci.yml](https://github.com/educmz/Arquitech-Backend/blob/main/.github/workflows/ci.yml)        | Temurin 17, Checkstyle 3.6.0, Maven Wrapper clean verify, Spring Boot 4.0.10            | 18/18 aprobadas; 0 fallos, errores u omisiones | [PR 15: CI](https://github.com/educmz/Arquitech-Backend/actions/runs/46152089922)        |
 
 Los logs de estas cuatro ejecuciones registran 202 pruebas aprobadas en total y compilación satisfactoria de los cuatro productos. El Backend incluye dos pruebas de seguridad del endpoint de salud, ocho de integración API y ocho de Cucumber. La suma representa ejecuciones de pruebas automatizadas de suites diferentes, no participantes ni observaciones de los experimentos de negocio. La ejecución de Playwright Mobile permanece omitida porque requiere aislamiento de datos y entorno; no se suma al resultado. Las ramas experimentales de Landing y Mobile cuentan con disparador de CI, y los PR hacia main de los cuatro productos permiten verificar cambios antes de integrar, incluyendo los cambios vinculados al desarrollo experimental. Estos controles acreditan la aptitud técnica de las versiones evaluadas, no la confirmación de hipótesis de negocio.
 
@@ -8381,23 +8390,23 @@ Se eligieron los artefactos de GitHub Actions en lugar de incorporar un reposito
 
 El flujo implementado en CI es: checkout → preparación del entorno → controles de código y pruebas → compilación o empaquetado → conservación del artefacto. Los controles de calidad y seguridad se ejecutan en un workflow independiente. Las revisiones de los cuatro PR de entrega continua se aprobaron por BrooklynKarmis el 28/11/2026 y se integraron después de comprobar el éxito de CI y del workflow de calidad y seguridad.
 
-| Producto | Paquete y ruta | CI exitoso del PR | Artefacto registrado (bytes) | Integración a main |
-| --- | --- | --- | ---: | --- |
-| Landing Page | `landing-build-<sha>`, `dist/landingatt3/browser/` | [46157323519](https://github.com/educmz/ArquiTech-LandingPage/actions/runs/46157323519) | 6166094 | [PR 17](https://github.com/educmz/ArquiTech-LandingPage/pull/17), `e98f2b3` |
-| Frontend Web | `web-build-<sha>`, `dist/arquitech/browser/` | [46157327979](https://github.com/educmz/ArquiTech-FrontendWeb/actions/runs/46157327979) | 1996420 | [PR 15](https://github.com/educmz/ArquiTech-FrontendWeb/pull/15), `fad5f76` |
-| Frontend Mobile | `mobile-debug-apk-<sha>`, `build/app/outputs/flutter-apk/app-debug.apk` | [46157334121](https://github.com/educmz/ArquiTech-FrontendMobile/actions/runs/46157334121) | 88803033 | [PR 13](https://github.com/educmz/ArquiTech-FrontendMobile/pull/13), `03e35ca` |
-| Backend | `backend-jar-<sha>`, `arquitech-back-end/target/arquitech-back-end-0.0.1-SNAPSHOT.jar` | [46157330443](https://github.com/educmz/Arquitech-Backend/actions/runs/46157330443) | 70641424 | [PR 16](https://github.com/educmz/Arquitech-Backend/pull/16), `f59de5a` |
+| Producto        | Paquete y ruta                                                                         | CI exitoso del PR                                                                          | Artefacto registrado (bytes) | Integración a main                                                             |
+| --------------- | -------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------ | ---------------------------: | ------------------------------------------------------------------------------ |
+| Landing Page    | `landing-build-<sha>`, `dist/landingatt3/browser/`                                     | [46157323519](https://github.com/educmz/ArquiTech-LandingPage/actions/runs/46157323519)    |                      6166094 | [PR 17](https://github.com/educmz/ArquiTech-LandingPage/pull/17), `e98f2b3`    |
+| Frontend Web    | `web-build-<sha>`, `dist/arquitech/browser/`                                           | [46157327979](https://github.com/educmz/ArquiTech-FrontendWeb/actions/runs/46157327979)    |                      1996420 | [PR 15](https://github.com/educmz/ArquiTech-FrontendWeb/pull/15), `fad5f76`    |
+| Frontend Mobile | `mobile-debug-apk-<sha>`, `build/app/outputs/flutter-apk/app-debug.apk`                | [46157334121](https://github.com/educmz/ArquiTech-FrontendMobile/actions/runs/46157334121) |                     88803033 | [PR 13](https://github.com/educmz/ArquiTech-FrontendMobile/pull/13), `03e35ca` |
+| Backend         | `backend-jar-<sha>`, `arquitech-back-end/target/arquitech-back-end-0.0.1-SNAPSHOT.jar` | [46157330443](https://github.com/educmz/Arquitech-Backend/actions/runs/46157330443)        |                     70641424 | [PR 16](https://github.com/educmz/Arquitech-Backend/pull/16), `f59de5a`        |
 
 Los cuatro paquetes anteriores se verificaron mediante el registro de artefactos de las ejecuciones del PR; su tamaño corresponde al archivo conservado por GitHub, no necesariamente al tamaño sin compresión. Los cuatro workflows independientes de calidad y seguridad también finalizaron exitosamente. La configuración de conservación se encuentra integrada en los cuatro archivos `ci.yml` de main.
 
 **Evidencias de ejecución posteriores a la integración (TB2).** Las cuatro capturas de GitHub Actions del 28/11/2026 muestran ejecuciones de `ci.yml` disparadas por push a `main`, con estado Success y un artefacto de compilación por producto. Los tamaños de la tabla se transcriben tal como aparecen en la interfaz de GitHub y corresponden a estas ejecuciones, no a las ejecuciones de PR de la tabla anterior.
 
-| Producto | CI en main | Commit | Duración total | Artefacto | Tamaño mostrado | Estado |
-| --- | --- | --- | --- | --- | --- | --- |
-| Landing Page | [CI 58](https://github.com/educmz/ArquiTech-LandingPage/actions/workflows/ci.yml) | `e98f2b3` | 39 s | build estático | 5,88 MB | Success |
-| Frontend Web | [CI 98](https://github.com/educmz/ArquiTech-FrontendWeb/actions/workflows/ci.yml) | `fad5f76` | 1 min | build Angular | 1,9 MB | Success |
-| Frontend Mobile | [CI 90](https://github.com/educmz/ArquiTech-FrontendMobile/actions/workflows/ci.yml) | `03e35ca` | 5 min 20 s | APK de depuración | 84,7 MB | Success |
-| Backend | [CI 24](https://github.com/educmz/Arquitech-Backend/actions/workflows/ci.yml) | `f59de5a` | 40 s | JAR | 67,4 MB | Success |
+| Producto        | CI en main                                                                           | Commit    | Duración total | Artefacto         | Tamaño mostrado | Estado  |
+| --------------- | ------------------------------------------------------------------------------------ | --------- | -------------- | ----------------- | --------------- | ------- |
+| Landing Page    | [CI 58](https://github.com/educmz/ArquiTech-LandingPage/actions/workflows/ci.yml)    | `e98f2b3` | 39 s           | build estático    | 5,88 MB         | Success |
+| Frontend Web    | [CI 98](https://github.com/educmz/ArquiTech-FrontendWeb/actions/workflows/ci.yml)    | `fad5f76` | 1 min          | build Angular     | 1,9 MB          | Success |
+| Frontend Mobile | [CI 90](https://github.com/educmz/ArquiTech-FrontendMobile/actions/workflows/ci.yml) | `03e35ca` | 5 min 20 s     | APK de depuración | 84,7 MB         | Success |
+| Backend         | [CI 24](https://github.com/educmz/Arquitech-Backend/actions/workflows/ci.yml)        | `f59de5a` | 40 s           | JAR               | 67,4 MB         | Success |
 
 <p align="center"><img src="assets/chapter-7/continuous-delivery/tb2-continuous-delivery-landing.png" alt="CI 58 de Landing Page sobre main con estado Success y un artefacto de compilación" width="850"></p>
 <p align="center"><em>Entrega continua de Landing Page después de integrar el PR 17: CI 58, commit e98f2b3, build estático conservado y estado Success. Fuente: GitHub Actions, 28/11/2026.</em></p>
