@@ -10764,6 +10764,19 @@ Las fuentes primarias son el [informe de las tres fases Web](https://github.com/
 
 Los cambios posteriores fusionados a `main` se registran por separado: Mobile incorpora sincronización idempotente y Backend agrega los endpoints de compatibilidad y registro con **10/10 pruebas**. No se ha establecido en esta sección una nueva medición de M09 con la implementación final en Railway, por lo que se mantiene la base experimental histórica.
 
+<p align="justify">
+
+El corte local de TB2 corresponde a Landing Page `e98f2b3`, Web `fad5f76`, Mobile `03e35ca` y Backend `f59de5a`. La consulta de los informes y artefactos versionados mantuvo las cohortes históricas como fuente de resultados experimentales. Los cambios posteriores se contrastaron con las especificaciones vigentes y con las ejecuciones de verificación ya documentadas en 6.1 y 7.1.
+
+</p>
+
+| Producto | Evidencia posterior y versión de referencia | Alcance de la comprobación |
+| --- | --- | --- |
+| Frontend Web | La auditoría TB2 registra 22/22 pruebas Playwright de integración y sistema en 6.1.4. La versión local incorpora la vista mejorada: lista rápida de asistencia, validación guiada y columnas de inventario, guía por obra y estados traducidos. [Especificación de regresión](https://github.com/UPC-1ASI0732-202620-9112-ArquiTech/ArquiTech-FrontendWeb/blob/fad5f76a2ad704cf0840803fd772e716562e8bdb/tests/integration/audit-corrections.spec.ts) | La ejecución Playwright usó un mock. El cliente de producción configura API real. Los reportes, PDF y alertas se calculan en el cliente a partir de los recursos de obra. |
+| Landing Page | La auditoría registra 8/8 pruebas de sistema en 6.1.4. La variante B mantiene la página completa, presenta beneficios por segmento y adapta la solicitud de demostración. El selector conserva la preferencia ES/EN. [Especificación de sistema](https://github.com/UPC-1ASI0732-202620-9112-ArquiTech/ArquiTech-LandingPage/blob/e98f2b36856eb7e3aa3931d9445f9c3eaf006318/tests/system/landing-audit.spec.ts) | Las pruebas verifican idioma, continuidad del formulario y el destino copiable. El contacto abre un cliente de correo y requiere comprobar recepción y calificación por otro medio. |
+| Frontend Mobile | La referencia de CI de 7.1 registra 114/114 pruebas y build de APK de depuración, con Playwright Mobile omitido. El código local persiste borradores por usuario y obra y habilita su envío al confirmar la capacidad idempotente. [Documentación Mobile](https://github.com/UPC-1ASI0732-202620-9112-ArquiTech/ArquiTech-FrontendMobile/blob/03e35ca6237b765a490e85d1e39e73fbe5962be2/README.md) | La distribución histórica por Firebase consta en 5.2.5. Estos resultados no acreditan distribución de la compilación actual ni confirmación de M09 en Railway. |
+| Backend | La referencia de CI de 7.1 registra 18/18 pruebas con Spring Boot 4; incluye integración de API y escenarios Cucumber. Se verificaron el controlador de Materiales y los escenarios de entrada, asistencia y sincronización de 6.1.3. [Escenarios BDD](https://github.com/UPC-1ASI0732-202620-9112-ArquiTech/Arquitech-Backend/tree/f59de5a610a2162e517d52382db8da006734db9b/arquitech-back-end/src/test/resources/features) | La API autentica con JWT y aplica alcance por obra y permisos de escritura de Supervisor. Usa persistencia JPA con MySQL y pruebas con H2. La validación de cantidad, duplicidad de asistencia y reintentos idempotentes tiene respaldo de pruebas controladas. |
+
 En Web, **correcto** significa que todos los objetivos del recorrido se cumplieron; un recorrido ejecutado con alguna respuesta errónea se registra como incorrecto. Los indicadores de laboratorio de Web proceden **solo de la cohorte de 116**, excluyendo piloto y suplementos. Las 400 sesiones históricas de GitHub Actions para EC10 verificaron exposición forzada y se auditan por separado de las 422 verificaciones posteriores a la corrección. En ningún caso los recorridos dirigidos por modelos de inteligencia artificial, los registros de una API, los contextos de navegador o las capturas representan participantes humanos independientes.
 
 #### 8.4.1.2. Comparación descriptiva de los resultados Web
@@ -10784,6 +10797,12 @@ La cohorte posterior tuvo **41/58 recorridos correctos en A** y **43/58 en B**. 
 
 En **cuatro pares** Web se emplearon modelos de inteligencia artificial distintos entre variantes y en **otros cuatro** se detectaron diferencias horarias de los datos iniciales del mock; el sistema de navegación asistida también reconocía la variante. Los tiempos totales mezclan navegación, decisiones del modelo de inteligencia artificial y esperas del controlador. Por ello los recuentos anteriores sirven para identificar errores y cobertura técnica, pero no permiten aplicar inferencia causal ni intervalos estadísticos como si fueran datos de supervisores. [Auditoría original de condiciones y trazas](https://github.com/UPC-1ASI0732-202620-9112-ArquiTech/ArquiTech-FrontendWeb/blob/bad486e279e59d7af30dc80d1388a5e1b3d11ae9/experiments/results/agent-runs/autonomous-cohort-20261110/audit.json).
 
+<p align="justify">
+
+Las regresiones de TB2 se aplicaron sobre flujos seleccionados, como la asistencia vacía, las columnas del inventario y el uso de tarjetas en celular. Estas comprobaciones permiten preparar nuevas tareas con los cambios integrados y conservar el análisis A/B anterior con su versión y denominador. Para un nuevo contraste se requiere congelar los datos y verificar que la variante disponible reproduzca la condición definida en 8.2.4.
+
+</p>
+
 #### 8.4.1.3. Contraste por hipótesis y medidas predefinidas
 
 | Hipótesis y experimento           | Metas predefinidas                                    | Resultados observados e interpretación                                                                                                                                                                                                                                                                                   | Dictamen sustentado                                                                           |
@@ -10803,6 +10822,17 @@ En **cuatro pares** Web se emplearon modelos de inteligencia artificial distinto
 
 El caso de referencia favorable de EC05 no anula los errores detectados al buscar cinco materiales; en EC06 la completitud entre reportes válidos no equivale a la tasa de todos los intentos ni permite estimar ahorro operativo a partir de tiempos de navegación asistida por IA. En EC07, la ausencia de entrega asíncrona y los periodos comprimidos impiden equiparar los recuentos de laboratorio con el piloto longitudinal de dos semanas. En EC08, la prueba de integridad del lote es verificable, pero una operación reingresada manualmente en A no basta para estimar el costo de reprocesar 40 registros. En EC10, la asignación de visitantes sintéticos no acredita visitas comerciales ni conversiones calificadas; el navegador bloqueó la apertura del cliente de correo y no hubo solicitudes recibidas.
 
+| Hipótesis | Implicación de la revisión técnica de TB2 para el próximo ensayo |
+| --- | --- |
+| H01–H02 | Las validaciones de cantidad y las restricciones de asistencia están cubiertas por pruebas de interfaz y API. Debe medirse la primera operación o jornada humana conforme a su unidad, junto con el reproceso. |
+| H03–H04 | Las vistas de prioridades y seguimiento permiten preparar casos comparables. Se requiere medir respuestas, tiempos y ayuda con los perfiles previstos. |
+| H05 | La normalización de etiquetas y la exposición de campos reducen ambigüedades de presentación. Q13 sigue abierta hasta comprobar el reconocimiento del último uso frente a la última entrada. |
+| H06 | La verificación de reportes y PDF respalda la presentación del resultado. La nueva comparación debe impedir que la condición manual use el consolidado y medir elaboración real, completitud y F02. |
+| H07 | La interfaz muestra y traduce alertas críticas. Sigue pendiente demostrar detección oportuna sin una recarga impuesta y recoger la bitácora longitudinal y F01. |
+| H08 | El contrato posterior permite reconocer reintentos por `clientRequestId` y devolver conflicto si cambia el contenido. El lote histórico corresponde a la versión anterior. Hace falta verificar la integración con la versión distribuida de Android y un API compatible, y ejecutar el ensayo con supervisores después de Q11. |
+| H09 | La guía de la vista mejorada identifica la obra de trabajo. El estudio de primer uso aún requiere personas nuevas, asignación independiente y medición de ayuda. |
+| H10 | Se corrigió la continuidad de la página, del idioma y del contacto. Faltan atribución, recepción, calificación y gasto comercial para M11/F03. |
+
 #### 8.4.1.4. Matriz de medición, incertidumbre y decisión
 
 | Indicador              | Evidencia disponible                                                                         | Qué falta para concluir conforme al diseño                                                                                             |
@@ -10819,6 +10849,12 @@ El caso de referencia favorable de EC05 no anula los errores detectados al busca
 | **F03**                | **Sin estimación** de costo por prospecto.                                                   | Gasto de adquisición atribuible y prospectos calificados por condición y periodo.                                                      |
 
 **Decisión sobre H01–H10:** ninguna hipótesis dispone a la vez de evidencia suficiente de su criterio de negocio y de su criterio financiero bajo la unidad de análisis y escala predefinidas. Por tanto, **no se rechazan sus hipótesis nulas ni se afirma aceptación de las alternativas**. Este dictamen no borra las capacidades demostradas, los defectos encontrados o las correcciones técnicas: distingue **éxito de verificación** de **evidencia confirmatoria de cambio de comportamiento y costo**.
+
+<p align="justify">
+
+La matriz de 8.3.4.2 permite registrar por separado la comprobación técnica y la nueva evidencia por participante, incidencia, registro o visita. F01–F03 permanecen sin estimación. No se reconocieron nuevas mediciones humanas que modifiquen las decisiones del análisis original.
+
+</p>
 
 Las preguntas exploratorias **Q11 y Q12** no se convierten en hipótesis con resultados inventados. Q11 sigue requiriendo evidencia sobre conectividad/contexto antes de completar EC08; no se identificó en los informes consultados un resultado exploratorio documentado que cierre Q12. La repriorización formal del Question Backlog corresponde a **8.4.2**, fuera del alcance de esta subsección.
 
@@ -10837,6 +10873,12 @@ Las preguntas exploratorias **Q11 y Q12** no se convierten en hipótesis con res
 La evidencia fundamenta las siguientes **acciones de aprendizaje técnico**: aclarar en EC05 la distinción entre tipos de movimientos, separar rígidamente los flujos manual y asistido en EC06, instrumentar la detección de incidencias sin recarga en EC07, concluir Q11 y medir el reproceso en EC08, e instrumentar contactos recibidos y calificados en EC10. Cada cambio deberá conservar la línea base y repetir pruebas equivalentes antes de atribuirle una mejora.
 
 Los artefactos se recuperan desde el [índice e inventario Web](https://github.com/UPC-1ASI0732-202620-9112-ArquiTech/ArquiTech-FrontendWeb/blob/bad486e279e59d7af30dc80d1388a5e1b3d11ae9/experiments/results/evidence-review/README.md), el [manifiesto EC08](https://github.com/UPC-1ASI0732-202620-9112-ArquiTech/ArquiTech-FrontendMobile/blob/59cd61e2f90d2243f31765ad3ee3cfa345c66579/docs/evidence/ec08/SHA256SUMS.txt), el [manifiesto EC10](https://github.com/UPC-1ASI0732-202620-9112-ArquiTech/ArquiTech-LandingPage/blob/8777313bcee6252629360f075697ac05b27b134b/docs/ec10/SHA256SUMS) y el [CI de la corrección Landing](https://github.com/UPC-1ASI0732-202620-9112-ArquiTech/ArquiTech-LandingPage/actions/runs/42824541195). La integridad de los archivos refuerza la trazabilidad de lo probado, sin reemplazar métricas operativas ausentes.
+
+<p align="justify">
+
+La cobertura de regresión depende del entorno y de la versión. Antes de medir EC08 se debe confirmar qué APK y Backend se usan y comprobar saldo, historial y comportamiento ante reintentos. Antes de medir EC07 se debe probar que las incidencias nuevas aparecen durante el periodo observado. Para EC10 se debe enlazar exposición, recepción, calificación y gasto bajo la misma regla. Las preguntas Q13–Q15 de 8.4.2 conservan su vigencia.
+
+</p>
 
 **Conclusión de la interpretación:** los diez experimentos aportaron evidencia técnica reproducible y permitieron identificar diferencias observables, errores de navegación y restricciones de instrumentación. EC08 demostró integridad de sincronización en un lote aislado y EC10 corrigió tres defectos de continuidad. EC05–EC07 exponen aspectos críticos por mejorar. El conjunto aún **no permite aceptar ni refutar confirmatoriamente H01–H10** conforme a sus metas conjuntas, porque faltan pruebas con las unidades previstas, algunas variables de resultado y los costos. La modificación y priorización formal de las preguntas corresponde a 8.4.2 y el aprendizaje continuo a 8.5.
 
