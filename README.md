@@ -433,6 +433,7 @@ _Commits realizados durante la entrega AV2_
     - [8.3.3.4. Implemented To-Be Native-Mobile Application Evidence](#8334-implemented-to-be-native-mobile-application-evidence)
     - [8.3.3.5. Implemented To-Be RESTful API and/or Serverless Backend Evidence](#8335-implemented-to-be-restful-api-andor-serverless-backend-evidence)
     - [8.3.3.6. Team Collaboration Insights](#8336-team-collaboration-insights)
+  - [8.3.4. To-Be Validation Interviews](#834-to-be-validation-interviews)
 - [8.4. Experiment Aftermath & Analysis](#84-experiment-aftermath--analysis)
   - [8.4.1. Analysis and Interpretation of Results](#841-analysis-and-interpretation-of-results)
     - [8.4.1.1. Fuentes, unidades y procedimiento de análisis](#8411-fuentes-unidades-y-procedimiento-de-análisis)
@@ -10649,6 +10650,26 @@ Los cocientes de Web y el M09 de Android permiten comprobar condiciones técnica
 - **Landing:** el [informe](https://github.com/UPC-1ASI0732-202620-9112-ArquiTech/ArquiTech-LandingPage/blob/8777313bcee6252629360f075697ac05b27b134b/docs/ec10/README.md) conserva las corridas antes y después de la corrección, sus CSV, eventos, trazas y el manifiesto de integridad.
 
 Para concluir el estudio conforme a 8.2 se requiere completar las mediciones con la unidad muestral prevista y las condiciones comparables, registrar ayuda/tiempos/reproceso y los costos F01–F02, ejecutar Q11 y las sesiones contrabalanceadas de EC08, observar EC07 en periodos representativos y obtener visitas comerciales y prospectos calificados con gasto atribuible para M11/F03. Hasta entonces, los resultados se clasifican como **ejecución y verificación técnica documentada**, sin inferencias estadísticas ni aceptación de hipótesis que los datos disponibles no sustentan.
+
+### 8.3.4. To-Be Validation Interviews
+
+<div style="text-align: justify;">
+<p align="justify">
+
+La validación To-Be constituye la etapa de observación con usuarios del Experiment-Driven Product Development de ArquiTech. En esta etapa, las preguntas priorizadas en el Question Backlog (8.1.4) se convierten en tareas, comparaciones y registros asociados a EC01–EC10 y a las hipótesis H01–H10. Participan supervisores de obra en flujos operativos y contratantes de empresas privadas en flujos de seguimiento. Los estudios de primer uso y captación requieren además usuarios nuevos y visitantes con una asignación propia.
+
+</p>
+<p align="justify">
+
+Las sesiones generales de 6.3 evalúan la comprensión y usabilidad del producto disponible. En la validación To-Be, las condiciones de 8.2.4, la escala de 8.2.5 y los métodos de 8.2.6 determinan cómo se recoge evidencia para M01–M11. F01 registra el esfuerzo de operación o apoyo, F02 los costos por reporte y F03 el costo por prospecto calificado. Las entrevistas aportan observaciones sobre los recorridos y respuestas a Q11 y Q12. EC07 requiere un piloto longitudinal y EC10 requiere visitas, solicitudes calificadas y gasto atribuible por variante.
+
+</p>
+<p align="justify">
+
+Las ejecuciones de 8.3.3 aportan evidencia técnica sobre las variantes y orientan el guion. La ejecución con participantes, la medición financiera y el seguimiento comercial permanecen pendientes de acuerdo con el alcance de cada tarjeta. La unidad observada, la versión, el entorno y las exclusiones se conservan para la interpretación de 8.4.1.
+
+</p>
+</div>
 
 ## 8.4. Experiment Aftermath & Analysis
 
