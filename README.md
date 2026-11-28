@@ -434,6 +434,7 @@ _Commits realizados durante la entrega AV2_
     - [8.3.3.5. Implemented To-Be RESTful API and/or Serverless Backend Evidence](#8335-implemented-to-be-restful-api-andor-serverless-backend-evidence)
     - [8.3.3.6. Team Collaboration Insights](#8336-team-collaboration-insights)
   - [8.3.4. To-Be Validation Interviews](#834-to-be-validation-interviews)
+    - [8.3.4.1. Diseño de Entrevistas](#8341-diseño-de-entrevistas)
 - [8.4. Experiment Aftermath & Analysis](#84-experiment-aftermath--analysis)
   - [8.4.1. Analysis and Interpretation of Results](#841-analysis-and-interpretation-of-results)
     - [8.4.1.1. Fuentes, unidades y procedimiento de análisis](#8411-fuentes-unidades-y-procedimiento-de-análisis)
@@ -10667,6 +10668,50 @@ Las sesiones generales de 6.3 evalúan la comprensión y usabilidad del producto
 <p align="justify">
 
 Las ejecuciones de 8.3.3 aportan evidencia técnica sobre las variantes y orientan el guion. La ejecución con participantes, la medición financiera y el seguimiento comercial permanecen pendientes de acuerdo con el alcance de cada tarjeta. La unidad observada, la versión, el entorno y las exclusiones se conservan para la interpretación de 8.4.1.
+
+</p>
+</div>
+
+#### 8.3.4.1. Diseño de Entrevistas
+
+<div style="text-align: justify;">
+<p align="justify">
+
+Para las pruebas moderadas se preparan proyectos ficticios equivalentes, respuestas esperadas, cuentas por rol y un registro por participante. EC01–EC06 y EC08 utilizan condiciones A y B en orden contrabalanceado. Se programan bloques compatibles y se restablecen los datos entre condiciones. Los moderadores leen el mismo escenario en ambas condiciones, registran solicitudes de ayuda y distinguen errores de operación de incidencias del entorno. Las preguntas retrospectivas se formulan después de detener el cronómetro para evitar introducir instrucciones durante la tarea.
+
+</p>
+</div>
+
+| Experiment Card e hipótesis | Participantes y contraste | Escala y criterio previsto en B |
+| --- | --- | --- |
+| EC01 · Registro guiado de materiales (H01) | Supervisores. Registro habitual (A) frente a flujo guiado con validación y stock visible (B). | 8 supervisores × 6 operaciones por versión. M01 ≥ 39/48 al primer intento. F01 ≥ 20 %. |
+| EC02 · Registro rápido de asistencia (H02) | Supervisores. Formulario actual (A) frente a lista rápida (B). | 8 supervisores × 1 jornada de 12 trabajadores por condición. M02 ≥ 90 %, equivalente a 8/8 jornadas. F01 ≥ 20 %. |
+| EC03 · Tablero de tareas prioritarias (H03) | Supervisores. Lista actual (A) frente a tablero con prioridades y vencimientos (B). | 8 supervisores × 5 casos por versión. M03 ≥ 7/8 casos de referencia correctos en ≤ 2 min. F01 ≥ 15 %. |
+| EC04 · Panel simplificado de seguimiento (H04) | Contratantes. Interfaz actual (A) frente a panel de seguimiento (B). | 8 contratantes × 1 consulta de referencia por condición. M04 ≥ 7/8 respuestas correctas sin ayuda en ≤ 3 min. F01 ≥ 20 %. |
+| EC05 · Historial verificable de movimientos (H05) | Ocho usuarios con acceso a la consulta de movimientos. Historial actual (A) frente a historial con responsable y fecha visibles (B). | 5 discrepancias por usuario y versión. M05 ≥ 7/8 casos de referencia con responsable y fecha correctos en ≤ 2 min. F01 ≥ 20 %. |
+| EC06 · Generación asistida de reportes (H06) | Supervisores. Elaboración manual (A) frente a generación asistida (B). | 8 supervisores × 1 reporte por versión. Reducción de mediana M06 ≥ 40 %, M07 ≥ 90 % (8/8 completos en B) y F02 ≥ 30 %. |
+| EC07 · Alertas de incidencias críticas (H07) | Usuarios que supervisan o consultan la obra. Revisión periódica (A) frente a avisos prioritarios (B). | 12 participantes durante 2 semanas, con exposición alternada. M08 ≥ 75 % de incidencias evaluables de B detectadas en ≤ 10 min. F01 ≥ 15 %. |
+| EC08 · Borradores sin conexión y sincronización (H08) | Supervisores. Formulario sin guardado local y recuperación manual (A) frente a borradores y sincronización (B), tras investigar Q11. | 8 supervisores × 5 intentos por condición. M09 ≥ 36/40 registros íntegros y sin duplicados en B dentro de los 5 min posteriores al regreso de la red. F01 ≥ 20 %. |
+| EC09 · Guía de primeros pasos por rol (H09) | Usuarios nuevos de los dos segmentos. Flujo sin guía (A) frente a guía por rol (B), con grupos independientes. | 12 personas con asignación aleatoria, 6 por grupo. M10 ≥ 5/6 en B completan la primera tarea sin ayuda en ≤ 10 min. F01 ≥ 20 %. |
+| EC10 · Landing Page personalizada para demostraciones (H10) | Visitantes únicos. Página general (A) frente a beneficios y CTA por segmento (B), con asignación persistente. | Referencia exploratoria de 200 visitas únicas por variante. M11 ≥ 20 % de incremento relativo y F03 ≥ 15 % de reducción. |
+
+<div style="text-align: justify;">
+<p align="justify">
+
+Las sesiones de inventario, asistencia y tareas se pueden agrupar si se mantiene el tiempo previsto y se contrabalancean las condiciones por experimento. El reporte y la prueba de desconexión se programan por separado. En contratantes se pueden combinar la consulta de obra y el historial con datos equivalentes y sin revelar respuestas. EC09 se realiza antes de cualquier exposición al producto y cada usuario ve una sola condición. EC07 exige registrar eventos a lo largo de dos semanas y EC10 requiere instrumentación de visitas únicas, atribución, calificación y gasto. Para F01 y F02 se registran minutos efectivos y la tarifa de referencia predefinida por rol. En F02 también se recogen costos directos.
+
+</p>
+</div>
+
+**Preguntas exploratorias del Question Backlog (8.1.3–8.1.4)**
+
+- **Q11 — Supervisores:** ¿En qué momentos de la jornada, desde qué dispositivo y con qué conectividad registran los supervisores la información de obra?
+- **Q12 — Responsables de contratación o decisión de compra:** ¿Qué precio mensual y qué funcionalidades consideran suficientes las pymes constructoras para pagar la suscripción de ArquiTech?
+
+<div style="text-align: justify;">
+<p align="justify">
+
+Q11 recoge ejemplos recientes de trabajo en campo y oficina antes de EC08. Q12 explora funciones necesarias, alternativas, presupuesto y proceso de compra. La disposición declarada de pago se registra como evidencia cualitativa. Los [guiones para supervisores](docs/validation/to-be-validation-interviews-supervisors.md) y [contratantes](docs/validation/to-be-validation-interviews-contractors.md) especifican tareas, preguntas, controles de versión y evidencia por experimento.
 
 </p>
 </div>
