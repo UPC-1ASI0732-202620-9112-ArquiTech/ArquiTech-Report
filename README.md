@@ -75,6 +75,7 @@ Quispe Barzola, Fabricio Fabian - U202320442
 
 | 4.3 | 28/11/2026 | Quispe Barzola, Fabricio Fabian | <span style="display:block; text-align:justify;">Consolidación documental de la entrega TB2 (Integrante 3): planificación y registros de entrevistas en 6.3.1 a 6.3.3, validación móvil complementaria de S01, recorridos cualitativos To-Be y trazabilidad en 8.3.4 y 8.4.1, y preparación de About-the-Product Intro Video y Video App Validation.</span> |
 | 4.4 | 28/11/2026 | Quispe Barzola, Fabricio Fabian | <span style="display:block; text-align:justify;">Verificación del entorno público y del escenario ficticio Web, trazabilidad de 65 actividades, revisión heurística y consolidación de la evidencia técnica y audiovisual de TB2.</span> |
+| 4.5 | 28/11/2026 | Quispe Barzola, Fabricio Fabian | <span style="display:block; text-align:justify;">Consolidación de los diez guiones TB2 en las nueve secciones asignadas, con perfiles de demostración, escenarios y criterios por rol, evidencia técnica de referencia y secuencias audiovisuales.</span> |
 
 # Project Report Collaboration Insights
 
@@ -11939,7 +11940,7 @@ Finalmente, ArquiTech cuenta con una base funcional y con una primera evaluació
 
 <p align="justify">
 
-El Video App Validation documentará la validación de ArquiTech para Android con usuarios mediante Firebase App Distribution. El Project Statement local describe este procedimiento en la página 34 del PDF. La evidencia histórica de 5.2.5 corresponde a una distribución anterior.
+El guion 10 documenta el protocolo de validación de ArquiTech para Android con usuarios mediante Firebase App Distribution. El Project Statement local describe este procedimiento en la página 34 del PDF. La evidencia histórica de 5.2.5 corresponde a una distribución anterior. La toma inicial identificará a Foundex, la compilación aprobada y el alcance de la prueba con ambos roles.
 
 </p>
 
@@ -11952,16 +11953,25 @@ El Video App Validation documentará la validación de ArquiTech para Android co
 
 <p align="justify">
 
-El responsable de Firebase seleccionará la aplicación, cargará o seleccionará la compilación aprobada, comprobará número y huella y la asignará a testers autorizados. Cada tester deberá aceptar la invitación con la cuenta invitada, descargar el APK, instalarlo y comprobar versión en Android. La sesión de producto inicia después, con autenticación en ArquiTech y elección de la obra QA asignada. La secuencia sigue la [guía de distribución de Firebase](https://firebase.google.com/docs/app-distribution/android/distribute-console) y la [guía de aceptación e instalación](https://firebase.google.com/docs/app-distribution/get-set-up-as-a-tester). En la captura se ocultan credenciales, cuentas e invitaciones privadas.
+El responsable de Firebase seleccionará la aplicación, cargará o seleccionará la compilación aprobada, comprobará número y huella y la asignará a testers autorizados. Cada tester deberá aceptar la invitación con la cuenta invitada, descargar el APK, instalarlo y comprobar versión en Android. La sesión de producto inicia después, con autenticación en ArquiTech y elección de la obra de QA asignada. Registrar el APK instalado, versión de Android, dispositivo, rol, obra y API usado. Antes de medir, verificar que el catálogo y la asistencia correspondan a la semilla y que los permisos coincidan con el rol. La secuencia sigue la [guía de distribución de Firebase](https://firebase.google.com/docs/app-distribution/android/distribute-console) y la [guía de aceptación e instalación](https://firebase.google.com/docs/app-distribution/get-set-up-as-a-tester). En la captura se ocultan credenciales, cuentas e invitaciones privadas.
 
 </p>
 
 | Tiempo previsto | Grabación y resultado esperado |
 | --- | --- |
-| 0:00–1:40 · Distribución | Mostrar la versión seleccionada en Firebase, aceptación, descarga, instalación y versión instalada. Registrar dispositivo y versión Android. |
-| 1:40–3:30 · Supervisor | Iniciar sesión, abrir Torre de QA y consultar arena gruesa, nómina, asistencia y falta de fierro alta y pendiente. Las cantidades si QA replica la semilla son 18 m³ y 12 trabajadores. |
-| 3:30–4:50 · Contratante | Iniciar sesión y abrir la obra asignada. Consultar Activo/62 %, GR118 en mantenimiento y Más › Reportes. Capturar los controles de consulta del rol. |
-| 4:50–7:30 · EC08, si el API es compatible | Precargar catálogo con arena 18 m³. Cortar red, guardar un uso de 2 m³, reiniciar y confirmar un borrador. Al restaurar red, comprobar capacidad y enviar. Confirmar saldo 16 m³, una salida de 2 m³ y cola vacía. Verificar unicidad mediante el mismo ID en un reintento controlado. Si falta capacidad, registrar el estado del borrador y cerrar sin envío. |
+| 00:00–00:20 | Presentar Foundex, ArquiTech y el alcance de la validación. |
+| 00:20–00:55 | Mostrar la app y la compilación seleccionada en Firebase. La referencia de CI es 1.0.1, compilación 3, paquete <code>com.foundex.arquitech</code>. |
+| 00:55–01:40 | Mostrar invitación de tester autorizado, aceptación, descarga, instalación y verificación de versión. Registrar dispositivo y Android. |
+| 01:40–03:30 | Supervisor. Iniciar sesión en Torre de QA, consultar arena gruesa (18 m³, mínimo 10 m³), nómina y asistencia. Identificar la falta de fierro Alta y Pendiente. |
+| 03:30–04:50 | Contratante. Iniciar sesión en Torre de QA, consultar Activa y 62 %, GR118 en mantenimiento y Más → Reportes. Mostrar los controles de consulta. |
+| 04:50–06:50 | EC08. Precargar catálogo con saldo de 18 m³. Desactivar Wi-Fi y datos móviles y guardar un borrador de uso de 2 m³. Reiniciar y confirmar persistencia. Reconectar y consultar la capacidad autenticada del API. Si el API admite la operación, sincronizar y contrastar saldo esperado de 16 m³, una sola salida y cola vacía. Verificar unicidad con el mismo identificador en un reintento controlado. Si falta capacidad, capturar el estado del borrador y cerrar el bloque sin envío. |
+| 06:50–07:30 | Exponer los resultados observados por rol, mostrar la conciliación o documentar el bloqueo técnico y las limitaciones de la sesión. |
+
+<p align="justify">
+
+La evidencia de conectividad se compone del saldo previo, el estado de red, el borrador recuperado, la comprobación de capacidad y, si hubo envío, el historial, saldo final y estado de la cola. La edición identificará como históricos el lote de 40/40 a los 50,7 s y el caso BDD de saldo 35. Los resultados de testers se asociarán a la versión efectivamente instalada y a su entorno.
+
+</p>
 
 - **Responsable previsto:** Fabricio Fabian Quispe Barzola (u202320442).
 - **Fecha, testers, dispositivos, errores y resultados observados:** Pendientes de la sesión.
