@@ -9316,10 +9316,13 @@ En la ejecución 42637273053, los tres servicios respondieron satisfactoriamente
 | Éxito            | Sí                | `recover`             | Añade comentario de recuperación con evidencia y cierra el Issue. |
 | Éxito            | No                | `noop`                | No crea ni modifica Issues.                                       |
 
-**Actualización TB2 — incidente observado.** La corrida 65 detectó HTTP 404 en la URL monitoreada de Landing Page en los tres intentos y abrió el Issue 13. La corrida 66 registró nuevamente HTTP 404 y seleccionó suppress; la acción se verificó en su resumen de ejecución, aunque su captura aún no se encuentra en la carpeta de evidencias. La corrida 67 confirmó HTTP 200 de los tres destinos y seleccionó recover; la 68 confirmó funcionamiento normal (noop). No se establece la causa raíz del 404 ni se atribuye al monitor la reparación del servicio. Los resultados acreditan detección, deduplicación y recuperación observada.
+**Actualización TB2 — incidente observado.** La corrida 65 detectó HTTP 404 en la URL monitoreada de Landing Page en los tres intentos y abrió el Issue 13. La corrida 66 registró nuevamente HTTP 404 y seleccionó suppress; la acción se verificó en su resumen de ejecución, cuya captura se incorpora como evidencia TB2. La corrida 67 confirmó HTTP 200 de los tres destinos y seleccionó recover; la 68 confirmó funcionamiento normal (noop). No se establece la causa raíz del 404 ni se atribuye al monitor la reparación del servicio. Los resultados acreditan detección, deduplicación y recuperación observada.
 
 <p align="center"><img src="assets/chapter-7/continuous-monitoring/tb2-continuous-monitoring-failure.png" width="850" alt="Corrida 65: Landing Page HTTP 404 tras tres intentos y acción open"></p>
 <p align="center"><em>Corrida 65: Landing Page HTTP 404 tras tres intentos y acción open. Fuente: GitHub, evidencia TB2.</em></p>
+
+<p align="center"><img src="assets/chapter-7/continuous-monitoring/tb2-continuous-monitoring-suppress.png" width="850" alt="Corrida 66: Landing Page HTTP 404 tras tres intentos y acción suppress"></p>
+<p align="center"><em>Corrida 66: supresión de alertas duplicadas ante la persistencia del HTTP 404 en Landing Page. Fuente: GitHub Actions, evidencia TB2.</em></p>
 
 <p align="center"><img src="assets/chapter-7/continuous-monitoring/tb2-continuous-monitoring-recovery.png" width="850" alt="Corrida 67: disponibilidad recuperada de los tres destinos y acción recover"></p>
 <p align="center"><em>Corrida 67: disponibilidad recuperada de los tres destinos y acción recover. Fuente: GitHub, evidencia TB2.</em></p>
