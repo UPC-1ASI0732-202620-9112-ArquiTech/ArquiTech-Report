@@ -11587,7 +11587,7 @@ Una vez realizadas las sesiones, las observaciones de 8.3.4.2 se contrastarán c
 | EC02 | S03. Registro de asistencia y consulta de tardanzas en el historial. | Completitud por jornada, condiciones comparables y costo de registro y corrección (M02, F01). |
 | EC03 | S03. Asignación de una actividad e identificación de una tarea prioritaria. | Acierto y tiempo en los casos de referencia, junto con el costo de coordinación (M03, F01). |
 | EC04 | C01–C03. Consulta del estado, del avance y del reporte de una obra asignada. Se registrará si el participante localiza los datos sin ayuda y qué consultas habría trasladado al supervisor. | Consultas comparables con registro de autonomía, tiempo y costo de atención (M04, F01). |
-| EC05 | C02. Distinción entre último uso y entrada reciente y reconocimiento del responsable y la fecha cuando estén visibles. | Casos comparables con respuestas de referencia, tiempo de resolución y costo de búsqueda (M05, F01). |
+| EC05 | C02 y recorridos 07 y 08. Distinción entre último uso y entrada posterior y reconocimiento del autor y la fecha cuando estén visibles. | Casos comparables con respuestas de referencia, tiempo de resolución y costo de búsqueda (M05, F01). |
 | EC06 | S02. Generación, verificación y utilidad percibida del reporte. | Comparación entre preparación manual y asistida con registro de tiempo, completitud y costo (M06, M07, F02). |
 | EC07 | S02, S03 y C01. Comprensión del registro o la consulta de incidencias y de los datos que indican su prioridad. | Piloto longitudinal de dos semanas con eventos, tiempos de detección y costos de seguimiento (M08, F01). |
 | EC08 | S02 y S03. Respuestas a Q11 sobre registro en obra, dispositivos y cortes de conexión. Si el recorrido cualitativo incluye un borrador, se registrará el estado observado durante el corte y al volver la red, con la versión y compatibilidad del entorno. | Ensayo con cortes comparables, verificación de persistencia y sincronización íntegra y costo de reproceso (M09, F01). |
@@ -11597,6 +11597,17 @@ Una vez realizadas las sesiones, las observaciones de 8.3.4.2 se contrastarán c
 <p align="justify">
 
 Las observaciones y las intenciones declaradas se incorporarán como evidencia cualitativa. Las conversiones comerciales se medirán mediante solicitudes recibidas y calificadas, y los indicadores financieros mediante los registros de costos o de gasto de adquisición correspondientes. H01–H10 permanecen inconclusas hasta contar con evidencia suficiente en las condiciones y escalas previstas.
+
+</p>
+
+<p align="justify">
+
+P1, P4 y P5 acreditan que el escenario permite comprobar saldo, estados y prioridad en la versión de laboratorio. P3 y P6 acreditan la lectura del PDF y del historial con el rol asignado. En EC05, una entrada posterior es un distractor verificable: la respuesta se cotejará con el tipo de movimiento además de la fecha. Los recuentos del PDF de Torre dependen del punto de partida: la sesión limpia del Contratante tiene un incidente semanal y el ensayo de S02 tiene dos después del alta. Al comparar grabaciones se registra esa diferencia de datos antes de interpretar el resultado.
+
+</p>
+<p align="justify">
+
+Para sintetizar la evidencia humana se contará, por tarea, cuántas personas completaron sin ayuda o con ayuda y cuántas quedaron incompletas, bloqueadas u omitidas. Se registrará el denominador de tiempos y SEQ y se documentarán las exclusiones por entorno. Los ejemplos de actuación, las calificaciones guionizadas y el presupuesto ficticio de C03 quedan fuera de esos denominadores. El caso previsto de 18 → 16 m³ se cotejará con la bitácora de la compilación que se instale. Las 40 conciliaciones históricas conservan el entorno y la versión indicados en EC08. La revisión de un CTA en EC10 se registra como comprensión de interfaz. Las solicitudes calificadas y el gasto se acreditan con registros de campaña.
 
 </p>
 
