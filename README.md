@@ -452,6 +452,7 @@ _Commits realizados durante la entrega AV2_
   - [8.5.1. Shareback Session Artifacts: Learning Workflow](#851-shareback-session-artifacts-learning-workflow)
 - [8.6. To-Be Software Platform Pre-launch](#86-to-be-software-platform-pre-launch)
   - [8.6.1. About-the-Product Intro Video](#861-about-the-product-intro-video)
+  - [8.6.2. Resumen usando GEES Framework](#862-resumen-usando-gees-framework)
 
 ### [Conclusiones](#conclusiones-1)
 
@@ -11964,6 +11965,30 @@ Las tomas Web siguen los resultados P1, P3, P4 y P6 en las obras de referencia. 
 - **Enlaces de Microsoft Stream y YouTube:** Pendientes.
 - **Testimonios autorizados:** Pendientes. El testimonio de Supervisor de AV2 podrá reutilizarse con autorización.
 - **Captura:** Pendiente.
+
+### 8.6.2. Resumen usando GEES Framework
+
+<p align="justify">
+
+El GEES Framework permite evaluar el impacto de ArquiTech en las dimensiones global, económica, ambiental y social, considerando las responsabilidades profesionales asociadas a la gestión digital de proyectos de construcción. La siguiente matriz distingue las capacidades documentadas del sistema de los beneficios potenciales y las oportunidades de mejora.
+
+</p>
+
+**Matriz de Resumen del Sistema Informático (Framework GEES)**
+
+| Lente GEES | Indicador / Criterio clave | Hallazgo / Estado del sistema | Estándar internacional de referencia |
+| --- | --- | --- | --- |
+| Global | Interoperabilidad, disponibilidad y seguridad de la información. | Las aplicaciones web y móvil se integran mediante una API REST. El control de versiones, las pruebas automatizadas y el monitoreo descritos en los capítulos VI y VII favorecen la confiabilidad. Se recomienda revisar periódicamente los permisos por rol y la protección de datos. | ISO/IEC 27001 e ISO/IEC 27701. |
+| Economic | Costo total de propiedad (TCO), eficiencia operativa y retorno de inversión (ROI). | La centralización de materiales, asistencia, maquinaria, incidencias y reportes facilita la coordinación entre supervisores y contratantes. El pipeline automatizado reduce la necesidad de ejecutar manualmente tareas de integración y despliegue. Se requiere medir costos y tiempos en operación para cuantificar el ahorro y el ROI. | ISO/IEC 25010. |
+| Environmental | Consumo energético, uso de recursos computacionales y desperdicio de materiales. | Los registros digitales y el seguimiento de stock pueden reducir el uso de papel y contribuir a prevenir desperdicios en obra. Se propone optimizar las solicitudes a la API y medir el consumo de infraestructura; no se dispone de una cuantificación de emisiones evitadas. | ISO 14001 y GHG Protocol. |
+| Social | Accesibilidad, inclusión, colaboración y protección del usuario. | El acceso web y móvil y la diferenciación de funciones por rol facilitan la consulta y coordinación de obras. Las alertas de stock e incidencias apoyan decisiones oportunas sin reemplazar el juicio profesional del supervisor. Se recomienda ampliar las pruebas de accesibilidad y usabilidad. | ISO 26000, WCAG 2.2 y Objetivos de Desarrollo Sostenible de las Naciones Unidas. |
+
+<p align="justify">
+
+La evaluación orienta las decisiones de mejora continua hacia la seguridad, la eficiencia operativa, el uso responsable de recursos y el bienestar de los usuarios. Los estándares indicados constituyen referencias de evaluación, no certificaciones obtenidas por ArquiTech. Los beneficios económicos y ambientales potenciales deberán contrastarse con mediciones de operación antes de atribuir resultados cuantitativos al producto.
+
+</p>
+
 
 # Conclusiones
 
