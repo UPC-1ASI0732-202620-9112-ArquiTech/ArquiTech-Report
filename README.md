@@ -74,6 +74,7 @@ Quispe Barzola, Fabricio Fabian - U202320442
 | 4.2 | 28/11/2026 | Espino Rossi, Victor Manuel | <span style="display:block; text-align:justify;">Ajuste de la carátula a los campos del enunciado (universidad, código y nombre completo del curso), incorporación del URL del repositorio en el Project Report Collaboration Insights y corrección de la entrada Conclusiones en la tabla de contenido.</span> |
 
 | 4.3 | 28/11/2026 | Quispe Barzola, Fabricio Fabian | <span style="display:block; text-align:justify;">Consolidación documental de la entrega TB2 (Integrante 3): planificación y registros de entrevistas en 6.3.1 a 6.3.3, validación móvil complementaria de S01, recorridos cualitativos To-Be y trazabilidad en 8.3.4 y 8.4.1, y preparación de About-the-Product Intro Video y Video App Validation.</span> |
+| 4.4 | 28/11/2026 | Quispe Barzola, Fabricio Fabian | <span style="display:block; text-align:justify;">Verificación del entorno público y del escenario ficticio Web, trazabilidad de 65 actividades, revisión heurística y consolidación de la evidencia técnica y audiovisual de TB2.</span> |
 
 # Project Report Collaboration Insights
 
@@ -7138,6 +7139,44 @@ En el cierre se preguntará «¿Qué diferencias encontró respecto a la aplicac
 
 </p>
 
+**Entorno y datos de referencia para las grabaciones**
+
+<p align="justify">
+
+La [Landing pública](https://upc-1asi0732-202620-9112-arquitech.github.io/ArquiTech-LandingPage/), el [Web desplegado](https://arquitech-frontendweb.echacaliazaminaya.workers.dev/login) y el [endpoint de salud del Backend](https://arquitech-backend-production-cfc2.up.railway.app/actuator/health) respondieron HTTP 200 el 28/11/2026. Railway devolvió <code>UP</code>. La revisión pública se limitó a consultas sin autenticación. La cuenta y la obra «Auditoría UX – prueba» corresponden al registro de AV2. Su vigencia y sus datos actuales requieren confirmación del equipo.
+
+</p>
+
+| Entorno | Versión y uso |
+| --- | --- |
+| Landing (GitHub Pages) | Código local <code>e98f2b3</code>. Portada ES/EN, plan SaaS único con condiciones por acordar y correo público <code>contacto@arquitech.com</code>. «Iniciar sesión» lleva al Web. La portada ofrece contacto. Para inspeccionar la demostración segmentada, abrir <code>/experimento/ec10?testVariant=B</code>. A usa <code>testVariant=A</code>. B explica que el formulario prepara un correo. Detener el guion antes de abrir el cliente. |
+| Web aislado | Código <code>fad5f76</code>. En una copia temporal, instalar con <code>npm ci</code> y ejecutar <code>npm start -- --configuration development --host 127.0.0.1 --port 4281</code>. Abrir [Inicio de sesión local](http://127.0.0.1:4281/login) y usar «Modo demostración». Las cuentas ficticias de Supervisor Carlos Mendoza y Contratante María Salazar tienen asignadas las obras 1 y 3. La barra superior permite cambiar a «Vista mejorada». También se puede abrir <code>/projects/{id}/experiments/ECxx</code> para el módulo experimental. |
+| Web y Backend desplegados | Web de producción configura Railway <code>/api/v1</code> con mock desactivado. Backend local <code>f59de5a</code>. La API usa JWT y comprueba rol y asignación. Su [OpenAPI](https://arquitech-backend-production-cfc2.up.railway.app/v3/api-docs) expone las rutas de sincronización offline. Para un recorrido autenticado usar una cuenta y obra de QA entregadas por el equipo. Las escrituras de la grabación se ensayan en el mock o un API de QA aislado. |
+| Android | APK de CI del commit <code>03e35ca</code>, versión 1.0.1, compilación 3. Consume Railway por defecto y permite <code>--dart-define=API_BASE_URL=…</code> al compilar para QA. Android necesita un API compatible. El mock Web conserva los datos en el navegador. Para repetir los resultados desde Android hay que cargar los datos de referencia en un API aislado o preparar las respuestas de la obra de QA autorizada. |
+
+<p align="justify">
+
+La prueba Web fijó el martes 24/11/2026 en America/Lima. La semilla calcula fechas relativas al reloj de la primera carga. Con el reloj real se verifican las fechas mostradas al inicio y se usa el viernes de la jornada prevista. Los nombres de trabajadores y autores de la tabla son datos del mock.
+
+</p>
+
+| Dato | Torre Residencial Norte · obra 1 | Centro Logístico Sur · obra 3 |
+| --- | --- | --- |
+| Estado y avance | Activa, 62 %. | Activa, 38 %. |
+| Material y saldo/mínimo | Cemento 450/100 kg, ladrillos 8500/2000 unidades, pintura 45/10 litros, fierro corrugado de 3/8 40/120 varillas y arena gruesa 18/10 m³. | Cemento 620/150 bolsas y piedra chancada 42/15 m³. |
+| Movimientos de referencia | Cemento +500 kg el 15/10 y −50 kg el 24/11 a las 09:00. Ladrillos +9000 el 10/10, −1500 el 14/11 y +1000 el 24/11. Arena +30 y −12 m³. Último uso de fierro −60 varillas. Autor del mock: Carlos Mendoza. | Cemento +800 y −180 bolsas. S02 añade +200 el 24/11 sobre el material existente. Saldo esperado: 820 bolsas. |
+| Maquinaria | Mezcladora MIX123 y bulldozer BX202 operativos. Grúa torre GR118 en mantenimiento. | Retroexcavadora RX310 operativa y rodillo RC044 fuera de servicio. |
+| Personal y asistencia | Doce trabajadores. Juan Pérez (capataz), Ana López (operadora), Luis Ramos (electricista, de licencia), Rosa Quispe (albañil), Pedro Huamán (operario de encofrado) y siete operarios de estructuras. La semilla de asistencia está vacía. Preparar tardanza de Ana el 23/11 a las 08:20. En S03, el 24/11 registrar presente para Juan, tardanza para Ana y justificado para Rosa. La interfaz también ofrece ausente. | Miguel Torres (operador) y Carmen Díaz (topógrafa). |
+| Tareas de referencia | Armado de fierro de columnas, pendiente y vencida el 22/11. Vaciado de losa del piso 7, en progreso al 27/11. Instalación de tableros eléctricos, pendiente al 04/12. S03 añade «Encofrado de columnas del piso 4» a Pedro Huamán con límite 27/11. EC03 prioriza por estado y fecha. | La tarea de identificación prioritaria se hace en Torre. |
+| Incidentes iniciales | Falta de fierro alta y pendiente, retraso de ladrillos medio y en revisión y falla eléctrica de MIX123 baja y resuelta. S02 agrega una falla de equipo alta y pendiente en su contexto. S03 registra una vibración de BX202, media y pendiente, en otro contexto. | Zanja sin señalización, media y pendiente. |
+| PDF del 23 al 29/11 | Base: dos tareas completadas, entrada de 1000 ladrillos, salidas de 50 kg de cemento y 5 litros de pintura, un incidente semanal y dos sin resolver en la obra. Con la falla de S02 se observan dos incidentes semanales y tres sin resolver. | Tras W2: obra al 38 %, entrada semanal de 200 bolsas de cemento, ninguna salida ni incidente semanal y un incidente preexistente sin resolver. |
+
+<p align="justify">
+
+Para restablecer Web, cerrar el contexto del navegador y abrir uno nuevo con el mismo idioma y reloj, o borrar los datos del sitio local. Preparar la tardanza de S03 en el nuevo contexto y verificar que la jornada a registrar esté vacía. Para C02 se usa cemento para el consumo y el caso de ladrillos para distinguir el último uso de una entrada más reciente. Si se requiere el mismo contraste en cemento, la alternativa es preparar una entrada ficticia de 20 kg posterior al último uso en una copia aislada y esperar 470 kg. Para Android, restaurar una instantánea de QA equivalente, limpiar los datos locales del dispositivo de pruebas y volver a autenticar y precargar el catálogo.
+
+</p>
+
 #### Formato aplicado en la entrega AV2
 
 <p align="justify">
@@ -7638,6 +7677,92 @@ Para cada nueva entrevista se registran el código y los datos autorizados del p
 
 </p>
 
+**Comprobación técnica de las actividades de TB2**
+
+<p align="justify">
+
+Se conservan las 62 actividades generales, incluidas ocho preguntas abiertas, y las tres consultas móviles de S01. Landing se abre como visitante. En Web y Android el Supervisor necesita asignación a la obra y permiso de escritura para altas y movimientos. El Contratante necesita asignación y permiso de consulta. Para S02 y S01, acceder al producto, autenticar y seleccionar la obra son pasos previos cuando el registro individual no los enumera como tareas medidas. La matriz aporta las respuestas esperadas para el moderador. Los resultados humanos, tiempos, ayudas, errores y SEQ se incorporarán al registro individual.
+
+</p>
+
+| Actividad | Producto, pantalla inicial y ruta | Acción y resultado esperado | Evidencia técnica y restricción | Trazabilidad |
+| --- | --- | --- | --- | --- |
+| S01 M1 | Android, Torre › Materiales | Encontrar arena gruesa y leer 18 m³, mínimo 10 m³ | Ruta en código. Cantidades esperadas si QA carga la semilla | EC01 |
+| S01 M2 | Android, Torre › Personal › Trabajadores/Asistencia | Identificar a Ana y consultar la tardanza del 23/11 | Ruta en código. Precargar la tardanza en QA | EC02 |
+| S01 M3 | Android, Torre › Incidentes | Identificar la falta de fierro alta y pendiente | Código y semilla. Usar la base sin la nueva falla de S02 | EC07 |
+| S02 L1 | Landing › Inicio | Explicar el control y seguimiento centralizado de obra | P7 | EC10 |
+| S02 L2 | Landing › Beneficios/Producto | Ubicar el control de materiales, personal, tareas e incidentes | P7 y textos de Landing | EC10 |
+| S02 W2 | Web, Centro › Materiales › Registrar entrada | Elegir Cemento (bolsa), ingresar 200, fecha 24/11 y nota | P1. En Torre la unidad es kg | EC01 |
+| S02 W2a | Web, Centro › Inventario/Movimientos | Leer 820 bolsas y localizar la fila +200 | P1. Saldo previo 620 | EC01, EC05 |
+| S02 W6 | Web, Torre › Incidentes › Registrar incidente | Registrar Falla de equipo, MIX123, Alta, Pendiente, fecha 24/11 | P2. En el alta se identifica el equipo por descripción | EC07 |
+| S02 W7 | Web, Centro y Torre › Reporte semanal | Descargar ambos PDF de 23–29/11. Ubicar entrada +200 en Centro y Falla de equipo alta/pendiente en Torre | P3. Cada PDF corresponde a una obra | EC06 |
+| S02 M1 | Android, Torre › Materiales | Localizar arena gruesa y leer 18 m³ | Ruta en código. Valor esperado en QA | EC01 |
+| S02 M3 | Android, Torre › Incidentes | Consultar pendientes y buscar la falla si se registró en QA compartido | Ruta en código. El mock Web es local al navegador | EC07 |
+| S02 Q11 | Entrevista, después de Android | Describir dispositivo, momento y recuperación de un corte real | Pregunta abierta | EC08, Q11 |
+| S03 L1 | Landing › Inicio | Explicar qué ofrece ArquiTech | P7 | EC10 |
+| S03 L2 | Landing › Beneficios/Producto | Ubicar módulos operativos para Supervisor | P7 y textos de Landing | EC10 |
+| S03 L3 | Landing › Plan del servicio | Localizar el plan único y el CTA de consulta | P7. Sin tarifa publicada | EC10 |
+| S03 W1 | Web › Login › Proyectos › Torre | Autenticar como Supervisor e identificar Torre activa al 62 % | Sesión y obra comprobadas con mock | EC09 |
+| S03 W4 | Web, Torre › Trabajadores/Asistencia | Reconocer la nómina y cuatro estados. Registrar a Juan, Ana y Rosa el 24/11 | P4. Tres registros de la jornada de ensayo | EC02 |
+| S03 W4a | Web, Torre › Asistencia › Ver días anteriores | Identificar a Ana en tardanza el 23/11 | P4. Preparar el dato antes de la entrevista | EC02 |
+| S03 W5 | Web, Torre › Tareas › Asignar tarea | Crear Encofrado de columnas del piso 4 para Pedro Huamán, pendiente al 27/11 | P5. Esperar la carga de la lista antes de abrir el diálogo | EC03 |
+| S03 W5a | Web, Torre › Tareas › Vista mejorada EC03 | Encontrar la pendiente vencida más antigua, Armado de fierro de columnas, 22/11 | P5. El formulario no contiene prioridad manual | EC03 |
+| S03 W6 | Web, Torre › Incidentes › Registrar incidente | Registrar «Vibración anormal en bulldozer BX202», Falla de equipo, Media, Pendiente | P2 cubre el mismo formulario con otro caso | EC07 |
+| S03 W7 | Web, Torre › Reporte semanal | Consultar periodo, avance, tareas completadas, materiales e incidentes | P3. El PDF no resume la asistencia individual | EC06 |
+| S03 M2 | Android, Torre › Personal › Trabajadores/Asistencia | Consultar nómina y tardanza previa de Ana si está cargada en QA | Ruta en código Android | EC02 |
+| S03 M3 | Android, Torre › Incidentes | Ubicar el incidente de BX202 si se usó QA compartido | Ruta en código. Caso esperado | EC07 |
+| S03 Q11 | Entrevista, después de Android | Explicar cómo registró o recuperó información en un corte anterior | Pregunta abierta | EC08, Q11 |
+| C01 L1 | Landing › Inicio | Explicar el seguimiento de obra desde un solo lugar | P7 | EC10 |
+| C01 L2 | Landing › Beneficios/Producto | Ubicar los beneficios de visibilidad de avance y reportes | P7 y textos de Landing | EC10 |
+| C01 L3 | Landing › Contacto | Localizar el correo publicado | P7. Terminar antes de abrir el correo | EC10 |
+| C01 W1 | Web › Login › Proyectos › Torre | Entrar como Contratante y abrir la obra asignada | P6 | EC04 |
+| C01 W1a | Web › Proyectos › Torre | Leer Activo y 62 % antes de abrir los módulos | P6 y semilla | EC04 |
+| C01 W2 | Web, Torre › Maquinaria | Localizar mezcladora, bulldozer y grúa | P6 | EC04 |
+| C01 W2a | Web, Torre › Maquinaria | Identificar GR118 en mantenimiento | P6 | EC04 |
+| C01 W4 | Web, Torre › Incidentes | Distinguir la falta de fierro pendiente, el retraso en revisión y la falla resuelta | P6 | EC07 |
+| C01 W5 | Web, Torre › Reporte semanal › Descargar PDF | Abrir el periodo 23–29/11, confirmar 62 % y exportar | P3, P6 | EC04, EC06 |
+| C01 M1 | Android › Proyectos › Torre | Leer Activo y 62 % si QA replica la referencia | Ruta en código Android | EC04 |
+| C01 M2 | Android, Torre › Maquinaria | Consultar GR118 en mantenimiento | Ruta en código Android. Estado esperado en QA | EC04 |
+| C01 PC | Entrevista, después de la consulta | Explicar qué información aporta transparencia y confianza | Pregunta abierta | EC04, EC07 |
+| C02 L1 | Landing › Inicio/Beneficios | Identificar los beneficios de consulta del Contratante | P7 | EC10 |
+| C02 L3 | Landing › Plan › Contacto | Encontrar plan único y correo | P7. Sin tarifa publicada | EC10 |
+| C02 W1 | Web › Login › Proyectos › Torre | Acceder como Contratante y abrir la obra asignada | P6 | EC04 |
+| C02 W3 | Web, Torre › Materiales › Cemento | Leer 500 kg ingresados y 450 disponibles. Confirmar 50 kg consumidos | P6. La salida se valida en Movimientos | EC05 |
+| C02 W3a | Web, Torre › Materiales › Movimientos | Filtrar por material e identificar fecha, tipo y cantidad | P6 | EC05 |
+| C02 W3b | Web, Torre › Movimientos › Ladrillos | Distinguir último uso de 1500 del 14/11 y entrada de 1000 del 24/11 | P6 y semilla. El uso aparece como «Salida» | EC05 |
+| C02 W3c | Web, Torre › Movimientos › Registrado por/Fecha | Leer Carlos Mendoza y 24/11 09:00 en salida de cemento | P6. Si falta el nombre se muestra una raya | EC05 |
+| C02 W4 | Web, Torre › Incidentes | Consultar el pendiente y diferenciarlo del que está en revisión | P6 | EC07 |
+| C02 W5 | Web, Torre › Reporte semanal › Descargar PDF | Obtener PDF de 23–29/11 y ubicar la salida de cemento | P3, P6 | EC06 |
+| C02 W6 | Web, Torre › Materiales/Movimientos | Ubicar filtros e historial. Comprobar ausencia de alta, entrada y salida | P6. El Backend comprueba rol y asignación | EC05 |
+| C02 M1 | Android › Proyectos › Torre | Consultar Activo y 62 % según la carga de QA | Ruta en código Android | EC04 |
+| C02 M3 | Android, Torre › Más › Reportes | Elegir la semana, consultar el avance y reconocer la opción de impresión | Código Android. PDF Web es descarga y Android usa diálogo de impresión | EC04, EC06 |
+| C02 PC | Entrevista, después del reporte | Explicar si fecha, tipo y autor influyen en la confianza | Pregunta abierta | EC05 |
+| C03 L1 | Landing › Inicio/Beneficios | Explicar la propuesta y el valor para el Contratante | P7 | EC10 |
+| C03 L3 | Landing › Plan del servicio | Identificar plan único y condiciones por acordar | P7. Sin tarifa SaaS publicada | EC10, Q12 |
+| C03 L5 | Landing › Contacto o EC10 B › Solicitar demostración | Ubicar el mecanismo y anticipar qué ocurre. Parar antes de abrir el correo | P7 | EC10 |
+| C03 W1 | Web › Login › Proyectos › Torre | Entrar como Contratante, abrir la obra y registrar ayuda real | P6. EC09 formal exige primer uso y asignación | EC04, EC09 |
+| C03 W1a | Web › Proyectos › Torre | Localizar Activo y 62 % | P6 y semilla | EC04 |
+| C03 W2 | Web, Torre › Maquinaria | Distinguir los tres equipos y la grúa en mantenimiento | P6 | EC04 |
+| C03 W3 | Web, Torre › Materiales | Consultar cemento 450 kg y reconocer stock bajo del fierro 40/120 | P6 y semilla | EC05 |
+| C03 W4 | Web, Torre › Incidentes | Identificar falta de fierro alta y pendiente | P6 | EC07 |
+| C03 W5 | Web, Torre › Reporte semanal › Descargar PDF | Localizar la semana 23–29/11, consultar y exportar | P3, P6 | EC04, EC06 |
+| C03 M1 | Android › Proyectos › Torre | Ubicar el 62 % según QA | Ruta en código Android | EC04 |
+| C03 M2 | Android, Torre › Maquinaria | Identificar la grúa en mantenimiento | Ruta en código Android | EC04 |
+| C03 Q12a | Entrevista, tras el recorrido | Identificar funciones imprescindibles para contratar | Pregunta abierta | Q12 |
+| C03 Q12b | Entrevista, tras el recorrido | Identificar factores, alternativas y condiciones de contratación | Pregunta abierta | Q12 |
+| C03 Q12c | Entrevista, después de explorar necesidades | Recoger monto mensual y condiciones cuando el participante los indique | Pregunta abierta. El plan no publica precio | Q12 |
+| C03 Q12d | Entrevista, cierre | Identificar quién decide o aprueba la compra | Pregunta abierta | Q12 |
+
+| Prueba | Resultado observado |
+| --- | --- |
+| P1 | Chrome, Web <code>fad5f76</code> con mock aislado. Centro pasó de 620 a 820 bolsas y mostró una sola entrada de +200. |
+| P2 | Chrome y mock. La falla MIX123 se guardó como Falla de equipo, Alta, Pendiente en Torre. |
+| P3 | Chrome y mock. Se descargaron tres PDF. Centro mostró 38 % y +200 bolsas. Torre Supervisor mostró 62 %, dos tareas completadas, tres movimientos y dos incidentes semanales. Torre Contratante, con contexto limpio, mostró 62 %, dos tareas completadas, tres movimientos y un incidente semanal. Se verificó el texto de los tres PDF. La sección de incidentes resume fecha, tipo, severidad y estado. |
+| P4 | Chrome y mock. Se verificaron Mostrando: hoy, el estado vacío, los cuatro estados de asistencia, la tardanza de Ana el 23/11 y tres registros del 24/11. |
+| P5 | Chrome y mock. Se guardó la tarea como pendiente para Pedro, al 27/11. EC03 mostró primero Armado de fierro de columnas, pendiente y vencida el 22/11. |
+| P6 | Chrome y mock. Contratante autenticado con dos obras listadas. En Torre se consultaron el saldo, historial y autor, grúa en mantenimiento e incidentes. Se verificó la ausencia de alta, entrada y salida en inventario y se descargó el PDF. |
+| P7 | Chrome, producción y vista estrecha: portada en ES y EN, acceso Web, plan único y contacto. A conservó el CTA hacia Contacto. B cambió el mensaje por segmento y mostró organización y correo obligatorios, dirección copiable y botón de apertura de correo. La revisión se detuvo antes de abrirlo. |
+
 ### 6.3.3. Evaluaciones según heurísticas
 
 <p align="justify">
@@ -7703,6 +7828,25 @@ Las severidades de la entrevista se mantienen en la escala de 1 a 4 de la secci�
 <p align="justify">
 
 Las primeras verificaciones con usuarios priorizan la asistencia por su severidad observada, la distinción entre alta y movimiento de materiales y la orientación inicial en personas con menor experiencia digital. Para cada verificación se registra el producto, la versión, el rol, la tarea, el resultado observado, la severidad y la heurística o principio correspondiente.
+
+</p>
+
+**Contraste técnico del 28/11/2026**
+
+| Hallazgo de AV2 o criterio | Evidencia e implicación para la grabación |
+| --- | --- |
+| 1 · Idioma inicial | P7 confirmó idioma del navegador en la portada y cambio de segmento en EC10 B. Registrar idioma inicial y observar comprensión con usuarios. |
+| 2 · Alta en lugar de entrada | P1 confirmó saldo e historial mediante la acción separada «Registrar entrada». La UI distingue alta, entrada, salida, ingresado y disponible. Grabar la unidad y la confirmación. La sugerencia por material similar sigue sin verificarse. |
+| 3 · RUC | El código de alta muestra la pista de 11 dígitos, vinculada al campo, y valida el formato. P1 comprobó que el formulario de entrada sobre material existente usa material, cantidad, fecha, proveedor y nota. Para contrastar AV2, probar el alta con teclado y lectura del error en una sesión que lo requiera. |
+| 4 · Orientación inicial | El código de vista mejorada activa «Primeros pasos» e identifica la obra elegida. La evidencia EC09 del laboratorio cubre la guía. Registrar primer paso y ayuda con nuevos usuarios. |
+| 5 · Asistencia vacía | P4 confirmó el filtro inicial, su estado vacío y el acceso a días previos. Precargar la tardanza y dejar libre la jornada por registrar. |
+| Arquitectura, consistencia y prioridad | Cada obra filtra sus datos y su PDF. Usar «Incidentes» y «Salida», términos de la interfaz. P5 confirmó prioridad por vencimiento. En una apertura temprana de «Asignar tarea» el selector de responsable aún estaba vacío. Se guardó al reabrir tras cargar la lista. Para grabar, esperar la carga del personal. |
+| Trazabilidad, permisos y retroalimentación | P6 verificó autor, fecha, tipo y cantidad del movimiento de Contratante. El nombre ausente se presenta con raya. El código y las pruebas de auditoría documentan etiquetas y campos obligatorios, vistas estrechas y permisos por rol. |
+| Estados y conectividad | P7 verificó los campos obligatorios y el aviso de apertura del cliente de correo. Android incluye estados de borrador, comprobación de red y condición de capacidad, con evidencia de laboratorio en EC08. La revisión del dispositivo incluye TalkBack, texto ampliado, contraste, errores de red y estado posterior a reconexión. |
+
+<p align="justify">
+
+Los resultados de esta tabla proceden de inspección técnica. La entrevista histórica y sus severidades se conservan en la escala de AV2. La experiencia con tecnologías de asistencia y los efectos percibidos por los usuarios se documentarán en sesiones autorizadas.
 
 </p>
 
@@ -11105,6 +11249,12 @@ Los tiempos indicados corresponden a la planificación de los recorridos cualita
 </p>
 </div>
 
+<p align="justify">
+
+La preparación TB2 utiliza las obras ficticias de 6.3.1 y las actividades de 6.3.2. El bloque cualitativo de supervisión comienza con la entrada en Centro y continúa en Torre con personal, prioridades, incidentes y reportes. El de contratación usa Torre para comparar estado, mantenimiento, movimientos y reporte. Android se abre con datos equivalentes en un API de QA. Las verificaciones técnicas P1–P7 dan puntos de comparación para la moderación.
+
+</p>
+
 #### 8.3.4.1. Diseño de Entrevistas
 
 <div style="text-align: justify;">
@@ -11158,6 +11308,19 @@ El recorrido para supervisores se concentra en materiales, personal, prioridades
 | EC08 | Con el catálogo cargado en Android y ante cortes de red equivalentes, el supervisor procesa cinco movimientos por condición y comprueba el resultado al recuperar la conexión. En el recorrido cualitativo se observa la persistencia de un borrador al perder la conexión y se comprueba su estado al recuperar la red, con envío solo si el APK y el Backend son compatibles. | ¿Cómo supo qué quedó guardado y qué estaba pendiente? ¿Qué utilidad tendría conservar los registros cuando se interrumpe la conexión? | Confirmar que el API admite la sincronización idempotente para B. Contrastar el reingreso en A y la persistencia, el historial, el saldo y la unicidad de los movimientos en B. |
 | EC09 | En su primer uso, el participante abre la obra asignada y averigua cuánto material está disponible para una partida. Si el contratante ya utilizó ArquiTech, la tarea solo aporta evidencia cualitativa. | ¿Qué le indicó por dónde empezar? ¿Qué utilidad tendría una guía inicial? ¿En qué parte de la navegación encontró dificultades? | Comprobar el saldo consultado y registrar el tiempo, la ayuda y el esfuerzo de capacitación. |
 | EC10 | Los visitantes navegan la página según la variante asignada. Una revisión moderada independiente evalúa la comprensión del mensaje y de la solicitud de demostración. En esta revisión, el contratante identifica los beneficios y localiza el mecanismo de contacto sin enviar una solicitud comercial. | ¿Qué beneficio reconoce para su rol? ¿Qué espera que ocurra al solicitar una demostración? ¿Qué información necesitaría antes de solicitar una demostración? | En el experimento comercial, registrar visitas únicas, solicitudes recibidas y calificadas y gasto por variante. Las respuestas de la revisión moderada se analizan por separado. |
+
+**Secuencia para los recorridos cualitativos**
+
+| Segmento | Pantallas y acciones | Condición del ensayo |
+| --- | --- | --- |
+| Supervisor · 15 a 20 min | Centro: entrada 200 bolsas, saldo 620 → 820 y fila única. Torre: jornada de tres registros, tardanza previa, encofrado al viernes, prioridad del fierro, incidencia y reporte. Cerrar con Android y Q11. | Los 12 registros por condición de EC02 corresponden al contraste formal. Para EC06 A se usan los recursos fuente y para B el consolidado. Programar el corte EC08 en un bloque aislado, con capacidad del API confirmada. |
+| Contratante · 10 a 15 min | Torre: Activo/62 %, GR118 en mantenimiento, 50 kg de cemento consumidos, último uso de ladrillos frente a entrada reciente, incidencia alta, PDF y Android. Cerrar con la Landing y Q12 si corresponde. | En EC09 formal, asignar condición y administrar la primera tarea antes de cualquier exposición. En EC10 cualitativo mostrar el formulario hasta antes de abrir el correo. |
+
+<p align="justify">
+
+Entre condiciones se restablece la semilla y se comprueba la equivalencia de obra, cantidades, nómina y semana. Se conserva el orden asignado y se registra si se usó el módulo de referencia o la vista mejorada. Para EC07, anotar si la incidencia se localizó desde la lista o la alerta. La entrega y detección durante dos semanas requieren la bitácora del piloto.
+
+</p>
 
 **Preguntas exploratorias del Question Backlog (8.1.3–8.1.4)**
 
@@ -11217,6 +11380,12 @@ Después de cada sesión se registran el código del participante, el segmento, 
 
 </p>
 </div>
+
+<p align="justify">
+
+La verificación de preparación en Web reprodujo la entrada de 200 bolsas de S02, tres registros de jornada y la asignación de S03, y las consultas y el PDF de Contratante. Se documentan en 6.3.2 con el entorno y el periodo. La ejecución humana de cada recorrido se incorpora a su fila y se vincula al minuto del video cuando reutilice la grabación general. Los casos Android se registran con el APK y el API usados. La sesión complementaria de S01 conserva su propósito de validación general.
+
+</p>
 
 **Observaciones To-Be previstas por participante**
 
@@ -11279,6 +11448,33 @@ El corte local de TB2 corresponde a Landing Page `e98f2b3`, Web `fad5f76`, Mobil
 | Backend | La referencia de CI de 7.1 registra 18/18 pruebas con Spring Boot 4; incluye integración de API y escenarios Cucumber. Se verificaron el controlador de Materiales y los escenarios de entrada, asistencia y sincronización de 6.1.3. [Escenarios BDD](https://github.com/UPC-1ASI0732-202620-9112-ArquiTech/Arquitech-Backend/tree/f59de5a610a2162e517d52382db8da006734db9b/arquitech-back-end/src/test/resources/features) | La API autentica con JWT y aplica alcance por obra y permisos de escritura de Supervisor. Usa persistencia JPA con MySQL y pruebas con H2. La validación de cantidad, duplicidad de asistencia y reintentos idempotentes tiene respaldo de pruebas controladas. |
 
 En Web, **correcto** significa que todos los objetivos del recorrido se cumplieron; un recorrido ejecutado con alguna respuesta errónea se registra como incorrecto. Los indicadores de laboratorio de Web proceden **solo de la cohorte de 116**, excluyendo piloto y suplementos. Las 400 sesiones históricas de GitHub Actions para EC10 verificaron exposición forzada y se auditan por separado de las 422 verificaciones posteriores a la corrección. En ningún caso los recorridos dirigidos por modelos de inteligencia artificial, los registros de una API, los contextos de navegador o las capturas representan participantes humanos independientes.
+
+**Versiones y verificaciones que sustentan los guiones**
+
+<p align="justify">
+
+El [inventario de evidencias Web](https://github.com/UPC-1ASI0732-202620-9112-ArquiTech/ArquiTech-FrontendWeb/tree/bad486e279e59d7af30dc80d1388a5e1b3d11ae9/experiments/results/evidence-review) conserva los dictámenes, CSV, trazas, capturas y PDF del laboratorio. Los nueve suplementos, seis correctos, se mantienen fuera de los 132 recorridos autónomos acumulados. Se ejecutó el validador de <code>experiments/</code> de Web <code>fad5f76</code>. Su resultado confirmó 28 perfiles sintéticos, 10 experimentos configurados y coherencia de roles, grupos y contrabalanceo. Las pruebas P1–P7 de 6.3.2 corresponden a la preparación de grabaciones y se registran por separado de las corridas anteriores.
+
+</p>
+
+| Experimento | Variantes, datos y evidencia técnica recuperada | Evidencia humana o de operación requerida |
+| --- | --- | --- |
+| EC01 · Web <code>15a8e170</code> y <code>fad5f76</code> | A registro habitual, B guía con validación. Piloto: uso de 2 varillas, saldo 40 → 38 en ambas. Cohorte: 42/42 primeros envíos válidos observables en cada condición. P1 cubre entrada de 200 bolsas. El BDD de entrada cubre 40 → 50 y rechazo de cero. | Operaciones comparables por participante, M01 y F01. |
+| EC02 · Web <code>15a8e170</code> y <code>fad5f76</code> | A fichas individuales, B lista rápida. El piloto completó una jornada de 12 registros por condición y la cohorte 7/7 jornadas en ambas. P4 cubre historial y tres fichas. Backend BDD cubre tres registros y rechazo de duplicado. | Nóminas equivalentes, completitud por jornada y esfuerzo de corrección. |
+| EC03 · Web <code>15a8e170</code> y <code>fad5f76</code> | A lista y B orden por prioridad derivada de estado y fecha. Piloto: tarea abierta Armado de fierro del 08/11. Cohorte: 7/7 casos de referencia en cada condición dentro de 120 s. P5 registra asignación y verifica el orden con el reloj del 24/11. | Acierto, tiempo y F01 en los casos definidos. |
+| EC04 · Web <code>15a8e170</code> y <code>fad5f76</code> | A consulta en módulos, B reúne seguimiento. Piloto: Activo, 62 %, reporte 09–15/11. Hubo 8/8 recorridos correctos en cada condición en el conjunto. P6 comprueba consulta y PDF como Contratante. | Consulta con medición independiente de ayuda y costo. |
+| EC05 · Web <code>15a8e170</code> y <code>fad5f76</code> | A historial, B responsable y fecha destacados. Piloto: uso de 60 varillas del 08/11 y autor. En conjunto A/B, 1/8 y 4/8 recorridos correctos. Se confundieron entradas posteriores con el último uso. P6 identifica la salida como la etiqueta del uso y documenta actor y fecha. | Discrepancias comparables, caso de referencia y costo de búsqueda. |
+| EC06 · Web <code>15a8e170</code> y <code>fad5f76</code> | A elaboración manual, B asistida. Cohorte: 7/7 PDF B pasaron la comprobación de campos. Cinco recorridos A de la cohorte abrieron el consolidado. P3 comprueba exportación, periodo, avance y contenidos en el guion. | Tiempo, completitud y F02 con el método asignado. |
+| EC07 · Web <code>15a8e170</code> y <code>fad5f76</code> | A listado, B alertas de alta severidad sin resolver. Se comprobaron 7/12 recorridos A y 1/12 B. El mock requirió recarga para leer la inyección. P2 cubre el alta y P6 la lectura. | Entrega y detección longitudinales, tiempo y costo de seguimiento. |
+| EC08 · Mobile <code>59cd61e</code> y revisión <code>03e35ca</code>, Backend <code>f59de5a</code> | A sin persistencia y B con borradores. Emulador histórico: 40/40 B en lote verificado a los 50,7 s, sin duplicados y cola vacía. BDD posterior cubre reintento idempotente y conflicto de contenido. OpenAPI de Railway expone ambas rutas y la consulta de capacidad sin sesión devuelve 401. | Q11, capacidad autenticada, cortes comparables, conciliación y costo con supervisores. |
+| EC09 · Web <code>15a8e170</code> y <code>fad5f76</code> | A sin guía, B «Primeros pasos» por rol. Resultaron correctos 6/6 objetivos técnicos por condición. El piloto obtuvo 40 varillas. La evidencia técnica carece de medición independiente de ayuda. | Primer uso, autonomía y costo de apoyo con grupos independientes. |
+| EC10 · Landing <code>8777313</code> y revisión <code>e98f2b3</code> | A general, B beneficios y CTA por segmento. Se pasó de 418/421 a 422/422 verificaciones técnicas tras la corrección. P7 comprueba las vistas desplegadas. El formulario prepara un correo con organización y correo de contacto. | Visitas únicas, solicitudes recibidas y calificadas, gasto y Q12 cualitativa. |
+
+<p align="justify">
+
+La matriz conserva las escalas, hipótesis y decisiones de 8.2 y 8.4.1. Los valores de P1–P7 sirven como comprobaciones técnicas de preparación. F01–F03 requieren mediciones de operación, costos y captación. Las percepciones, tiempos y decisiones de los participantes procederán de las grabaciones autorizadas.
+
+</p>
 
 #### 8.4.1.2. Comparación descriptiva de los resultados Web
 
@@ -11572,37 +11768,31 @@ La sesión permitió que todo el equipo compartiera una misma interpretación de
 <div style="text-align: justify;">
 <p align="justify">
 
-El video introductorio presentará a Foundex y ArquiTech como una solución para el control y seguimiento de proyectos de construcción. Partirá de la dispersión de registros entre hojas de cálculo, mensajes y documentos, y retomará la propuesta de valor de 5.3 para supervisores de obra y contratantes de empresas privadas. A continuación, mostrará la Landing Page y los puntos de acceso al producto.
+Foundex presenta ArquiTech como un servicio para centralizar el control y el seguimiento de proyectos de construcción. El Supervisor registra materiales, personal, asistencia, tareas, maquinaria e incidentes y consolida el reporte semanal. El Contratante consulta el avance, los materiales, la maquinaria, los incidentes y el reporte de las obras que tiene asignadas. La Landing pública presenta un plan SaaS único y un canal de contacto.
 
 </p>
 <p align="justify">
 
-La demostración Web partirá de una obra ficticia. Desde el rol Supervisor se mostrarán la selección de proyectos, el inventario y los movimientos de materiales, la gestión de trabajadores y asistencia, el seguimiento de tareas, el registro de maquinaria e incidencias y el reporte semanal en PDF. Desde el rol Contratante se mostrarán el estado y el avance de la obra asignada, la consulta de materiales, maquinaria, incidencias y reportes, y el alcance de sus permisos de consulta.
-
-</p>
-<p align="justify">
-
-Después de la demostración Web se presentará la Frontend Mobile Application en Android con las funciones disponibles para cada rol. El recorrido mostrará la consulta de obra y, para el Supervisor, los borradores de movimientos de materiales. Una demostración de sincronización quedará sujeta a la compatibilidad del APK y el Backend. Tras las opiniones autorizadas de ambos segmentos, el cierre retomará el aporte de ArquiTech al trabajo de campo y al seguimiento de la obra.
-
-</p>
-<p align="justify">
-
-La actualización del video está pendiente de grabación. La duración estimada corresponde al material previsto. La edición de entrega se ajustará al rango de 1 a 3 minutos indicado en el Anexo C del Project Statement e incorporará opiniones autorizadas de ambos segmentos. Para el supervisor se podrá utilizar un extracto de AV2 si se autoriza su uso o se grabará una nueva opinión.
+El Project Statement local del periodo 202620, Anexo C, página 51 del PDF, establece 1 a 3 minutos, formato MP4, orientación promocional, escenas de uso y al menos una opinión por segmento. La edición tendrá una portada Foundex/ArquiTech, música de fondo y rótulos por escena. Se propone una secuencia de 2 min 30 s con los datos de 6.3.1. Los enlaces autorizados de Microsoft Stream y YouTube y la captura se incorporarán tras la edición. La inserción en la Landing se realizará una vez publicado el video.
 
 </p>
 </div>
 
-- **Nombre oficial del video:** Pendiente.
-- **Presentador previsto:** Fabricio Fabian Quispe Barzola (u202320442).
-- **Duración estimada del material previsto:** 5 a 6 minutos.
-- **Duración definitiva:** Pendiente.
-- **Enlace:** Pendiente.
-- **Fecha de publicación:** Pendiente.
-- **Testimonio autorizado de un supervisor:** Pendiente.
-- **Testimonio autorizado de un contratante:** Pendiente.
-- **Captura:** Pendiente.
+| Tiempo previsto | Pantalla y mensaje |
+| --- | --- |
+| 0:00–0:25 | Foundex, portada pública y beneficios. Explicar cómo se reúne por obra la información de operación y seguimiento. |
+| 0:25–1:05 | Web Supervisor. Mostrar Centro, entrada de 200 bolsas, saldo 620 → 820 y PDF. En Torre, mostrar asistencia o incidente. |
+| 1:05–1:40 | Web Contratante. Mostrar Torre activa al 62 %, grúa en mantenimiento, historial de solo consulta y reporte. |
+| 1:40–2:05 | Android con QA. Mostrar selección de obra y stock o incidentes para Supervisor, y avance o maquinaria para Contratante. La sincronización de borradores depende de capacidad e idempotencia del API. |
+| 2:05–2:30 | Opinión real autorizada de cada segmento y cierre con plan y contacto en la Landing. |
 
-<!-- Pendiente: incorporar captura de About-the-Product Intro Video. -->
+- **Nombre del video:** ArquiTech · About-the-Product Intro Video · TB2.
+- **Presentador previsto:** Fabricio Fabian Quispe Barzola (u202320442).
+- **Duración prevista de edición:** 2:30.
+- **Duración definitiva y fecha de publicación:** Pendientes.
+- **Enlaces de Microsoft Stream y YouTube:** Pendientes.
+- **Testimonios autorizados:** Pendientes. El testimonio de Supervisor de AV2 podrá reutilizarse con autorización.
+- **Captura:** Pendiente.
 
 # Conclusiones
 
@@ -11689,47 +11879,34 @@ Finalmente, ArquiTech cuenta con una base funcional y con una primera evaluació
 
 <p align="justify">
 
-El Video App Validation documentará la evaluación de ArquiTech Mobile Application con usuarios en dispositivos Android mediante Firebase App Distribution. El Project Statement lo ubica en Conclusiones, después de Conclusiones y recomendaciones. El recorrido comenzará con la presentación del propósito, el acceso a Firebase App Distribution y la identificación de la versión que se distribuirá. Los testers autorizados serán invitados a aceptar el acceso, descargar el APK, instalarlo en Android, iniciar sesión y seleccionar la obra asignada.
+El Video App Validation documentará la validación de ArquiTech para Android con usuarios mediante Firebase App Distribution. El Project Statement local describe este procedimiento en la página 34 del PDF. La evidencia histórica de 5.2.5 corresponde a una distribución anterior.
 
 </p>
+
+| Evidencia | Resultado comprobado |
+| --- | --- |
+| Binario de CI | Se descargó <code>app-debug.apk</code> de [GitHub Actions](https://github.com/UPC-1ASI0732-202620-9112-ArquiTech/ArquiTech-FrontendMobile/actions/runs/46160065191), artefacto 15269253666 del commit <code>03e35ca</code>. Manifiesto: <code>com.foundex.arquitech</code>, versión 1.0.1, compilación 3, Android mínimo API 24. SHA-256 <code>de694e0dd7e741a74332c7ee43666bf1581bfa53c64786314101a998bda52c66</code>. La retención informada finaliza el 12/12/2026. |
+| Firebase | Se conserva el antecedente de 5.2.5. La compilación de CI se verificó como binario de depuración. Su disponibilidad en el panel de Firebase y la instalación del APK por testers requieren confirmación. |
+| Compatibilidad | El cliente Mobile apunta a Railway por defecto y admite un API alternativo al compilar. El OpenAPI publicado contiene la consulta de capacidades y el envío de movimientos offline. El GET de capacidad sin sesión devolvió 401. Se requiere un Supervisor autorizado para verificar la capacidad habilitada antes de sincronizar. |
+| Laboratorio EC08 | En el emulador histórico, 40 borradores persistieron durante el corte y reinicio. Se conciliaron 40/40, sin duplicados y con cola vacía, a los 50,7 s. En Backend BDD, un reenvío preservó un solo movimiento y saldo 35. La ejecución con el APK de CI y un dispositivo autorizado queda por documentar. |
 
 <p align="justify">
 
-La evidencia de 5.2.5 corresponde a la distribución de un APK anterior. El workflow de Frontend Mobile compila un APK de depuración y lo conserva como artefacto de CI. Para la nueva validación se registrarán la compilación distribuida, el identificador de la versión, el API de prueba y el acceso efectivo de los testers.
+El responsable de Firebase seleccionará la aplicación, cargará o seleccionará la compilación aprobada, comprobará número y huella y la asignará a testers autorizados. Cada tester deberá aceptar la invitación con la cuenta invitada, descargar el APK, instalarlo y comprobar versión en Android. La sesión de producto inicia después, con autenticación en ArquiTech y elección de la obra QA asignada. La secuencia sigue la [guía de distribución de Firebase](https://firebase.google.com/docs/app-distribution/android/distribute-console) y la [guía de aceptación e instalación](https://firebase.google.com/docs/app-distribution/get-set-up-as-a-tester). En la captura se ocultan credenciales, cuentas e invitaciones privadas.
 
 </p>
 
-<p align="justify">
+| Tiempo previsto | Grabación y resultado esperado |
+| --- | --- |
+| 0:00–1:40 · Distribución | Mostrar la versión seleccionada en Firebase, aceptación, descarga, instalación y versión instalada. Registrar dispositivo y versión Android. |
+| 1:40–3:30 · Supervisor | Iniciar sesión, abrir Torre de QA y consultar arena gruesa, nómina, asistencia y falta de fierro alta y pendiente. Las cantidades si QA replica la semilla son 18 m³ y 12 trabajadores. |
+| 3:30–4:50 · Contratante | Iniciar sesión y abrir la obra asignada. Consultar Activo/62 %, GR118 en mantenimiento y Más › Reportes. Capturar los controles de consulta del rol. |
+| 4:50–7:30 · EC08, si el API es compatible | Precargar catálogo con arena 18 m³. Cortar red, guardar un uso de 2 m³, reiniciar y confirmar un borrador. Al restaurar red, comprobar capacidad y enviar. Confirmar saldo 16 m³, una salida de 2 m³ y cola vacía. Verificar unicidad mediante el mismo ID en un reintento controlado. Si falta capacidad, registrar el estado del borrador y cerrar sin envío. |
 
-El Supervisor consultará el stock de arena gruesa, los trabajadores, la asistencia y las incidencias pendientes de la obra de prueba. El Contratante consultará sus obras asignadas, el estado y el avance de la obra seleccionada y el estado operativo de su maquinaria. En ambos recorridos se registrarán la facilidad de navegación, las dificultades y las observaciones por dispositivo y rol.
-
-</p>
-
-<p align="justify">
-
-La comprobación de conectividad partirá del saldo inicial de un material. Tras interrumpir la conexión se verificará la persistencia de un borrador y se documentará su estado. Al recuperar la red se comprobará la sincronización si el APK y el Backend son compatibles y el API declara la capacidad idempotente. Cuando se compruebe el envío, se contrastarán el historial, el saldo y la unicidad del movimiento.
-
-</p>
-
-<p align="justify">
-
-La grabación y la validación de esta versión están pendientes. El video concluirá con los resultados observados, los errores y las limitaciones de la sesión, incluida la instalación y el acceso de ambos roles. Se incorporarán la duración definitiva, una captura y el enlace autorizado cuando estén disponibles.
-
-</p>
-
-- **Versión de la aplicación:** Pendiente.
 - **Responsable previsto:** Fabricio Fabian Quispe Barzola (u202320442).
-- **Fecha de validación:** Pendiente.
-- **Testers participantes:** Pendiente.
-- **Dispositivos Android:** Pendiente.
-- **Resultados:** Pendiente.
-- **Errores identificados:** Pendiente.
-- **Duración estimada:** 7 a 9 minutos.
-- **Duración definitiva:** Pendiente.
-- **Enlace:** Pendiente.
-- **Captura:** Pendiente.
-
-<!-- Pendiente: incorporar captura autorizada de Video App Validation. -->
+- **Fecha, testers, dispositivos, errores y resultados observados:** Pendientes de la sesión.
+- **Duración prevista:** 7:30.
+- **Duración definitiva, enlace y captura:** Pendientes de publicación.
 
 # Bibliografía
 
