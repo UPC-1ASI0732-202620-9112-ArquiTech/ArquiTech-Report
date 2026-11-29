@@ -11822,7 +11822,7 @@ La sesión permitió que todo el equipo compartiera una misma interpretación de
 <div style="text-align: justify;">
 <p align="justify">
 
-Foundex presenta ArquiTech como un servicio para centralizar el control y el seguimiento de proyectos de construcción. El Supervisor registra materiales, personal, asistencia, tareas, maquinaria e incidentes y consolida el reporte semanal. El Contratante consulta el avance, los materiales, la maquinaria, los incidentes y el reporte de las obras que tiene asignadas. La Landing pública presenta un plan SaaS único y un canal de contacto.
+El guion 09 presenta a Foundex y ArquiTech. ArquiTech reúne la información de cada proyecto de construcción para facilitar la gestión del Supervisor y dar al Contratante acceso a las obras que tiene asignadas. El Supervisor gestiona materiales, trabajadores, asistencia, tareas, maquinaria e incidencias y consolida el reporte semanal. El Contratante consulta estado y avance, materiales e historial, maquinaria, incidencias y reportes. La Landing presenta un plan SaaS único con condiciones acordadas con cada organización y un canal de contacto.
 
 </p>
 <p align="justify">
@@ -11832,13 +11832,19 @@ El Project Statement local del periodo 202620, Anexo C, página 51 del PDF, esta
 </p>
 </div>
 
-| Tiempo previsto | Pantalla y mensaje |
+| Tiempo previsto | Pantalla y contenido |
 | --- | --- |
-| 0:00–0:25 | Foundex, portada pública y beneficios. Explicar cómo se reúne por obra la información de operación y seguimiento. |
-| 0:25–1:05 | Web Supervisor. Mostrar Centro, entrada de 200 bolsas, saldo 620 → 820 y PDF. En Torre, mostrar asistencia o incidente. |
-| 1:05–1:40 | Web Contratante. Mostrar Torre activa al 62 %, grúa en mantenimiento, historial de solo consulta y reporte. |
-| 1:40–2:05 | Android con QA. Mostrar selección de obra y stock o incidentes para Supervisor, y avance o maquinaria para Contratante. La sincronización de borradores depende de capacidad e idempotencia del API. |
-| 2:05–2:30 | Opinión real autorizada de cada segmento y cierre con plan y contacto en la Landing. |
+| 00:00–00:25 | Portada de Foundex y ArquiTech. Mostrar la Landing y explicar la propuesta de valor para ambos roles. |
+| 00:25–01:05 | Web Supervisor. En Centro, mostrar la entrada de 200 bolsas, la confirmación 620 → 820 y el historial. En Torre, mostrar la jornada de asistencia y el acceso al reporte semanal. |
+| 01:05–01:40 | Web Contratante. Abrir Torre activa al 62 %, identificar GR118 en mantenimiento, revisar la falta de fierro alta y pendiente y abrir el PDF. |
+| 01:40–02:05 | Android en QA. Mostrar la obra asignada y una consulta de stock, personal o incidentes como Supervisor. Como Contratante, mostrar avance o maquinaria. |
+| 02:05–02:30 | Incluir una opinión auténtica autorizada por segmento. Cerrar con plan y contacto en la Landing. |
+
+<p align="justify">
+
+Las tomas Web siguen los resultados P1, P3, P4 y P6 en las obras de referencia. La edición identifica la cuenta por rol, la obra y el periodo cuando sean relevantes. La toma móvil requiere comprobar la compilación y los datos de QA. La secuencia promocional se centra en las consultas por rol y la prueba de sincronización se desarrolla en el guion 10. La captura de entrega mostrará una interacción reconocible del producto.
+
+</p>
 
 - **Nombre del video:** ArquiTech · About-the-Product Intro Video · TB2.
 - **Presentador previsto:** Fabricio Fabian Quispe Barzola (u202320442).
