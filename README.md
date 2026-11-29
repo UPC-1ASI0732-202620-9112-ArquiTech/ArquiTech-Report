@@ -11273,36 +11273,25 @@ Para concluir el estudio conforme a 8.2 se requiere completar las mediciones con
 <div style="text-align: justify;">
 <p align="justify">
 
-La validación To-Be constituye la etapa de observación con usuarios del Experiment-Driven Product Development de ArquiTech. En esta etapa, las preguntas priorizadas en el Question Backlog (8.1.4) se convierten en tareas, comparaciones y registros asociados a EC01–EC10 y a las hipótesis H01–H10. Participan supervisores de obra en flujos operativos y contratantes de empresas privadas en flujos de seguimiento. Los estudios de primer uso y captación requieren además usuarios nuevos y visitantes con una asignación propia.
+La validación To-Be vincula las preguntas del Question Backlog (8.1.4) con EC01–EC10 y H01–H10. Parte de la evidencia técnica de 8.3.3 y de las comprobaciones P1–P7. Las entrevistas generales de 6.3 observan el uso del producto en tareas habituales. Los recorridos To-Be exploran cómo cada segmento interpreta las mejoras y qué dificultades encuentra.
 
 </p>
 <p align="justify">
 
-Las sesiones generales de 6.3 evalúan la comprensión y usabilidad del producto disponible. En la validación To-Be, las condiciones de 8.2.4, la escala de 8.2.5 y los métodos de 8.2.6 determinan cómo se recoge evidencia para M01–M11. F01 registra el esfuerzo de operación o apoyo, F02 los costos por reporte y F03 el costo por prospecto calificado. Las entrevistas aportan observaciones sobre los recorridos y respuestas a Q11 y Q12. EC07 requiere un piloto longitudinal y EC10 requiere visitas, solicitudes calificadas y gasto atribuible por variante.
+El guion 07 prevé observar a S02 y S03 durante 15 a 20 minutos adicionales. Usa Centro Logístico Sur para la entrada y el reporte asistido y Torre Residencial Norte para asistencia, prioridades, historial, incidencias y Q11. El guion 08 prevé observar a C01, C02 y C03 durante 10 a 15 minutos adicionales. Usa Torre para seguimiento y trazabilidad, y la Landing segmentada para explorar contacto y decisión de contratación. S01 conserva su sesión complementaria de validación general en Android. Los códigos corresponden a los recorridos identificados en 6.3.1.
 
 </p>
 <p align="justify">
 
-Las ejecuciones de 8.3.3 aportan evidencia técnica sobre las variantes y orientan el diseño de las tareas. La ejecución con participantes, la medición financiera y el seguimiento comercial permanecen pendientes de acuerdo con el alcance de cada tarjeta. La unidad observada, la versión, el entorno y las exclusiones se conservan para la interpretación de 8.4.1.
+El moderador identifica versión, rol y obra, comprueba la semilla y registra el inicio del fragmento To-Be dentro de la sesión. Los recorridos Web utilizan las respuestas de referencia de 6.3.2. El ensayo de conectividad requiere Android y un API de QA compatible. Los tiempos indicados son duraciones previstas del bloque cualitativo. Si se ejecuta un contraste formal, se aplican los criterios de selección, asignación, condición, escala y medición de 8.2.4 a 8.2.6.
 
 </p>
 <p align="justify">
 
-Las cinco entrevistas generales planificadas en 6.3.1 incluirán observaciones cualitativas sobre flujos relacionados con el To-Be y preguntas exploratorias de acuerdo con el segmento. La validación general examinará la comprensión y la usabilidad del producto disponible. La observación cualitativa To-Be se organizará en un recorrido para supervisores, con 15 a 20 minutos adicionales, y otro para contratantes, con 10 a 15 minutos adicionales. Podrán participar las mismas personas y se mantendrán registros diferenciados para ambos propósitos.
-
-</p>
-<p align="justify">
-
-Los tiempos indicados corresponden a la planificación de los recorridos cualitativos. La verificación técnica de 8.3.3 seguirá vinculada a los entornos en que se obtuvo. Para contabilizar una sesión en un experimento controlado se aplicarán los requisitos de selección, asignación, condiciones, escala y medición de la tarjeta correspondiente. El contraste de hipótesis y la evaluación financiera conservan sus indicadores y fuentes previstas.
+La evidencia humana, financiera y comercial se incorpora de acuerdo con la unidad de cada tarjeta. EC07 requiere una bitácora longitudinal de entrega y detección y EC10 requiere visitas, solicitudes calificadas y gasto atribuible por variante. Las medidas M01–M11 y F01–F03 conservan su definición y se interpretan en 8.4.1.
 
 </p>
 </div>
-
-<p align="justify">
-
-La preparación TB2 utiliza las obras ficticias de 6.3.1 y las actividades de 6.3.2. El bloque cualitativo de supervisión comienza con la entrada en Centro y continúa en Torre con personal, prioridades, incidentes y reportes. El de contratación usa Torre para comparar estado, mantenimiento, movimientos y reporte. Android se abre con datos equivalentes en un API de QA. Las verificaciones técnicas P1–P7 dan puntos de comparación para la moderación.
-
-</p>
 
 #### 8.3.4.1. Diseño de Entrevistas
 
