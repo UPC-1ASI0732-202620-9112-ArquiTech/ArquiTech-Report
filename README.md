@@ -7112,7 +7112,7 @@ Para la comprobación de los resultados se fijan saldos iniciales, estados de as
 
 <p align="justify">
 
-La planificación comprende cinco entrevistas adicionales con participantes varones, dos del segmento de supervisores de obra y tres del segmento de contratantes de empresas privadas. Si se ejecutan y documentan las cinco sesiones, se alcanzarán tres participantes registrados por segmento, dentro del rango de 3 a 5 establecido en el Project Statement. La cobertura en Android se registra por separado e incluye una sesión complementaria con S01, cuya validación de Landing Page y Web se realizó en AV2.
+La planificación comprende cinco entrevistas adicionales, dos del segmento de supervisores de obra y tres del segmento de contratantes de empresas privadas. Si se ejecutan y documentan las cinco sesiones, se alcanzarán tres participantes registrados por segmento, dentro del rango de 3 a 5 establecido en el Project Statement. La cobertura en Android se registra por separado e incluye una sesión complementaria con S01, cuya validación de Landing Page y Web se realizó en AV2.
 
 </p>
 
@@ -7125,17 +7125,40 @@ La planificación comprende cinco entrevistas adicionales con participantes varo
 | C02 | Contratantes de empresas privadas | Materiales, trazabilidad y confiabilidad de los reportes | Landing Page, Frontend Web Application y Frontend Mobile Application | Consumo, historial, responsable y fecha cuando estén visibles, permisos, incidencias, PDF Web y consulta del reporte en Android. | Pendiente de ejecución |
 | C03 | Contratantes de empresas privadas | Facilidad de uso, propuesta de valor e intención de contratación | Landing Page, Frontend Web Application y Frontend Mobile Application | Plan y solicitud de demostración, navegación por obra, maquinaria, materiales, incidencias, PDF Web y seguimiento en Android. | Pendiente de ejecución |
 
+**Perfiles y guiones de referencia**
+
+<p align="justify">
+
+Los códigos S01–S03 y C01–C03 enlazan diseño, registros y evidencias. S01 identifica a Oscar Vara, entrevistado en AV2. Los otros cinco nombres y sus características describen personajes ficticios varones para ensayar la moderación y representar los flujos. Los datos autorizados de las personas entrevistadas se incorporarán en 6.3.2. Los personajes son independientes de las cuentas y del personal ficticio del mock.
+
+</p>
+
+| Código | Segmento | Participante histórico o perfil ficticio de demostración | Guion |
+| --- | --- | --- | --- |
+| S01 | Supervisor | Oscar Vara, registro histórico de AV2 y sesión móvil complementaria. | 06 |
+| S02 | Supervisor | Miguel Ángel Torres Ramírez, 34 años, Ate, 8 años de experiencia. | 01 y 07 |
+| S03 | Supervisor | Luis Alberto Mendoza Flores, 38 años, San Juan de Lurigancho, 12 años de experiencia. | 02 y 07 |
+| C01 | Contratante | Carlos Eduardo Rojas Salazar, 42 años, Santiago de Surco, 15 años de experiencia. | 03 y 08 |
+| C02 | Contratante | José Antonio Vargas Medina, 36 años, San Miguel, 9 años de experiencia. | 04 y 08 |
+| C03 | Contratante | Diego Fernando Castillo Ramos, 32 años, Los Olivos, 7 años de experiencia. | 05 y 08 |
+
+<p align="justify">
+
+Los guiones 07 y 08 se desarrollan en 8.3.4.1. El 09 corresponde a About-the-Product Intro Video y el 10 a Video App Validation. Antes de la sesión se verifica el rol, la obra, el periodo y los datos de referencia de 6.3.2. El moderador conserva las respuestas esperadas para cotejo y reserva la retroalimentación para después de medir. Si la instalación, el acceso o la semilla impiden una tarea, se registra como bloqueo del entorno con su versión y causa.
+
+</p>
+
 **Validación móvil complementaria de S01**
 
 <p align="justify">
 
-La sesión complementaria de Oscar Vara tendrá una duración estimada de 5 a 10 minutos. Tras ingresar a ArquiTech desde Android y seleccionar la obra asignada, el supervisor consultará el stock de arena gruesa (M1), la información de los trabajadores y sus registros de asistencia (M2), y las incidencias pendientes para identificar cuál requiere mayor atención (M3). Se mantendrá el protocolo Think-Aloud y se registrarán el resultado por tarea, el tiempo, los errores, las solicitudes de ayuda, la facilidad percibida (SEQ), las observaciones y la recomendación.
+La sesión complementaria de Oscar Vara tendrá una duración estimada de 5 a 10 minutos. Tras ingresar a ArquiTech desde Android y seleccionar la obra asignada, el supervisor consultará el stock de arena gruesa (M1), la información de los trabajadores y sus registros de asistencia (M2), y las incidencias pendientes para identificar cuál requiere mayor atención (M3). Se mantendrá el protocolo Think-Aloud y se registrarán el resultado por tarea, el tiempo, los errores, las solicitudes de ayuda, la facilidad percibida (SEQ de 1 a 7), las observaciones, las sugerencias y la probabilidad de recomendación (1 a 10).
 
 </p>
 
 <p align="justify">
 
-En el cierre se preguntará «¿Qué diferencias encontró respecto a la aplicación web que usó en AV2?», «¿En qué actividad de supervisión le resultaría útil usar Android?» y «¿Qué dificultad encontró y qué mejoraría?». La sesión conservará el código S01 y aportará evidencia complementaria del mismo participante.
+En el cierre se preguntará «¿Qué diferencias encontró respecto a la aplicación web que usó en AV2?», «¿En qué actividad de supervisión le resultaría útil usar Android?» y «¿Qué dificultad de navegación o lectura encontró y qué mejoraría?». La sesión conservará el código S01 y aportará evidencia complementaria del mismo participante.
 
 </p>
 
@@ -7166,14 +7189,14 @@ La prueba Web fijó el martes 24/11/2026 en America/Lima. La semilla calcula fec
 | Material y saldo/mínimo | Cemento 450/100 kg, ladrillos 8500/2000 unidades, pintura 45/10 litros, fierro corrugado de 3/8 40/120 varillas y arena gruesa 18/10 m³. | Cemento 620/150 bolsas y piedra chancada 42/15 m³. |
 | Movimientos de referencia | Cemento +500 kg el 15/10 y −50 kg el 24/11 a las 09:00. Ladrillos +9000 el 10/10, −1500 el 14/11 y +1000 el 24/11. Arena +30 y −12 m³. Último uso de fierro −60 varillas. Autor del mock: Carlos Mendoza. | Cemento +800 y −180 bolsas. S02 añade +200 el 24/11 sobre el material existente. Saldo esperado: 820 bolsas. |
 | Maquinaria | Mezcladora MIX123 y bulldozer BX202 operativos. Grúa torre GR118 en mantenimiento. | Retroexcavadora RX310 operativa y rodillo RC044 fuera de servicio. |
-| Personal y asistencia | Doce trabajadores. Juan Pérez (capataz), Ana López (operadora), Luis Ramos (electricista, de licencia), Rosa Quispe (albañil), Pedro Huamán (operario de encofrado) y siete operarios de estructuras. La semilla de asistencia está vacía. Preparar tardanza de Ana el 23/11 a las 08:20. En S03, el 24/11 registrar presente para Juan, tardanza para Ana y justificado para Rosa. La interfaz también ofrece ausente. | Miguel Torres (operador) y Carmen Díaz (topógrafa). |
+| Personal y asistencia | Doce trabajadores. Juan Pérez (capataz), Ana López (operadora), Luis Ramos (electricista, de licencia), Rosa Quispe (albañil), Pedro Huamán (operario de encofrado) y siete operarios de estructuras. La semilla de asistencia está vacía. Para S01 y S03, preparar tardanza de Ana el 23/11 a las 08:20. En S03, el 24/11 registrar presente para Juan, tardanza para Ana y justificado para Rosa. La interfaz también ofrece ausente. | Miguel Torres (operador) y Carmen Díaz (topógrafa). |
 | Tareas de referencia | Armado de fierro de columnas, pendiente y vencida el 22/11. Vaciado de losa del piso 7, en progreso al 27/11. Instalación de tableros eléctricos, pendiente al 04/12. S03 añade «Encofrado de columnas del piso 4» a Pedro Huamán con límite 27/11. EC03 prioriza por estado y fecha. | La tarea de identificación prioritaria se hace en Torre. |
 | Incidentes iniciales | Falta de fierro alta y pendiente, retraso de ladrillos medio y en revisión y falla eléctrica de MIX123 baja y resuelta. S02 agrega una falla de equipo alta y pendiente en su contexto. S03 registra una vibración de BX202, media y pendiente, en otro contexto. | Zanja sin señalización, media y pendiente. |
 | PDF del 23 al 29/11 | Base: dos tareas completadas, entrada de 1000 ladrillos, salidas de 50 kg de cemento y 5 litros de pintura, un incidente semanal y dos sin resolver en la obra. Con la falla de S02 se observan dos incidentes semanales y tres sin resolver. | Tras W2: obra al 38 %, entrada semanal de 200 bolsas de cemento, ninguna salida ni incidente semanal y un incidente preexistente sin resolver. |
 
 <p align="justify">
 
-Para restablecer Web, cerrar el contexto del navegador y abrir uno nuevo con el mismo idioma y reloj, o borrar los datos del sitio local. Preparar la tardanza de S03 en el nuevo contexto y verificar que la jornada a registrar esté vacía. Para C02 se usa cemento para el consumo y el caso de ladrillos para distinguir el último uso de una entrada más reciente. Si se requiere el mismo contraste en cemento, la alternativa es preparar una entrada ficticia de 20 kg posterior al último uso en una copia aislada y esperar 470 kg. Para Android, restaurar una instantánea de QA equivalente, limpiar los datos locales del dispositivo de pruebas y volver a autenticar y precargar el catálogo.
+Para restablecer Web, cerrar el contexto del navegador y abrir uno nuevo con el mismo idioma y reloj, o borrar los datos del sitio local. Preparar la tardanza de S03 en el nuevo contexto y verificar que la jornada a registrar esté vacía. Para C02 se usa cemento para el consumo y el caso de ladrillos para distinguir el último uso de una entrada más reciente. Si se requiere el mismo contraste en cemento, la alternativa es preparar una entrada ficticia de 20 kg posterior al último uso en una copia aislada y esperar 470 kg. Para Android, restaurar una instantánea de QA equivalente, limpiar los datos locales del dispositivo de pruebas y volver a autenticar y precargar el catálogo. Comprobar catálogo, rol, obra y periodo antes de medir. Las consultas de S01 parten de la semilla inicial de incidencias. Para seguir un alta realizada en Web, verificar que ambos clientes apunten al mismo API de QA.
 
 </p>
 
