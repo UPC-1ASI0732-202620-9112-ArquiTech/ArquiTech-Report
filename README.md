@@ -454,6 +454,8 @@ _Commits realizados durante la entrega AV2_
   - [8.6.1. About-the-Product Intro Video](#861-about-the-product-intro-video)
   - [8.6.2. Resumen usando GEES Framework](#862-resumen-usando-gees-framework)
 
+### [Matriz de Evaluación Ética y de Impacto](#matriz-de-evaluación-ética-y-de-impacto)
+
 ### [Conclusiones](#conclusiones-1)
 
 - [Conclusiones y recomendaciones](#conclusiones-y-recomendaciones)
@@ -11986,6 +11988,31 @@ El GEES Framework permite evaluar el impacto de ArquiTech en las dimensiones glo
 <p align="justify">
 
 La evaluación orienta las decisiones de mejora continua hacia la seguridad, la eficiencia operativa, el uso responsable de recursos y el bienestar de los usuarios. Los estándares indicados constituyen referencias de evaluación, no certificaciones obtenidas por ArquiTech. Los beneficios económicos y ambientales potenciales deberán contrastarse con mediciones de operación antes de atribuir resultados cuantitativos al producto.
+
+</p>
+
+
+# Matriz de Evaluación Ética y de Impacto
+
+<p align="justify">
+
+La evaluación de ArquiTech considera las responsabilidades éticas y profesionales del equipo de ingeniería de software, de acuerdo con el Student Outcome 4 de ABET y las siete dimensiones del Anexo F del Project Statement. Se analizan los posibles efectos de la plataforma sobre los supervisores, contratantes, trabajadores de obra y demás partes interesadas, priorizando la prevención de daños sobre los beneficios comerciales. La magnitud indicada es una valoración cualitativa del impacto potencial, no una medición de daños observados.
+
+</p>
+
+| Dimensión / Criterio a evaluar | Identificación de riesgos e impactos (positivos y negativos) | Evaluación del impacto (¿a quién afecta y cuál es la magnitud?) | Estrategias de mitigación y acciones de diseño |
+| --- | --- | --- | --- |
+| 1. Salud Pública y Seguridad | **Positivo:** el registro de incidencias, el estado de maquinaria y las alertas de materiales apoyan la detección oportuna de problemas. **Negativo:** información desactualizada, una alerta omitida o una clasificación incorrecta podrían retrasar la atención de un peligro en obra. | Supervisores, trabajadores, contratantes y terceros presentes en la obra. Magnitud potencial alta cuando la información afecta decisiones de seguridad física. | Priorizar las incidencias críticas, mostrar su estado y verificar la entrega de alertas mediante pruebas. Establecer procedimientos alternativos de comunicación para emergencias. ArquiTech complementa, pero no sustituye, las inspecciones ni los protocolos de seguridad en obra. |
+| 2. Inclusión y Accesibilidad | **Positivo:** las experiencias web y móvil amplían las opciones de acceso a la información. **Negativo:** las limitaciones de conectividad, dispositivos de gama baja o barreras visuales y de interacción pueden excluir a usuarios. | Supervisores y contratantes con conectividad limitada, menor experiencia digital o discapacidad. Magnitud potencial media-alta por restricciones de acceso a tareas esenciales. | Evaluar contraste, navegación por teclado, etiquetas accesibles, lectores de pantalla y tamaños de controles con referencia a WCAG 2.2. Probar dispositivos de distintos recursos y conexiones inestables, informar los errores de red y ofrecer alternativas para registrar información crítica. |
+| 3. Impacto Social y Cultural | **Positivo:** compartir información de avance, asistencia e incidencias favorece la coordinación y transparencia entre los participantes. **Negativo:** los registros de asistencia o desempeño podrían utilizarse para vigilancia desproporcionada o decisiones laborales sin contexto. | Trabajadores, supervisores y contratantes. Magnitud potencial alta si los datos afectan la privacidad o las condiciones laborales. | Limitar el acceso a información laboral según rol y finalidad, informar a los afectados sobre su uso y permitir la revisión de registros incorrectos. Evitar sanciones automáticas basadas exclusivamente en indicadores y mantener revisión humana. |
+| 4. Impacto Económico | **Positivo:** el seguimiento de materiales, maquinaria y reportes puede reducir reprocesos, pérdidas de inventario y tiempo administrativo. **Negativo:** errores de stock, interrupciones del servicio o costos de adopción podrían afectar presupuestos y excluir organizaciones pequeñas. | Contratantes, supervisores y empresas constructoras, especialmente las de menor capacidad económica. Magnitud potencial media-alta según la dependencia operativa del sistema. | Validar movimientos de inventario, conservar trazabilidad y promover mecanismos de respaldo y recuperación. Comunicar claramente las condiciones del servicio SaaS y evaluar costos y beneficios con métricas reales antes de afirmar ahorros o retorno de inversión. |
+| 5. Impacto Ambiental (Antrópico) | **Positivo:** la digitalización de reportes y el control de inventario pueden disminuir el uso de papel y los desperdicios de materiales. **Negativo:** el alojamiento en la nube, las solicitudes a la API y el uso de dispositivos generan consumo energético y residuos electrónicos. | Medio ambiente, comunidades vinculadas a las obras y organizaciones usuarias. Magnitud potencial media; depende de la escala de operación y del consumo efectivo. | Optimizar las solicitudes y el almacenamiento, evitar procesamiento innecesario y medir indicadores de consumo y desperdicio. Favorecer la vida útil de los dispositivos mediante compatibilidad y no atribuir reducciones de emisiones sin evidencia. |
+| 6. Enfoque Global | **Positivo:** el uso de una API REST y aplicaciones web y móvil facilita la integración tecnológica y una eventual expansión a otros contextos. **Negativo:** la dependencia de proveedores de infraestructura y las diferencias de normativa sobre datos pueden generar riesgos de disponibilidad, privacidad y soberanía de la información. | Usuarios, organizaciones contratantes y titulares de datos personales. Magnitud potencial alta ante exposición de información o pérdida de acceso. | Revisar las condiciones de los proveedores, ubicación y tratamiento de datos; aplicar controles de acceso, comunicaciones seguras y minimización de datos. Evaluar las obligaciones de cada jurisdicción antes de expandir el servicio, tomando ISO/IEC 27001 e ISO/IEC 27701 como referencias. |
+| 7. Revelación de Peligros y Responsabilidad | **Riesgo:** una vulnerabilidad de autorización, una exposición de datos o una falla en el registro de incidencias podría comprometer información de proyectos y decisiones operativas. **Positivo:** las revisiones de código, pruebas y monitoreo permiten detectar y atender fallos técnicos. | Trabajadores, supervisores, contratantes y organizaciones responsables de las obras. Magnitud potencial alta o crítica según la información expuesta y el riesgo físico asociado. | Ante un peligro confirmado, documentar el incidente, evaluar su severidad, restringir o suspender la función afectada cuando corresponda, informar oportunamente a responsables, usuarios afectados y autoridades cuando sea exigible, corregir y verificar antes de restablecer el servicio. Priorizar la seguridad y el interés público conforme a los principios éticos de ACM/IEEE y del CIP. |
+
+<p align="justify">
+
+**Juicio ético y profesional.** La continuidad del servicio y la eficiencia económica no justifican exponer datos personales, ocultar vulnerabilidades ni comprometer la seguridad de los trabajadores. Las evidencias de verificación y DevOps de los capítulos VI y VII respaldan la gestión técnica de riesgos, mientras que las acciones de mitigación adicionales constituyen compromisos de mejora sujetos a validación. El equipo debe reevaluar la matriz ante cambios funcionales, incidentes o nuevas condiciones de operación y priorizar los riesgos de mayor impacto antes de liberar versiones.
 
 </p>
 
