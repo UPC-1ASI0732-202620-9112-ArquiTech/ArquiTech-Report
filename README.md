@@ -7880,20 +7880,22 @@ Las primeras verificaciones con usuarios priorizan la asistencia por su severida
 
 **Contraste técnico del 28/11/2026**
 
-| Hallazgo de AV2 o criterio | Evidencia e implicación para la grabación |
-| --- | --- |
-| 1 · Idioma inicial | P7 confirmó idioma del navegador en la portada y cambio de segmento en EC10 B. Registrar idioma inicial y observar comprensión con usuarios. |
-| 2 · Alta en lugar de entrada | P1 confirmó saldo e historial mediante la acción separada «Registrar entrada». La UI distingue alta, entrada, salida, ingresado y disponible. Grabar la unidad y la confirmación. La sugerencia por material similar sigue sin verificarse. |
-| 3 · RUC | El código de alta muestra la pista de 11 dígitos, vinculada al campo, y valida el formato. P1 comprobó que el formulario de entrada sobre material existente usa material, cantidad, fecha, proveedor y nota. Para contrastar AV2, probar el alta con teclado y lectura del error en una sesión que lo requiera. |
-| 4 · Orientación inicial | El código de vista mejorada activa «Primeros pasos» e identifica la obra elegida. La evidencia EC09 del laboratorio cubre la guía. Registrar primer paso y ayuda con nuevos usuarios. |
-| 5 · Asistencia vacía | P4 confirmó el filtro inicial, su estado vacío y el acceso a días previos. Precargar la tardanza y dejar libre la jornada por registrar. |
-| Arquitectura, consistencia y prioridad | Cada obra filtra sus datos y su PDF. Usar «Incidentes» y «Salida», términos de la interfaz. P5 confirmó prioridad por vencimiento. En una apertura temprana de «Asignar tarea» el selector de responsable aún estaba vacío. Se guardó al reabrir tras cargar la lista. Para grabar, esperar la carga del personal. |
-| Trazabilidad, permisos y retroalimentación | P6 verificó autor, fecha, tipo y cantidad del movimiento de Contratante. El nombre ausente se presenta con raya. El código y las pruebas de auditoría documentan etiquetas y campos obligatorios, vistas estrechas y permisos por rol. |
-| Estados y conectividad | P7 verificó los campos obligatorios y el aviso de apertura del cliente de correo. Android incluye estados de borrador, comprobación de red y condición de capacidad, con evidencia de laboratorio en EC08. La revisión del dispositivo incluye TalkBack, texto ampliado, contraste, errores de red y estado posterior a reconexión. |
+| Hallazgo de AV2 o criterio | Evidencia e impacto | Recomendación o verificación en sesión |
+| --- | --- | --- |
+| 1 · Idioma inicial | P7 confirmó español e inglés según preferencia en la portada y cambio de segmento en EC10 B. El idioma inicial afecta la primera lectura. | Comprobar si la persona entiende la propuesta y localiza beneficios, plan, contacto y selector de idioma. |
+| 2 · Alta en lugar de entrada | P1 confirmó que «Registrar entrada» sobre el material existente modifica el saldo y crea un movimiento. El Supervisor debe distinguir inventario, unidad e historial. | En S02 observar la acción elegida, la unidad y cómo se verifican confirmación y saldo. La sugerencia por material similar queda por verificar. |
+| 3 · RUC | El código del alta vincula la pista de 11 dígitos al campo y valida el formato. W2 sobre material existente usa material, cantidad, fecha, proveedor y nota. | En una prueba específica de alta, comprobar comprensión y anuncio del error con teclado y lector de pantalla. |
+| 4 · Orientación inicial | El código de Vista mejorada activa «Primeros pasos» por obra. EC09 cubre la guía en laboratorio. | Registrar primer paso, desvíos y ayuda. Aplicar asignación independiente para el estudio formal de primer uso. |
+| 5 · Asistencia vacía | P4 confirmó «Mostrando: hoy», el estado vacío y el acceso a días previos. Estos mensajes ayudan a distinguir el día sin registros del historial. | En S03 precargar la tardanza y observar si se identifica el filtro, se cambia de fecha y se interpretan los estados. |
+| Carga al asignar tareas | En una apertura temprana, el selector de responsable apareció vacío. P5 guardó la tarea después de cargar la nómina. La vista de prioridades usa estado y vencimiento. | Mostrar el estado de carga o deshabilitar temporalmente la acción. En la grabación esperar la nómina y registrar si el problema se reproduce. |
+| Arquitectura de información, estados y reportes | P2, P3 y P6 vinculan incidencia, maquinaria y PDF a la obra. Torre y Centro usan unidades distintas de cemento. Los recuentos del PDF dependen de obra, semana y registros previos. | Mantener obra y fecha visibles al confirmar. Observar si se distingue severidad de estado y se encuentra el período correcto. |
+| Trazabilidad y permisos | P6 comprobó fecha, autor, tipo y cantidad, junto con los controles de consulta del Contratante. El autor ausente se muestra con raya. La salida puede quedar debajo de una entrada más reciente. | En C02 observar filtrado, interpretación de «Salida» y comprensión de los permisos. Mostrar una etiqueta legible si falta un dato de trazabilidad. |
+| Contacto y accesibilidad | P7 comprobó los campos obligatorios y el aviso de apertura de correo. La persona puede confundir la preparación del mensaje con su envío. | En C03 pedir que explique el siguiente paso. Revisar teclado, foco, etiquetas, contraste y errores, deteniéndose antes de abrir el correo. |
+| Navegación móvil y conectividad | El código y el laboratorio EC08 documentan estados de borrador, persistencia y confirmación de capacidad. El APK de referencia requiere QA para verificar el recorrido de campo. | Revisar legibilidad, TalkBack, texto ampliado y orientación. En EC08 observar si se distingue un borrador de un registro sincronizado y si se entiende el estado al volver la red. |
 
 <p align="justify">
 
-Los resultados de esta tabla proceden de inspección técnica. La entrevista histórica y sus severidades se conservan en la escala de AV2. La experiencia con tecnologías de asistencia y los efectos percibidos por los usuarios se documentarán en sesiones autorizadas.
+La inspección y P1–P7 documentan condiciones técnicas. Las severidades asignadas en AV2 se conservan. En sesiones reales se registrará el paso, la evidencia autorizada, la frecuencia observada y el impacto en la tarea antes de clasificar cada hallazgo con la escala existente.
 
 </p>
 
