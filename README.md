@@ -11421,7 +11421,12 @@ Después de cada sesión se registran el código del participante, el segmento, 
 
 <p align="justify">
 
-La verificación de preparación en Web reprodujo la entrada de 200 bolsas de S02, tres registros de jornada y la asignación de S03, y las consultas y el PDF de Contratante. Se documentan en 6.3.2 con el entorno y el periodo. La ejecución humana de cada recorrido se incorpora a su fila y se vincula al minuto del video cuando reutilice la grabación general. Los casos Android se registran con el APK y el API usados. La sesión complementaria de S01 conserva su propósito de validación general.
+Las fuentes de referencia se conservan por producto y actividad. El guion 07 usa P1 y P3 para cotejar la entrada de 200 bolsas y el PDF de Centro, P4 y P5 para asistencia y prioridad de tareas en Torre y P2 y P6 para incidentes e historial. Para EC08, el resultado esperado del guion es 18 → 16 m³, una salida y cola vacía. La evidencia técnica disponible corresponde al laboratorio Android y al Backend BDD documentados en 8.4.1.
+
+</p>
+<p align="justify">
+
+El guion 08 usa P6 para cotejar Activo, 62 %, GR118 en mantenimiento e historial de Torre, P3 para el reporte y P7 para el formulario segmentado. La actividad de primer uso se registra como cualitativa salvo que cumpla la asignación y selección de EC09. Los casos Android registran APK, API y datos efectivos. La sesión complementaria de S01 aporta evidencia de validación general.
 
 </p>
 
@@ -11430,15 +11435,15 @@ La verificación de preparación en Web reprodujo la entrada de 200 bolsas de S0
 <div style="text-align: justify;">
 <p align="justify">
 
-Los códigos y las tareas referenciadas remiten a los registros individuales de 6.3.2. Las cinco sesiones se han planificado para observación cualitativa y carecen de una asignación experimental. La condición se consignará únicamente cuando exista una asignación conforme al protocolo aplicable. Cuando ambos recorridos formen parte de una misma sesión, se utilizará el enlace de la grabación compartida. El timing y la duración permitirán localizar el fragmento To-Be dentro de la grabación consolidada.
+Los códigos y las tareas referenciadas remiten a los registros individuales de 6.3.2. Las cinco sesiones se han planificado para observación cualitativa y carecen de una asignación experimental. La condición se consignará únicamente cuando exista una asignación conforme al protocolo aplicable. Cuando ambos recorridos formen parte de una misma sesión, se utilizará el enlace de la grabación compartida. El timing y la duración permitirán localizar el fragmento To-Be dentro de la grabación consolidada. Las tareas adicionales de EC05 o EC08 se identifican por guion y experimento, con su propia referencia de video, cuando no tengan un código en la entrevista general.
 
 </p>
 </div>
 
 | Participante | Segmento | Experimentos y preguntas relacionados | Funcionalidades previstas | Objetivo de la observación | Tipo de evidencia esperada | Condición experimental | Estado de ejecución |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| [S02](#entrevista-s02) | Supervisor | EC01, EC06, EC07, EC08 y Q11. | Inventario, reporte semanal, incidencias y conectividad. | Observar cómo verifica la entrada, el saldo y el reporte, y conocer cómo registra información con conectividad limitada. | Observación cualitativa de tareas y respuestas a Q11. | Sin asignación | Pendiente de ejecución |
-| [S03](#entrevista-s03) | Supervisor | EC02, EC03, EC07, EC08 y Q11. | Asistencia, historial, tareas prioritarias, incidencias y conectividad. | Observar el registro de asistencia y el criterio de prioridad, y conocer las prácticas de registro sin conexión. | Observación cualitativa de tareas y respuestas a Q11. | Sin asignación | Pendiente de ejecución |
+| [S02](#entrevista-s02) | Supervisor | EC01, EC05, EC06, EC07, EC08 y Q11. | Inventario, historial, reporte semanal, incidencias y conectividad. | Observar cómo verifica la entrada, el saldo y el reporte, y conocer cómo registra información con conectividad limitada. | Observación cualitativa de tareas y respuestas a Q11. | Sin asignación | Pendiente de ejecución |
+| [S03](#entrevista-s03) | Supervisor | EC02, EC03, EC05, EC07, EC08 y Q11. | Asistencia, tareas prioritarias, historial, incidencias y conectividad. | Observar el registro de asistencia y el criterio de prioridad, y conocer las prácticas de registro sin conexión. | Observación cualitativa de tareas y respuestas a Q11. | Sin asignación | Pendiente de ejecución |
 | [C01](#entrevista-c01) | Contratante | EC04, EC07 y EC10. | Seguimiento de obra, maquinaria, incidencias, reporte y propuesta de valor. | Observar el acceso a la información de obra y explorar cómo se forma la confianza en el seguimiento digital. | Observación cualitativa de tareas y respuestas de cierre. | Sin asignación | Pendiente de ejecución |
 | [C02](#entrevista-c02) | Contratante | EC04, EC05 y EC10. | Consumo, movimientos, historial, reporte, permisos y propuesta de valor. | Observar si distingue entradas y usos e interpreta los datos de trazabilidad disponibles para su rol. | Observación cualitativa de tareas y respuestas de cierre. | Sin asignación | Pendiente de ejecución |
 | [C03](#entrevista-c03) | Contratante | EC04, EC09, EC10 y Q12. | Navegación, seguimiento, propuesta de valor, demostración y criterios de contratación. | Explorar la facilidad de navegación, la comprensión del mecanismo de contacto y las condiciones de una posible contratación. | Observación cualitativa de tareas y respuestas exploratorias a Q12. | Sin asignación | Pendiente de ejecución |
