@@ -11125,7 +11125,7 @@ El escenario de sincronización de EC08 se cubre además desde el Backend con lo
 
 #### 8.3.3.5. Implemented To-Be RESTful API and/or Serverless Backend Evidence
 
-El [Backend de ArquiTech](https://github.com/UPC-1ASI0732-202620-9112-ArquiTech/Arquitech-Backend) expone una API REST en **Java 17 y Spring Boot 3.5.0**, documentada mediante Swagger/OpenAPI y respaldada por MySQL en los entornos utilizados. Su [README técnico](https://github.com/UPC-1ASI0732-202620-9112-ArquiTech/Arquitech-Backend/blob/main/arquitech-back-end/README.md) describe autenticación con JWT, autorización por rol y recursos de proyectos, materiales, movimientos, trabajadores, tareas e incidencias. Las capturas corresponden al Backend existente y a sus pruebas; **no se atribuye la totalidad de los endpoints a una implementación To-Be nueva**. La prueba de integración de EC08 enlaza la aplicación Mobile con un Backend y base de datos aislados.
+El [Backend de ArquiTech](https://github.com/UPC-1ASI0732-202620-9112-ArquiTech/Arquitech-Backend) expone una API REST cuyo código de TB2 utiliza **Java 17 y Spring Boot 4.0.10**, con springdoc-openapi 3.0.3 (la línea base utilizaba Spring Boot 3.5.0), documentada mediante Swagger/OpenAPI y respaldada por MySQL en los entornos utilizados. Su [README técnico](https://github.com/UPC-1ASI0732-202620-9112-ArquiTech/Arquitech-Backend/blob/main/arquitech-back-end/README.md) describe autenticación con JWT, autorización por rol y recursos de proyectos, materiales, movimientos, trabajadores, tareas e incidencias. Las capturas corresponden al Backend existente y a sus pruebas; **no se atribuye la totalidad de los endpoints a una implementación To-Be nueva**. La prueba de integración de EC08 enlaza la aplicación Mobile con un Backend y base de datos aislados.
 
 ##### Trazabilidad de servicios con los experimentos
 
@@ -11216,6 +11216,36 @@ _Contrato REST para consultar el historial de movimientos por proyecto._
 </p>
 
 _Nota._ Swagger GET /api/v1/materials/project/{projectId}/history; ejemplo de respuesta con autor, fecha, tipo, material y cantidad.
+
+
+##### Actualización TB2: evidencia de implementación y validación técnica
+
+El [POM de main](https://github.com/UPC-1ASI0732-202620-9112-ArquiTech/Arquitech-Backend/blob/f59de5a610a2162e517d52382db8da006734db9b/arquitech-back-end/pom.xml) confirma Java 17, Spring Boot 4.0.10, springdoc-openapi 3.0.3 y compatibilidad transitoria con Jackson 2. La versión del código no se atribuye al servicio Railway sin verificar el commit del despliegue. El [controlador de materiales](https://github.com/UPC-1ASI0732-202620-9112-ArquiTech/Arquitech-Backend/blob/f59de5a610a2162e517d52382db8da006734db9b/arquitech-back-end/src/main/java/com/acme/arquitech/platform/materials/interfaces/rest/MaterialController.java) conserva las operaciones de entrada, uso, historial y sincronización offline. Los contratos de la API se verifican mediante solicitudes MockMvc en el entorno de integración, no mediante escrituras sobre producción.
+
+| Experimento | Evidencia del Backend | Alcance |
+| --- | --- | --- |
+| EC01 | POST /api/v1/materials/{id}/entry y /use | Escenarios BDD de registro válido, cantidad inválida y consumo superior al stock; consistencia decimal y transaccional. |
+| EC02 | GET/POST /api/v1/attendance y PUT/DELETE /api/v1/attendance/{id} | Pruebas de CRUD, autorización y rechazo de registro duplicado por trabajador y fecha. |
+| EC05 | GET /api/v1/materials/project/{projectId}/history | Contrato de historial existente, con trazabilidad de movimientos; no equivale a una medición de exactitud del participante. |
+| EC08 | GET /api/v1/materials/offline-sync-capabilities y POST /api/v1/materials/{id}/offline-movements | Pruebas de idempotencia, permisos, repetición sin doble consumo y conflicto 409 OFFLINE_REQUEST_CONFLICT. |
+
+El resto de experimentos reutiliza recursos existentes o lógica cliente; no se atribuyen endpoints nuevos sin evidencia. El reporte semanal se genera en el frontend, de acuerdo con el README técnico.
+
+**Validación de CI de TB2.** La [ejecución del PR 16](https://github.com/UPC-1ASI0732-202620-9112-ArquiTech/Arquitech-Backend/actions/runs/46157330443), del 28/11/2026, concluyó satisfactoriamente con Java 17, Spring Boot 4.0.10 y Maven Verify. El log del job Test and package registra los siguientes resultados:
+
+| Suite | Ejecutadas | Fallos | Errores | Omitidas |
+| --- | ---: | ---: | ---: | ---: |
+| HealthEndpointSecurityTests | 2 | 0 | 0 | 0 |
+| ApiIntegrationTests | 8 | 0 | 0 | 0 |
+| CucumberTest | 8 | 0 | 0 | 0 |
+| Total | 18 | 0 | 0 | 0 |
+
+Los ocho escenarios BDD corresponden a asistencia (2), entrada de materiales (2), uso de materiales (2) y sincronización offline (2). La [suite ApiIntegrationTests](https://github.com/UPC-1ASI0732-202620-9112-ArquiTech/Arquitech-Backend/blob/f59de5a610a2162e517d52382db8da006734db9b/arquitech-back-end/src/test/java/com/acme/arquitech/platform/ApiIntegrationTests.java) incluye autenticación, autorización por rol y proyecto, validación del catálogo OpenAPI y bearerAuth, idempotencia, reglas de inventario, personal, tareas, incidencias, asistencia y eliminación transaccional de proyectos. El resultado global fue BUILD SUCCESS. Las cifras anteriores de 9 y 10 pruebas se mantienen como evidencia histórica, sin acumularlas con el total de TB2.
+
+<p align="center"><img src="assets/chapter-7/continuous-delivery/tb2-continuous-delivery-backend.png" width="850" alt="CI 24 de Backend sobre main con éxito y JAR conservado"></p>
+<p align="center"><em>CI 24 posterior al merge del PR 16, commit f59de5a, estado Success, duración 40 segundos y artefacto JAR de 67,4 MB. Fuente: GitHub Actions, evidencia TB2.</em></p>
+
+**Disponibilidad y alcance del despliegue.** Las ejecuciones programadas 67 y 68 del monitor (sección 7.4) registraron HTTP 200 del Backend. El [Issue 13 y su recuperación](https://github.com/UPC-1ASI0732-202620-9112-ArquiTech/Arquitech-Backend/issues/13) confirman el destino https://arquitech-backend-production-cfc2.up.railway.app/actuator/health y estado UP. Esto acredita disponibilidad observada, no la versión exacta instalada ni la aplicación de la migración SQL de EC08. La evidencia Swagger histórica es de ejecución local; la prueba automatizada de OpenAPI de TB2 acredita el contrato en CI. La comprobación pública del Swagger vigente, la identificación del commit desplegado y la configuración del proyecto Railway activo se deben completar de forma independiente. No se realizaron mutaciones ni migraciones contra la base productiva durante esta revisión.
 
 #### 8.3.3.6. Team Collaboration Insights
 
