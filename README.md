@@ -7318,7 +7318,7 @@ En el cierre indicó que no encontró dificultades, pero recomendó incorporar u
 
 <p align="justify">
 
-La sesión complementará las observaciones de AV2 con la consulta de información en Android desde una cuenta de Supervisor. Se comparará la facilidad para localizar el stock, la asistencia y las incidencias con la experiencia web anterior y se explorará la utilidad del acceso móvil durante la supervisión de obras.
+En el guion 06, la sesión Android de 5 a 10 minutos comienza con la autenticación de Supervisor y la apertura de Torre Residencial Norte en QA. En M1 se espera ubicar 18 m³ de arena gruesa y su mínimo de 10 m³. En M2 se consulta la nómina y la tardanza de Ana López del 23/11 a las 08:20, que se precarga. En M3 se consulta la falta de fierro, de severidad alta y pendiente. Las rutas se comprobaron en código y los valores proceden de la semilla de 6.3.1. El cierre recoge diferencias con Web, legibilidad, utilidad y sugerencias del mismo participante de AV2.
 
 </p>
 
@@ -7372,7 +7372,13 @@ Pendiente de completar después de la sesión.
 
 <p align="justify">
 
-La sesión estará orientada a evaluar la comprensión de la propuesta de valor y de los beneficios para supervisores, el registro de una entrada para un material existente, la exactitud del saldo y el registro de una falla de maquinaria. Se comprobará la generación y descarga del reporte semanal en Web y la consulta de stock e incidencias pendientes en Android. La conversación de cierre explorará en qué momentos y con qué dispositivos se registra información de obra, así como las dificultades de conectividad abordadas en Q11.
+En el guion 01, L1 y L2 observan la comprensión de la propuesta y de los módulos de supervisión. En Centro Logístico Sur (38 %), W2 y W2a registran 200 bolsas de cemento sobre el material existente con fecha 24/11/2026. P1 confirmó 620 → 820 bolsas, con mínimo de referencia de 150 y una sola fila de entrada. En Torre, W6 crea una Falla de equipo, Alta y Pendiente, con la descripción «Falla durante el funcionamiento de mezcladora MIX123». P2 comprobó esos campos con el mismo equipo en el mock. W7 verifica ambos PDF del 23 al 29/11. P3 confirmó la entrada en Centro y, en Torre, 62 % de avance, dos tareas completadas, tres movimientos y dos incidentes semanales.
+
+</p>
+
+<p align="justify">
+
+En Android, M1 y M3 consultan Torre para ubicar 18 m³ de arena gruesa, mínimo 10 m³, y la falta de fierro alta y pendiente. La nueva falla de MIX123 solo se busca si ambos clientes usan el mismo API de QA. Q11 recoge momento y dispositivo de registro, cortes, alternativas, recuperación y utilidad de los borradores.
 
 </p>
 
@@ -7432,7 +7438,13 @@ Pendiente de completar después de la sesión.
 
 <p align="justify">
 
-La sesión evaluará la comprensión de la Landing Page y los flujos de personal, asistencia y tareas del Supervisor en una obra de prueba. Comprenderá el registro y la consulta histórica de asistencia, la asignación de una actividad y la identificación de una tarea prioritaria. También se observará el registro de incidencias de maquinaria, la consulta del reporte semanal y el acceso desde Android a personal, asistencia e incidencias. Q11 permitirá explorar las dificultades de registro cuando se interrumpe la conexión.
+En el guion 02, la Landing se usa para ubicar beneficios y plan. En Torre (Activa, 62 %), el Supervisor consulta los 12 trabajadores y los estados Presente, Ausente, Tardanza y Justificado. P4 comprobó la jornada del 24/11, con Juan Pérez presente, Ana López en tardanza y Rosa Quispe justificada, y la consulta de la tardanza de Ana del 23/11. El dato de referencia se precarga a las 08:20. P5 confirmó «Encofrado de columnas del piso 4», pendiente para Pedro Huamán al 27/11, y la primera prioridad de EC03, «Armado de fierro de columnas», pendiente y vencida el 22/11. El moderador verifica la carga de la nómina antes de abrir el diálogo.
+
+</p>
+
+<p align="justify">
+
+W6 prevé registrar «Vibración anormal en bulldozer BX202» como Falla de equipo, Media y Pendiente. P2 cubre el formulario con otro caso. W7 verifica el PDF del 23 al 29/11 con avance, tareas completadas, materiales e incidentes. La asistencia individual se contrasta desde su módulo. En Android se consultan personal, tardanza previa e incidentes con QA equivalente. Q11 explora el uso de computadora y celular y la recuperación tras un corte.
 
 </p>
 
@@ -7504,7 +7516,7 @@ En la entrega AV2 no se registraron entrevistas con contratantes. Su realizació
 
 <p align="justify">
 
-La sesión estará orientada a evaluar si el contratante comprende la propuesta de valor de ArquiTech y localiza los beneficios y medios de contacto de la Landing Page. En Web se observará cómo consulta el estado y avance de una obra asignada, reconoce la maquinaria en mantenimiento y accede a las incidencias y al reporte semanal en PDF. La consulta desde Android y las preguntas de cierre permitirán explorar la utilidad percibida del seguimiento digital, la transparencia y la confianza en los datos.
+En el guion 03, la Landing permite localizar beneficios de seguimiento y contacto. Como Contratante de Torre, se consulta Activa y 62 %, MIX123 y BX202 operativos y GR118 en mantenimiento. Se distingue la falta de fierro alta y pendiente, el retraso de ladrillos medio y en revisión y la falla de MIX123 baja y resuelta. P6 comprobó las consultas Web por rol y P3 el PDF base del 23 al 29/11, con dos tareas completadas, tres movimientos y un incidente semanal. En Android se esperan el mismo avance y estado de maquinaria con QA equivalente. PC explora confianza, actualización de los indicadores, utilidad del reporte y dependencia del contacto con el Supervisor.
 
 </p>
 
@@ -7567,7 +7579,13 @@ Pendiente de completar después de la sesión.
 
 <p align="justify">
 
-La sesión evaluará la comprensión de los beneficios de ArquiTech para contratantes y el acceso al plan de servicio y a los medios de contacto. En la obra asignada se observará la consulta del consumo de cemento y la capacidad de distinguir un uso de una entrada reciente en el historial. Se explorará la identificación del responsable y la fecha cuando los datos estén disponibles para el rol, así como la confiabilidad percibida del PDF semanal y la comprensión de los permisos de consulta. En Android se observará el acceso al estado de la obra y al reporte disponible.
+En el guion 04, el Contratante localiza el plan y el contacto y consulta Torre (62 %). P6 comprobó en Web el inventario, con 500 kg de cemento ingresados y 450 kg disponibles. La salida de 50 kg figura el 24/11 a las 09:00 con Carlos Mendoza como autor ficticio del mock. Para el contraste se usa el último uso de 1500 ladrillos del 14/11 y la entrada posterior de 1000 del 24/11. «Salida» es la etiqueta de uso en la interfaz. Los permisos observados permiten consultar inventario, historial y reportes.
+
+</p>
+
+<p align="justify">
+
+Se consultan los incidentes abierto y en revisión y el PDF Web del 23 al 29/11 que incluye la salida de cemento, acreditado en P3. En Android se espera consultar avance y abrir Más → Reportes para revisar la semana y la opción de impresión. PC explora el efecto de fecha, autor y tipo de movimiento en la confianza y qué información adicional necesita la persona.
 
 </p>
 
@@ -7631,7 +7649,13 @@ Pendiente de completar después de la sesión.
 
 <p align="justify">
 
-La sesión estará orientada a explorar la comprensión de la propuesta de valor y la facilidad de navegación desde la Landing Page hasta la consulta de una obra con el rol Contratante. Se observará la localización del plan, la comprensión del mecanismo de solicitud de demostración y el acceso en Web al estado, la maquinaria, los materiales, las incidencias y el PDF semanal. La consulta del avance y la maquinaria en Android se complementará con preguntas de Q12 sobre funcionalidades indispensables, criterios de contratación, precio mensual y aprobación de la compra.
+En el guion 05, el Contratante recorre Landing y EC10 B. Selecciona «Soy contratante», ubica beneficios y abre «Solicitar demostración». P7 comprobó plan único, organización y correo obligatorios y preparación de un correo. La representación termina en el formulario, antes de abrir el cliente. En Web se espera reconocer Torre activa al 62 %, 450 kg de cemento, fierro con 40 varillas y mínimo de 120, GR118 en mantenimiento y falta de fierro alta y pendiente. P6 y P3 respaldan las consultas por rol y la descarga PDF. En Android se espera consultar avance y maquinaria con la semilla de QA.
+
+</p>
+
+<p align="justify">
+
+Q12 explora funciones indispensables, herramientas actuales y pagadas, condiciones, presupuesto mensual, autoridad de compra y barreras. Los S/150 mensuales son un ejemplo ficticio de la simulación. Las condiciones de la Landing se acuerdan con cada organización. La sesión real recogerá la disposición de pago mediante preguntas abiertas y el formulario mostrado se registrará como interacción cualitativa.
 
 </p>
 
@@ -7704,7 +7728,7 @@ Para cada nueva entrevista se registran el código y los datos autorizados del p
 
 <p align="justify">
 
-Se conservan las 62 actividades generales, incluidas ocho preguntas abiertas, y las tres consultas móviles de S01. Landing se abre como visitante. En Web y Android el Supervisor necesita asignación a la obra y permiso de escritura para altas y movimientos. El Contratante necesita asignación y permiso de consulta. Para S02 y S01, acceder al producto, autenticar y seleccionar la obra son pasos previos cuando el registro individual no los enumera como tareas medidas. La matriz aporta las respuestas esperadas para el moderador. Los resultados humanos, tiempos, ayudas, errores y SEQ se incorporarán al registro individual.
+Se conservan las 62 actividades generales, incluidas ocho preguntas abiertas, y las tres consultas móviles de S01. Landing se abre como visitante. En Web y Android el Supervisor necesita asignación a la obra y permiso de escritura para altas y movimientos. El Contratante necesita asignación y permiso de consulta. Para S02 y S01, acceder al producto, autenticar y seleccionar la obra son pasos previos cuando el registro individual no los enumera como tareas medidas. La matriz aporta las respuestas esperadas para el moderador. Los resultados humanos, tiempos, ayudas, errores y SEQ se incorporarán al registro individual. Se registran el inicio en video y la duración de la tarea y se distingue entre completada sin ayuda, completada con ayuda, incompleta, bloqueada u omitida. Los errores, solicitudes y pistas otorgadas se anotan por separado. La recomendación de 1 a 10, observaciones y sugerencias pertenecen al cierre. Las calificaciones y comentarios de una representación quedan fuera de los resultados y promedios.
 
 </p>
 
