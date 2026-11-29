@@ -9181,7 +9181,7 @@ El Backend dispone del endpoint de salud de Spring Boot Actuator desplegado en R
 <div style="text-align: justify;">
 <p align="justify">
 
-Spring Boot Actuator 3.5.0 incorpora el endpoint `GET /actuator/health`. La configuración expone únicamente `health`, desactiva la página de descubrimiento y establece `show-details=never` y `show-components=never`; de este modo, la respuesta pública contiene el estado agregado sin nombres de componentes, configuración, credenciales ni detalles internos. Spring Security permite de forma anónima solo la ruta exacta `/actuator/health`; las reglas existentes para autenticación, roles y recursos de negocio permanecen sin cambios.
+En la línea base se utilizó Spring Boot Actuator 3.5.0; en TB2 el código del Backend migró a Spring Boot 4.0.10 (sección 6.2.1.2), sin que la respuesta de salud permita identificar por sí sola la versión desplegada. Actuator incorpora el endpoint `GET /actuator/health`. La configuración expone únicamente `health`, desactiva la página de descubrimiento y establece `show-details=never` y `show-components=never`; de este modo, la respuesta pública contiene el estado agregado sin nombres de componentes, configuración, credenciales ni detalles internos. Spring Security permite de forma anónima solo la ruta exacta `/actuator/health`; las reglas existentes para autenticación, roles y recursos de negocio permanecen sin cambios.
 
 </p>
 <p align="justify">
@@ -9210,7 +9210,7 @@ El workflow independiente `.github/workflows/continuous-monitoring.yml` utiliza 
 
 | Herramienta o práctica     | Implementación                                                                                                 | Propósito y control aplicado                                                                                                                           |
 | -------------------------- | -------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Spring Boot Actuator 3.5.0 | Dependencia `spring-boot-starter-actuator` y `GET /actuator/health`                                            | Verifica el estado agregado del Backend sin publicar componentes ni detalles.                                                                          |
+| Spring Boot Actuator (línea base 3.5.0; código TB2 4.0.10) | Dependencia `spring-boot-starter-actuator` y `GET /actuator/health`                                            | Verifica el estado agregado del Backend sin publicar componentes ni detalles.                                                                          |
 | Spring Security            | Matcher público exacto para `/actuator/health`                                                                 | Permite la consulta técnica sin ampliar el acceso a endpoints de negocio o a otros endpoints Actuator.                                                 |
 | GitHub Actions             | Workflow `continuous-monitoring.yml`, separado de `ci.yml`, con resultado compartido en `monitor-results.json` | Ejecuta comprobaciones programadas o manuales sin reemplazar el pipeline de construcción ni depender de un contexto no disponible en el `env` del job. |
 | Node.js 20                 | `monitor-endpoints.mjs`                                                                                        | Realiza solicitudes con timeout, registra HTTP, latencia, errores e intentos y genera JSON y Job Summary.                                              |
@@ -9225,6 +9225,8 @@ El workflow independiente `.github/workflows/continuous-monitoring.yml` utiliza 
 | `MONITOR_TIMEOUT_MS`     | `10000`                                                                       | Tiempo máximo de cada solicitud, en milisegundos.                                                                                                                                                                               |
 | `MONITOR_MAX_ATTEMPTS`   | `3`                                                                           | Número total de intentos antes de declarar un fallo.                                                                                                                                                                            |
 | `MONITOR_RETRY_DELAY_MS` | `5000`                                                                        | Espera entre intentos, en milisegundos.                                                                                                                                                                                         |
+
+**Actualización TB2 — selección y configuración.** El [workflow vigente en la organización](https://github.com/UPC-1ASI0732-202620-9112-ArquiTech/Arquitech-Backend/blob/main/.github/workflows/continuous-monitoring.yml) mantiene la programación y las comprobaciones independientes. GitHub Actions e Issues se eligieron para aprovechar la trazabilidad y permisos del repositorio sin mantener un servidor de monitoreo adicional. Frente a una plataforma dedicada de observabilidad, esta solución tiene menor complejidad de operación, pero no ofrece garantías de frecuencia ni métricas continuas de infraestructura. El JSON del [Issue 13](https://github.com/UPC-1ASI0732-202620-9112-ArquiTech/Arquitech-Backend/issues/13) confirma que la variable efectiva del Backend apunta al dominio con sufijo cfc2, y que se utilizaron 10000 ms, tres intentos y 5000 ms de espera. No fue necesario cambiar la URL efectiva; el valor predeterminado histórico sigue siendo una dependencia de configuración que debe mantenerse alineada. No se duplicó el workflow en otro repositorio.
 
 ### 7.4.2. Monitoring Pipeline Components
 
@@ -9270,6 +9272,23 @@ El registro completo de comandos, resultados y alcance local se conserva en [`ve
 </p>
 </div>
 
+**Actualización TB2 — ejecuciones programadas.** El historial visible el 29/11/2026 muestra 68 ejecuciones acumuladas y las corridas 65 a 68 sobre main, disparadas mediante schedule. Se transcriben las horas UTC del Job Summary y la latencia del último intento por destino.
+
+| Corrida | Fecha y hora UTC | Commit | Backend HTTP / ms / intentos | Web HTTP / ms / intentos | Landing HTTP / ms / intentos | Acción | Resultado |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| [65](https://github.com/UPC-1ASI0732-202620-9112-ArquiTech/Arquitech-Backend/actions/runs/46108510286) | 28/11 04:39:08 | 0fec3b9 | 200 / 191 / 1 | 200 / 175 / 1 | 404 / 282 / 3 | open | Failure |
+| 66 | 28/11 13:40:39 | 6305e27 | 200 / 274 / 1 | 200 / 124 / 1 | 404 / 45 / 3 | suppress | Failure |
+| [67](https://github.com/UPC-1ASI0732-202620-9112-ArquiTech/Arquitech-Backend/actions/runs/46191428261) | 28/11 21:24:36 | f59de5a | 200 / 181 / 1 | 200 / 129 / 1 | 200 / 146 / 1 | recover | Success |
+| 68 | 29/11 02:32:54 | f59de5a | 200 / 181 / 1 | 200 / 194 / 1 | 200 / 151 / 1 | noop | Success |
+
+El [historial de Actions](https://github.com/UPC-1ASI0732-202620-9112-ArquiTech/Arquitech-Backend/actions/workflows/continuous-monitoring.yml) permite localizar todas las corridas por número. Aunque el cron solicita un intervalo de 15 minutos, las ejecuciones consecutivas observadas están separadas aproximadamente entre cinco y nueve horas; no se acredita una periodicidad efectiva de 15 minutos, un SLA, ni la duración exacta de la indisponibilidad. Tampoco se acredita monitoreo de la aplicación instalada en dispositivos móviles.
+
+<p align="center"><img src="assets/chapter-7/continuous-monitoring/tb2-continuous-monitoring-history.png" width="850" alt="Historial de ejecuciones programadas de Continuous Monitoring"></p>
+<p align="center"><em>Historial de ejecuciones programadas de Continuous Monitoring. Fuente: GitHub, evidencia TB2.</em></p>
+
+<p align="center"><img src="assets/chapter-7/continuous-monitoring/tb2-continuous-monitoring-success.png" width="850" alt="Corrida 68: los tres destinos disponibles, HTTP 200 y acción noop"></p>
+<p align="center"><em>Corrida 68: los tres destinos disponibles, HTTP 200 y acción noop. Fuente: GitHub, evidencia TB2.</em></p>
+
 ### 7.4.3. Alerting Pipeline Components
 
 <div style="text-align: justify;">
@@ -9297,6 +9316,14 @@ En la ejecución 42637273053, los tres servicios respondieron satisfactoriamente
 | Éxito            | Sí                | `recover`             | Añade comentario de recuperación con evidencia y cierra el Issue. |
 | Éxito            | No                | `noop`                | No crea ni modifica Issues.                                       |
 
+**Actualización TB2 — incidente observado.** La corrida 65 detectó HTTP 404 en la URL monitoreada de Landing Page en los tres intentos y abrió el Issue 13. La corrida 66 registró nuevamente HTTP 404 y seleccionó suppress; la acción se verificó en su resumen de ejecución, aunque su captura aún no se encuentra en la carpeta de evidencias. La corrida 67 confirmó HTTP 200 de los tres destinos y seleccionó recover; la 68 confirmó funcionamiento normal (noop). No se establece la causa raíz del 404 ni se atribuye al monitor la reparación del servicio. Los resultados acreditan detección, deduplicación y recuperación observada.
+
+<p align="center"><img src="assets/chapter-7/continuous-monitoring/tb2-continuous-monitoring-failure.png" width="850" alt="Corrida 65: Landing Page HTTP 404 tras tres intentos y acción open"></p>
+<p align="center"><em>Corrida 65: Landing Page HTTP 404 tras tres intentos y acción open. Fuente: GitHub, evidencia TB2.</em></p>
+
+<p align="center"><img src="assets/chapter-7/continuous-monitoring/tb2-continuous-monitoring-recovery.png" width="850" alt="Corrida 67: disponibilidad recuperada de los tres destinos y acción recover"></p>
+<p align="center"><em>Corrida 67: disponibilidad recuperada de los tres destinos y acción recover. Fuente: GitHub, evidencia TB2.</em></p>
+
 ### 7.4.4. Notification Pipeline Components
 
 <div style="text-align: justify;">
@@ -9307,10 +9334,19 @@ GitHub Issues funciona como registro persistente y mecanismo de notificación. E
 </p>
 <p align="justify">
 
-La ejecución manual 42637273053 confirmó que el paso de gestión de incidentes finaliza correctamente cuando corresponde la acción `noop`. Las transiciones `open`, `suppress` y `recover` permanecen cubiertas por las pruebas automatizadas locales, aunque todavía no cuentan con evidencia de un ciclo real de incidente remoto. No se requieren webhooks ni credenciales externas para el mecanismo implementado.
+La ejecución manual 42637273053 confirmó que el paso de gestión de incidentes finaliza correctamente cuando corresponde la acción `noop`. Las transiciones `open`, `suppress` y `recover`, previamente cubiertas por las pruebas automatizadas locales, cuentan ahora con evidencia de ejecuciones programadas de TB2 (corridas 65, 66 y 67). No se requieren webhooks ni credenciales externas para el mecanismo implementado.
 
 </p>
 </div>
+
+**Actualización TB2 — registro y notificación.** El [Issue 13](https://github.com/UPC-1ASI0732-202620-9112-ArquiTech/Arquitech-Backend/issues/13) fue creado por github-actions[bot] el 28/11/2026 a las 04:39:09 UTC con la etiqueta availability-incident, enlace a la corrida 65 y JSON de los tres intentos fallidos de Landing Page. El [comentario automático de recuperación](https://github.com/UPC-1ASI0732-202620-9112-ArquiTech/Arquitech-Backend/issues/13#issuecomment-7245998867) registra la disponibilidad recuperada a las 21:24:36 UTC, con enlace a la corrida 67 y resultados HTTP 200 de los tres destinos. El Issue se cerró como completed a las 21:24:38 UTC. Estos eventos prueban la creación del registro de alerta y el cierre automatizado; no prueban que los integrantes hayan recibido correo ni notificaciones externas. La suscripción al repositorio o a los incidentes debe verificarse individualmente.
+
+<p align="center"><img src="assets/chapter-7/continuous-monitoring/tb2-continuous-monitoring-incident.png" width="850" alt="Issue 13 creado automáticamente por github-actions con evidencia estructurada"></p>
+<p align="center"><em>Issue 13 creado automáticamente por github-actions con evidencia estructurada. Fuente: GitHub, evidencia TB2.</em></p>
+
+<p align="center"><img src="assets/chapter-7/continuous-monitoring/tb2-continuous-monitoring-incident-closed.png" width="850" alt="Issue 13 cerrado automáticamente como completado por github-actions"></p>
+<p align="center"><em>Issue 13 cerrado automáticamente como completado por github-actions. Fuente: GitHub, evidencia TB2.</em></p>
+
 
 # Capítulo VIII: Experiment-Driven Development
 
