@@ -11365,9 +11365,10 @@ Las cuentas **educmz** y **BradenGarcia** corresponden a Chacaliaza Minaya, Edua
  
 </p>
 </div>
+
 **Figura 225**  
 _Contribuciones del TB2 en el repositorio Frontend Web._
- 
+
 <p align="center">
   <img src="assets/chapter-8/8.3.3.6-TB2-Web-Contributors.png" width="700" alt="Contribuciones del TB2 en el repositorio Frontend Web">
 </p>
@@ -11387,19 +11388,21 @@ _Contribuciones del TB2 en el repositorio Landing Page._
 <p align="center">
   <img src="assets/chapter-8/8.3.3.6-TB2-Landing-Contributors.png" width="700" alt="Contribuciones del TB2 en el repositorio Landing Page">
 </p>
+
 _Nota._ GitHub Insights Contributors para `main` desde el 12/11/2026, sin commits de fusión: educmz 11 y BradenGarcia 4.
- 
+
 **Figura 228**  
 _Contribuciones del TB2 en el repositorio Backend._
- 
+
 <p align="center">
   <img src="assets/chapter-8/8.3.3.6-TB2-Backend-Contributors.png" width="700" alt="Contribuciones del TB2 en el repositorio Backend">
 </p>
+
 _Nota._ GitHub Insights Contributors para `main` desde el 12/11/2026, sin commits de fusión: educmz 14 y BradenGarcia 1.
- 
+
 **Figura 229**  
 _Pull requests fusionados durante el TB2 en Frontend Web._
- 
+
 <p align="center">
   <img src="assets/chapter-8/8.3.3.6-TB2-Web-Merged-PRs.png" width="760" alt="Pull requests fusionados durante el TB2 en Frontend Web">
 </p>
