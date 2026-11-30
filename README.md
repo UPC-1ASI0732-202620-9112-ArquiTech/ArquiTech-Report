@@ -74,6 +74,7 @@ Quispe Barzola, Fabricio Fabian - U202320442
 |   4.4   | 28/11/2026 | Quispe Barzola, Fabricio Fabian   | <span style="display:block; text-align:justify;">Verificación del entorno público y del escenario ficticio Web, trazabilidad de 65 actividades, revisión heurística y consolidación de la evidencia técnica y audiovisual de TB2.</span>                                                                                                                                                                                                                                                                                                                                   |
 |   4.5   | 28/11/2026 | Quispe Barzola, Fabricio Fabian   | <span style="display:block; text-align:justify;">Consolidación de los diez guiones TB2 en las nueve secciones asignadas, con perfiles de demostración, escenarios y criterios por rol, evidencia técnica de referencia y secuencias audiovisuales.</span>                                                                                                                                                                                                                                                                                                                  |
 |   4.6   | 30/11/2026 | Espino Rossi, Victor Manuel       | <span style="display:block; text-align:justify;">Actualización de 8.3.3.6 Team Collaboration Insights con las contribuciones del TB2 en Frontend Web, Frontend Mobile, Landing Page y Backend (Insights → Contributors y pull requests fusionados desde el 12/11/2026) y renumeración de la figura siguiente.</span>                                                                                                                                                                                                                                                       |
+|   4.7   | 30/11/2026 | Espino Rossi, Victor Manuel       | <span style="display:block; text-align:justify;">Incorporación de la entrega TB2 en el Project Report Collaboration Insights, con las analíticas de colaboración, los pull requests fusionados y los commits por integrante; corrección del número duplicado de la figura de la sesión de Shareback en 8.5.1 y reubicación del salto de página antes de la sección Contenido.</span>                                                                                                                                                                                       |
 
 # Project Report Collaboration Insights
 
@@ -197,8 +198,6 @@ _Commits realizados durante la entrega AV2_
 
 </p>
 
-<div style="page-break-before: always;"></div>
-
 ## Entrega Nº4: TB2
 
 <p align="justify">
@@ -254,6 +253,8 @@ _Commits realizados durante la entrega TB2 por integrante_
   <img src="assets/project-report-collaboration-insights/tb2-commits-bradengarcia.png" alt="Commits de BradenGarcia durante TB2" width="700">
 
 </p>
+
+<div style="page-break-before: always;"></div>
 
 # Contenido
 
