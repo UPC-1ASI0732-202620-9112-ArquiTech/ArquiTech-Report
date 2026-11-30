@@ -202,6 +202,61 @@ _Commits realizados durante la entrega AV2_
 
 <div style="page-break-before: always;"></div>
 
+
+## Entrega Nº4: TB2
+
+<p align="justify">
+
+Durante la entrega TB2, comprendida entre el 12/11/2026 y el 30/11/2026, el equipo actualizó el Project Report con la implementación, la verificación y la validación de las funcionalidades To-Be, y con el cierre del ciclo de experimentación. Las actividades incluyeron la actualización de las pruebas unitarias, de integración, BDD y de sistema, las correcciones de la auditoría UX recibida y los backlogs To-Be; las evidencias de estándares de codificación, calidad y seguridad del código, integración, entrega, despliegue y monitoreo continuos, junto con el resumen GEES y la matriz de evaluación ética y de impacto; el diseño y el registro de las entrevistas de validación To-Be, el análisis de resultados y el video introductorio del producto; y la revisión del diseño experimental, la carátula y el Team Collaboration Insights del TB2.
+
+</p>
+
+<p align="justify">
+
+Los aportes se integraron a la rama principal mediante los pull requests #40 a #44 y #46, además de commits directos sobre `main`, y se registraron en el Registro de Versiones a partir de la versión 4.0. En las analíticas de GitHub, los integrantes se identifican por su usuario: **educmz** (Chacaliaza Minaya, Eduardo Fabian), **BrooklynKarmis** (Quispe Barzola, Fabricio Fabian), **Vmer140** (Espino Rossi, Victor Manuel) y **BradenGarcia** (Garcia Cerpa, Braden Raid). En el periodo, GitHub registra en `main`, sin contar los commits de fusión, 32 commits de educmz, 25 de BrooklynKarmis, 4 de Vmer140 y 3 de BradenGarcia.
+
+</p>
+
+<!-- Numerar en la revisión final de formato -->
+_Analíticas de colaboración durante la entrega TB2_
+
+<p align="center">
+
+  <img src="assets/project-report-collaboration-insights/tb2-contributors.png" alt="Analíticas de colaboración durante TB2" width="600">
+
+</p>
+
+<!-- Numerar en la revisión final de formato -->
+_Pull requests fusionados durante la entrega TB2_
+
+<p align="center">
+
+  <img src="assets/project-report-collaboration-insights/tb2-pull-requests.png" alt="Pull requests fusionados durante TB2" width="700">
+
+</p>
+
+<!-- Numerar en la revisión final de formato -->
+_Commits realizados durante la entrega TB2 por integrante_
+
+<p align="center">
+
+  <img src="assets/project-report-collaboration-insights/tb2-commits-educmz.png" alt="Commits de educmz durante TB2" width="700">
+
+<br><br>
+
+  <img src="assets/project-report-collaboration-insights/tb2-commits-brooklynkarmis.png" alt="Commits de BrooklynKarmis durante TB2" width="700">
+
+<br><br>
+
+  <img src="assets/project-report-collaboration-insights/tb2-commits-vmer140.png" alt="Commits de Vmer140 durante TB2" width="700">
+
+<br><br>
+
+  <img src="assets/project-report-collaboration-insights/tb2-commits-bradengarcia.png" alt="Commits de BradenGarcia durante TB2" width="700">
+
+</p>
+
+
 # Contenido
 
 ## Tabla de contenido
