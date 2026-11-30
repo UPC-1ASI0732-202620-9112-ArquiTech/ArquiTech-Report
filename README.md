@@ -5506,7 +5506,7 @@ PROD_DB_PASSWORD
 
 <p align="justify">
 
-Estas variables se asignan a las propiedades de datasource de Spring Boot en la configuración del entorno de Railway. `JWT_SECRET`, `JWT_EXPIRATION_DAYS`, `CORS_ALLOWED_ORIGINS`, `PORT`, `SHOW_SQL` y `DDL_AUTO` también se gestionan mediante variables de entorno según la configuración del repositorio. `springdoc-openapi` genera la especificación OpenAPI y Swagger UI permite consultar y probar los endpoints una vez desplegado el servicio. El Backend de producción utilizado por los clientes se encuentra en `https://arquitech-backend-production-cfc2.up.railway.app`.
+Estas variables se asignan a las propiedades de datasource de Spring Boot en la configuración del entorno de Railway. `JWT_SECRET`, `JWT_EXPIRATION_DAYS`, `CORS_ALLOWED_ORIGINS`, `PORT`, `SHOW_SQL` y `DDL_AUTO` también se gestionan mediante variables de entorno según la configuración del repositorio. `springdoc-openapi` genera la especificación OpenAPI y Swagger UI permite consultar y probar los endpoints una vez desplegado el servicio. El Backend de producción utilizado por los clientes se encuentra en `https://arquitech-backend-production-295b35f5.up.railway.app`.
 
 </p>
 
@@ -6014,14 +6014,14 @@ En esta sección se evidencia la implementación y el despliegue de la Backend W
 
 **Configuración del despliegue**
 
-| Elemento                   | Valor                                                      |
-| :------------------------- | :--------------------------------------------------------- |
-| Repositorio                | `UPC-1ASI0732-202620-9112-ArquiTech/ArquiTech-Backend`     |
-| Rama desplegada            | `main`                                                     |
-| Directorio raíz del módulo | `arquitech-back-end`                                       |
-| Plataforma                 | Railway                                                    |
-| Base de datos              | MySQL (servicio administrado en el mismo proyecto)         |
-| URL del servicio           | `https://arquitech-backend-production-cfc2.up.railway.app` |
+| Elemento                   | Valor                                                          |
+| :------------------------- | :------------------------------------------------------------- |
+| Repositorio                | `UPC-1ASI0732-202620-9112-ArquiTech/ArquiTech-Backend`         |
+| Rama desplegada            | `main`                                                         |
+| Directorio raíz del módulo | `arquitech-back-end`                                           |
+| Plataforma                 | Railway                                                        |
+| Base de datos              | MySQL (servicio administrado en el mismo proyecto)             |
+| URL del servicio           | `https://arquitech-backend-production-295b35f5.up.railway.app` |
 
 <br>
 
@@ -6128,10 +6128,10 @@ La especificación se obtiene de los contratos vigentes del Backend durante la e
 
 **Endpoints de acceso a la documentación**
 
-| Recurso                           | URL                                                                            |
-| --------------------------------- | ------------------------------------------------------------------------------ |
-| Swagger UI (interfaz interactiva) | https://arquitech-backend-production-cfc2.up.railway.app/swagger-ui/index.html |
-| Especificación OpenAPI (JSON)     | https://arquitech-backend-production-cfc2.up.railway.app/v3/api-docs           |
+| Recurso                           | URL                                                                                |
+| --------------------------------- | ---------------------------------------------------------------------------------- |
+| Swagger UI (interfaz interactiva) | https://arquitech-backend-production-295b35f5.up.railway.app/swagger-ui/index.html |
+| Especificación OpenAPI (JSON)     | https://arquitech-backend-production-295b35f5.up.railway.app/v3/api-docs           |
 
 <br> <div style="text-align: justify;"> <p align="justify">
 
@@ -7266,7 +7266,7 @@ La [Landing pública](https://upc-1asi0732-202620-9112-arquitech.github.io/Arqui
 | ------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Landing (GitHub Pages)    | Código local <code>e98f2b3</code>. Portada ES/EN, plan SaaS único con condiciones por acordar y correo público <code>contacto@arquitech.com</code>. «Iniciar sesión» lleva al Web. La portada ofrece contacto. Para inspeccionar la demostración segmentada, abrir <code>/experimento/ec10?testVariant=B</code>. A usa <code>testVariant=A</code>. B explica que el formulario prepara un correo. Detener el guion antes de abrir el cliente.                                                                                                       |
 | Web aislado               | Código <code>fad5f76</code>. En una copia temporal, instalar con <code>npm ci</code> y ejecutar <code>npm start -- --configuration development --host 127.0.0.1 --port 4281</code>. Abrir [Inicio de sesión local](http://127.0.0.1:4281/login) y usar «Modo demostración». Las cuentas ficticias de Supervisor Carlos Mendoza y Contratante María Salazar tienen asignadas las obras 1 y 3. La barra superior permite cambiar a «Vista mejorada». También se puede abrir <code>/projects/{id}/experiments/ECxx</code> para el módulo experimental. |
-| Web y Backend desplegados | Web de producción configura Railway <code>/api/v1</code> con mock desactivado. Backend local <code>f59de5a</code>. La API usa JWT y comprueba rol y asignación. Su [OpenAPI](https://arquitech-backend-production-cfc2.up.railway.app/v3/api-docs) expone las rutas de sincronización offline. Para un recorrido autenticado usar una cuenta y obra de QA entregadas por el equipo. Las escrituras de la grabación se ensayan en el mock o un API de QA aislado.                                                                                    |
+| Web y Backend desplegados | Web de producción configura Railway <code>/api/v1</code> con mock desactivado. Backend local <code>f59de5a</code>. La API usa JWT y comprueba rol y asignación. Su [OpenAPI](https://arquitech-backend-production-295b35f5.up.railway.app/v3/api-docs) expone las rutas de sincronización offline. Para un recorrido autenticado usar una cuenta y obra de QA entregadas por el equipo. Las escrituras de la grabación se ensayan en el mock o un API de QA aislado.                                                                                    |
 | Android                   | APK de CI del commit <code>03e35ca</code>, versión 1.0.1, compilación 3. Consume Railway por defecto y permite <code>--dart-define=API_BASE_URL=…</code> al compilar para QA. Android necesita un API compatible. El mock Web conserva los datos en el navegador. Para repetir los resultados desde Android hay que cargar los datos de referencia en un API aislado o preparar las respuestas de la obra de QA autorizada.                                                                                                                         |
 
 <p align="justify">
