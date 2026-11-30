@@ -578,6 +578,9 @@ En el siguiente cuadro se describe las acciones realizadas y enunciados de concl
 <strong>AV2:</strong> Durante el AV2, diseñó las medidas, condiciones, cálculos de escala, métodos y KPIs de los experimentos (8.2.3 a 8.2.7), elaboró las To-Be User Stories y el To-Be Product Backlog con trazabilidad en Trello, y documentó la ejecución de EC01–EC10 en Web, Mobile y Landing Page junto con el análisis de resultados (8.3 y 8.4.1). Actuó con responsabilidad profesional al distinguir la evidencia técnica obtenida con agentes y emuladores de la evidencia con usuarios, declarar el apoyo de modelos de IA en la ejecución y no presentar como aceptadas hipótesis sin evidencia suficiente.
 
 <br><br>
+<strong>TB2:</strong> Durante el TB2, estandarizó la verificación de las convenciones de código y la plantilla de Pull Requests con aprobación independiente, incorporó análisis de duplicación y auditorías de dependencias en los cuatro repositorios, migró el Backend a Spring Boot 4 para atender advertencias de seguridad, conservó los artefactos de compilación de cada producto y documentó el despliegue, el monitoreo, el resumen GEES y la Matriz de Evaluación Ética y de Impacto. Actuó con responsabilidad profesional al restablecer el Backend en producción corrigiendo la causa del fallo antes de declararlo operativo y al dejar constancia de los riesgos residuales y de que las aprobaciones registradas no certifican la totalidad del código.
+
+<br><br>
 <strong>Quispe Barzola, Fabricio Fabian</strong><br>
 <strong>AV1:</strong> Desarrolló el diseño, registro y análisis de entrevistas, User Stories, Software Object-Oriented Design, Database Design y Software Configuration Management. La realización de entrevistas permitió obtener información directamente de los segmentos objetivo y reducir decisiones basadas en suposiciones. Asimismo, la definición de requisitos, modelos de datos y prácticas de configuración contribuyó a una documentación responsable y trazable del sistema.
 
@@ -586,6 +589,9 @@ En el siguiente cuadro se describe las acciones realizadas y enunciados de concl
 
 <br><br>
 <strong>AV2:</strong> Durante el AV2, ejecutó el análisis estático, la evaluación de seguridad y la revisión de Pull Requests (6.2), implementó el monitoreo continuo de disponibilidad con alertas y notificaciones mediante GitHub Actions e Issues (7.4) y elaboró el Web and Mobile Tracking Plan (8.2.8). Actuó con responsabilidad profesional al reportar con transparencia las limitaciones de la verificación, como la ausencia de aprobaciones humanas en los Pull Requests, y al diseñar un seguimiento sin proveedores externos de analítica que registra solo las señales necesarias.
+
+<br><br>
+<strong>TB2:</strong> Durante el TB2, actualizó el diseño y el registro de las entrevistas de validación (6.3), consolidó la metodología y los guiones de la validación To-Be (8.3.4), incorporó las verificaciones del TB2 al análisis de resultados de EC01–EC10 (8.4.1) y preparó los guiones del About-the-Product Intro Video y de la validación de la aplicación móvil. Actuó con responsabilidad profesional al declarar que, al cierre de la entrega, no existían entrevistas To-Be con asignación experimental, sin presentar recorridos asistidos por IA ni sesiones planificadas como evidencia de usuarios.
 
 <br><br>
 
@@ -599,6 +605,9 @@ En el siguiente cuadro se describe las acciones realizadas y enunciados de concl
 <strong>AV2:</strong> Durante el AV2, diseñó las entrevistas de validación con supervisores y contratantes (6.3) y elaboró la auditoría de experiencia de usuario realizada al producto SEMS de la startup Energix, así como el análisis de la auditoría recibida por ArquiTech con su resumen de modificaciones (6.4). Actuó con responsabilidad profesional al evaluar el trabajo de otro equipo con criterios objetivos y al registrar los hallazgos recibidos junto con su plan de corrección.
 
 <br><br>
+<strong>TB2:</strong> Durante el TB2, revisó el diseño experimental (8.1 y 8.2), verificó los cálculos de escala y contrastó la escala diseñada con la ejecutada, corrigió la regla de confianza del Question Backlog re-puntuado (8.4.2), ajustó la carátula a los campos del enunciado y documentó la colaboración del TB2 en 8.3.3.6 y en el Project Report Collaboration Insights. Además, configuró el nuevo proyecto de Railway del Backend con su base de datos, variables y dominio. Actuó con responsabilidad profesional al establecer que el tamaño de muestra efectivo con usuarios era cero, en lugar de tratar recorridos técnicos como participantes, y al describir con transparencia cómo se distribuyeron las contribuciones de código del equipo.
+
+<br><br>
 
 <strong>Garcia Cerpa, Braden Raid</strong><br>
 <strong>AV1:</strong> Elaboró As-is Scenario Mapping, Ubiquitous Language, To-Be Scenario Mapping, Style Guidelines, Information Architecture y Video About-the-Product. Estas actividades contribuyeron a mantener una comunicación clara y sin ambigüedades dentro del proyecto, así como a diseñar una experiencia comprensible y consistente para los usuarios, considerando principios de accesibilidad, claridad de información y comunicación responsable del producto.
@@ -608,6 +617,9 @@ En el siguiente cuadro se describe las acciones realizadas y enunciados de concl
 
 <br><br>
 <strong>AV2:</strong> Durante el AV2, elaboró la planificación de experimentos del Capítulo VIII (As-Is Summary, Raw Material, Experiment-Ready Questions, Question Backlog y Experiment Cards), así como las Hypotheses y las Domain Business Metrics; además, re-priorizó el Question Backlog con los resultados de los experimentos (8.4.2), documentó la sesión de Shareback y el Learning Workflow (8.5.1) consolidó el Registro de Versiones, el Student Outcome y el Collaboration Insights del informe, y realizó y analizó la entrevista de validación con un supervisor de obra (6.3.2 y 6.3.3). Actuó con responsabilidad profesional al diferenciar las metas propuestas de los resultados observados, acompañar cada hipótesis con su hipótesis nula, exigir datos ficticios y consentimiento de los participantes, y limitar las Experiment Cards a métricas definidas previamente para evitar decisiones basadas en métricas de vanidad.
+
+<br><br>
+<strong>TB2:</strong> Durante el TB2, actualizó las pruebas unitarias, de integración, BDD y de sistema (6.1.1 a 6.1.4); corrigió en Frontend Web y Landing Page los 26 hallazgos de la auditoría UX recibida, empezando por los cinco de severidad 3, cada uno con su commit (6.4.2.4); incorporó escenarios BDD To-Be en el Backend; y actualizó las historias de usuario TB-HU11 a TB-HU13, el Product Backlog, el Sprint Backlog y las evidencias de implementación To-Be (8.3.1 a 8.3.3.4). Actuó con responsabilidad profesional al atender la retroalimentación de otro equipo con correcciones trazables y verificadas con pruebas, en particular al impedir que las acciones de ensayo de la vista mejorada modificaran el inventario y la asistencia reales.
 
 </td>
 
@@ -622,6 +634,10 @@ En el siguiente cuadro se describe las acciones realizadas y enunciados de concl
 <br><br>
 
 <strong>AV2:</strong> Durante el AV2, el equipo aplicó un ciclo de experimentación con responsabilidad profesional: definió hipótesis falsables acompañadas de su hipótesis nula, métricas predefinidas y ejecuciones trazables; distinguió con transparencia la evidencia técnica de la evidencia con usuarios; declaró el apoyo de herramientas de IA; y sometió el producto a análisis estático y auditorías de experiencia de usuario, reconociendo sus limitaciones en lugar de presentar resultados no sustentados.
+
+<br><br>
+
+<strong>TB2:</strong> Durante el TB2, el equipo cerró el ciclo de retroalimentación: corrigió los 26 hallazgos de la auditoría recibida, incorporó aprobaciones independientes en los Pull Requests, auditorías automáticas de dependencias y monitoreo con registro de incidentes, y documentó la evaluación ética del producto en las siete dimensiones del Anexo F. También mantuvo la distinción entre evidencia técnica y evidencia con usuarios, reconociendo que no se realizaron entrevistas To-Be con asignación experimental. El equipo concluye que la responsabilidad profesional incluye corregir lo que otros detectan, dejar constancia de los riesgos residuales y no presentar como validado lo que solo se verificó técnicamente.
 
   </td>
 </tr>
@@ -648,6 +664,9 @@ En el siguiente cuadro se describe las acciones realizadas y enunciados de concl
 <strong>AV2:</strong> Durante el AV2, el análisis de resultados permitió emitir juicios sobre el impacto económico y social de las funcionalidades To-Be: identificó que las mejoras técnicas verificadas aún no demuestran ahorro de costos ni cambios de comportamiento, y priorizó repetir los experimentos con supervisores y contratantes antes de asumir beneficios para las pymes constructoras.
 
 <br><br>
+<strong>TB2:</strong> Durante el TB2, el resumen GEES y la Matriz de Evaluación Ética y de Impacto le permitieron emitir juicios sobre los efectos de ArquiTech en las dimensiones global, económica, ambiental y social, distinguiendo las capacidades documentadas de los beneficios potenciales aún no medidos, como el ahorro operativo o la reducción del uso de papel. La eliminación de vulnerabilidades en las dependencias de producción y el monitoreo con registro de incidentes consideraron el impacto que una brecha de seguridad o una caída del servicio tendría sobre supervisores y contratantes.
+
+<br><br>
 
 <strong>Quispe Barzola, Fabricio Fabian</strong><br>
 <strong>AV1:</strong> Mediante las entrevistas y el análisis de los datos obtenidos de los usuarios, identificó problemas relacionados con duplicidad de información, retrasos en reportes y dificultades de coordinación. Estos hallazgos permiten emitir juicios sobre el impacto social y económico de la solución, debido a que una gestión más eficiente puede reducir pérdidas de tiempo, errores administrativos y decisiones basadas en información desactualizada.
@@ -657,6 +676,9 @@ En el siguiente cuadro se describe las acciones realizadas y enunciados de concl
 
 <br><br>
 <strong>AV2:</strong> Durante el AV2, el análisis de seguridad y de dependencias y el monitoreo continuo permitieron evaluar el impacto de las vulnerabilidades y de la indisponibilidad del servicio sobre los usuarios que dependen de la información de la obra, mientras que el tracking plan sin servicios de terceros consideró la privacidad de los datos de los participantes.
+
+<br><br>
+<strong>TB2:</strong> Durante el TB2, la consolidación de los resultados y la planificación de la validación To-Be le permitieron juzgar qué impactos pueden afirmarse y cuáles requieren evidencia con usuarios: las mejoras técnicas verificadas todavía no demuestran reducción de costos ni cambios de comportamiento, por lo que los guiones priorizan observar a supervisores y contratantes en sus tareas habituales y explorar con los decisores la disposición de pago de las pymes constructoras (Q12).
 
 <br><br>
 
@@ -670,6 +692,9 @@ En el siguiente cuadro se describe las acciones realizadas y enunciados de concl
 <strong>AV2:</strong> Durante el AV2, las entrevistas de validación y las auditorías de experiencia de usuario permitieron emitir juicios sobre la accesibilidad y facilidad de uso del producto para usuarios con distinta experiencia digital, priorizando los hallazgos de mayor severidad por su impacto en la adopción.
 
 <br><br>
+<strong>TB2:</strong> Durante el TB2, el contraste entre la escala diseñada y la ejecutada le permitió juzgar que ningún impacto económico de H01–H10 puede afirmarse todavía y que F01 y F02 requieren fijar una tarifa horaria de referencia antes de estimar el ahorro para las pymes constructoras. Esta decisión evita trasladar a los usuarios y al negocio resultados obtenidos con perfiles sintéticos y un emulador.
+
+<br><br>
 
 <strong>Garcia Cerpa, Braden Raid</strong><br>
 <strong>AV1:</strong> A través del As-is Scenario Mapping y To-Be Scenario Mapping, comparó la situación actual con la experiencia propuesta mediante ArquiTech. Esta comparación permitió identificar posibles mejoras en la eficiencia operativa y en la reducción del uso de documentos físicos, considerando tanto el impacto económico como el ambiental asociado a la digitalización de procesos. Asimismo, las decisiones de Information Architecture y Style Guidelines contribuyeron a considerar el impacto social de ofrecer una plataforma comprensible y accesible para diferentes tipos de usuarios.
@@ -679,6 +704,9 @@ En el siguiente cuadro se describe las acciones realizadas y enunciados de concl
 
 <br><br>
 <strong>AV2:</strong> Durante el AV2, priorizó el Question Backlog con criterios de confianza, riesgo, impacto e interés, y definió para cada hipótesis una métrica de negocio y otra financiera. Esto le permitió emitir juicios sobre el impacto económico de ArquiTech para las pymes constructoras, como horas administrativas, reprocesos y costo de adquisición de clientes, y sobre su impacto social, al priorizar la transparencia y autonomía del contratante y una adopción accesible para usuarios con distinta experiencia digital.
+
+<br><br>
+<strong>TB2:</strong> Durante el TB2, las correcciones de la auditoría consideraron el impacto social y económico de la experiencia de uso: impedir que las acciones de ensayo alteren el inventario y la asistencia reales protege la información de la que dependen las decisiones de compra y de personal, mientras que la adaptación de las tablas a pantallas móviles y la consistencia del idioma facilitan el uso en obra a usuarios con distinta experiencia digital.
 
   </td>
 
