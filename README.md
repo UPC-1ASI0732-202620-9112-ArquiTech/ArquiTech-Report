@@ -77,6 +77,7 @@ Quispe Barzola, Fabricio Fabian - U202320442
 |   4.7   | 30/11/2026 | Espino Rossi, Victor Manuel       | <span style="display:block; text-align:justify;">Incorporación de la entrega TB2 en el Project Report Collaboration Insights, con las analíticas de colaboración, los pull requests fusionados y los commits por integrante; corrección del número duplicado de la figura de la sesión de Shareback en 8.5.1 y reubicación del salto de página antes de la sección Contenido.</span>                                                                                                                                                                                       |
 |   4.8   | 30/11/2026 | Espino Rossi, Victor Manuel       | <span style="display:block; text-align:justify;">Actualización del Student Outcome con las acciones y conclusiones del TB2 para los criterios 4.c.1 y 4.c.2, y de Conclusiones y recomendaciones con los resultados del TB2 y un roadmap de recomendaciones a corto y mediano plazo y acciones continuas.</span>                                                                                                                                                                                                                                                           |
 |   4.9   | 30/11/2026 | Espino Rossi, Victor Manuel       | <span style="display:block; text-align:justify;">Actualización del URL del Backend en las secciones que describen el servicio vigente (5.1, 5.2.6, 5.2.7 y 6.4.2.4), conservando el URL anterior en las comprobaciones fechadas.</span>                                                                                                                                                                                                                                                                                                                                    |
+|  4.10   | 30/11/2026 | Espino Rossi, Victor Manuel       | <span style="display:block; text-align:justify;">Incorporación de los videos de exposición del TB1 y del AV2 en el Anexo A.</span>                                                                                                                                                                                                                                                                                                                                                                                                                                         |
 
 # Project Report Collaboration Insights
 
@@ -12378,3 +12379,25 @@ Como parte de la evidencia correspondiente a la entrega AV1, se adjunta el video
 
 **Video de exposición AV1:**  
 [Exposición AV1 - ArquiTech](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202324129_upc_edu_pe/IQAteMEhdDXvRII5ZZIUJt5HARPw9vKVyiVNZ9BKVGfd1Ow?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=334kqs)
+
+### TB1 - Trabajo Parcial
+
+<p align="justify">
+
+Como parte de la evidencia correspondiente a la entrega TB1, se adjunta el video de exposición del proyecto ArquiTech, en el cual se presentan los principales resultados desarrollados durante el Trabajo Parcial.
+
+</p>
+
+**Video de exposición TB1:**  
+[Exposición TB1 - ArquiTech](https://youtu.be/IB0OU1pztM8)
+
+### AV2 - Avance 2
+
+<p align="justify">
+
+Como parte de la evidencia correspondiente a la entrega AV2, se adjunta el video de exposición del proyecto ArquiTech, en el cual se presentan los principales avances desarrollados durante esta etapa del proyecto.
+
+</p>
+
+**Video de exposición AV2:**  
+[Exposición AV2 - ArquiTech](https://youtu.be/YmYAtcxGM_M)
