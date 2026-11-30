@@ -75,6 +75,7 @@ Quispe Barzola, Fabricio Fabian - U202320442
 |   4.5   | 28/11/2026 | Quispe Barzola, Fabricio Fabian   | <span style="display:block; text-align:justify;">Consolidación de los diez guiones TB2 en las nueve secciones asignadas, con perfiles de demostración, escenarios y criterios por rol, evidencia técnica de referencia y secuencias audiovisuales.</span>                                                                                                                                                                                                                                                                                                                  |
 |   4.6   | 30/11/2026 | Espino Rossi, Victor Manuel       | <span style="display:block; text-align:justify;">Actualización de 8.3.3.6 Team Collaboration Insights con las contribuciones del TB2 en Frontend Web, Frontend Mobile, Landing Page y Backend (Insights → Contributors y pull requests fusionados desde el 12/11/2026) y renumeración de la figura siguiente.</span>                                                                                                                                                                                                                                                       |
 |   4.7   | 30/11/2026 | Espino Rossi, Victor Manuel       | <span style="display:block; text-align:justify;">Incorporación de la entrega TB2 en el Project Report Collaboration Insights, con las analíticas de colaboración, los pull requests fusionados y los commits por integrante; corrección del número duplicado de la figura de la sesión de Shareback en 8.5.1 y reubicación del salto de página antes de la sección Contenido.</span>                                                                                                                                                                                       |
+|   4.8   | 30/11/2026 | Espino Rossi, Victor Manuel       | <span style="display:block; text-align:justify;">Actualización del Student Outcome con las acciones y conclusiones del TB2 para los criterios 4.c.1 y 4.c.2, y de Conclusiones y recomendaciones con los resultados del TB2 y un roadmap de recomendaciones a corto y mediano plazo y acciones continuas.</span>                                                                                                                                                                                                                                                           |
 
 # Project Report Collaboration Insights
 
@@ -12249,6 +12250,18 @@ En relación con el impacto de la solución, la centralización y digitalizació
 La aplicación del enfoque Experiment-Driven Product Development permitió convertir las assumptions y knowledge gaps del producto en doce preguntas priorizadas, diez Experiment Cards con hipótesis falsables y un catálogo de métricas de negocio y financieras definido antes de experimentar, junto con un plan de tracking implementado en Web y Mobile. El re-scoring del Question Backlog y la Shareback Session coincidieron en que la plataforma demostró capacidades técnicas verificables, pero que todavía no existe evidencia suficiente para afirmar cambios en el comportamiento de los usuarios ni en los costos. Por ello, la siguiente iteración prioriza corregir los defectos observados en EC05, EC07 y EC10, medir con supervisores y contratantes y registrar costos.
 
 </p>
+
+<p align="justify">
+
+Durante el TB2, el equipo atendió la retroalimentación recibida y fortaleció las prácticas de ingeniería del producto. Se corrigieron los 26 hallazgos de la auditoría UX recibida, verificados con pruebas e integrados mediante Pull Requests; se incorporaron análisis de duplicación y auditorías de dependencias en los cuatro repositorios, que en `main` no registran vulnerabilidades en las dependencias de producción de Frontend Web y Landing Page ni hallazgos en las auditorías OSV de Frontend Mobile y Backend; se estandarizó la plantilla de Pull Requests con aprobación independiente; y se conservaron los artefactos de compilación de cada producto como candidatos de entrega. El Backend migró a Spring Boot 4 para atender advertencias de seguridad y, tras restablecerse en un nuevo proyecto de Railway, el Frontend Web y la aplicación móvil se alinearon con su nuevo dominio. El monitoreo programado registró un incidente de disponibilidad de la Landing Page y su posterior recuperación.
+
+</p>
+<p align="justify">
+
+En relación con las hipótesis, el TB2 no modificó el estado de H01–H10. La escala efectiva con usuarios sigue siendo cero, porque la evidencia disponible corresponde a recorridos asistidos por IA, perfiles sintéticos, un emulador y sesiones automatizadas, y las entrevistas To-Be se diseñaron sin llegar a ejecutarse con asignación experimental. Por ello, el Problem Statement y las assumptions sobre centralización y transparencia se mantienen respaldados por las entrevistas, mientras que los criterios de éxito de las Hypothesis Statements siguen pendientes de medición. El resumen GEES y la Matriz de Evaluación Ética y de Impacto complementan esta conclusión al distinguir las capacidades documentadas de los beneficios económicos, sociales y ambientales que todavía deben cuantificarse.
+
+</p>
+
 <p align="justify">
 
 Finalmente, ArquiTech cuenta con una base funcional y con una primera evaluación técnica A/B trazable: Web completó 132 recorridos autónomos (100 correctos y 32 incorrectos), EC08 verificó la sincronización íntegra de 40 borradores sin duplicados en Android con un backend aislado y EC10 aprobó 422 verificaciones posteriores a la corrección de tres defectos de navegación. Estos resultados acreditan funcionalidades e incidencias observadas, pero no reemplazan la validación de las hipótesis con las unidades de medición previstas. Los siguientes incrementos deben resolver Q11, completar las sesiones con participantes y el seguimiento operativo de incidencias, y obtener evidencia comparable para los indicadores todavía pendientes, especialmente M04, M06, M08, M10, M11 y F01–F03.
@@ -12258,15 +12271,23 @@ Finalmente, ArquiTech cuenta con una base funcional y con una primera evaluació
 
 **Recomendaciones**
 
-- Repetir EC04, EC05, EC06 y EC07 con supervisores y contratantes, con la unidad de análisis y la escala definidas en 8.2.5, y registrar los costos necesarios para F01–F03 antes de aceptar o refutar H01–H10.
-- Ampliar las entrevistas de validación a más supervisores y a contratantes, incorporando las preguntas exploratorias Q11 y Q12, y resolver Q11 antes de repetir EC08.
+**Corto plazo (siguiente iteración)**
+
+- Ejecutar las entrevistas To-Be planificadas en 8.3.4 con supervisores y contratantes, incorporando Q11 y Q12, y resolver Q11 antes de repetir EC08.
+- Fijar la tarifa horaria de referencia de 8.2.2 para poder calcular F01 y F02.
+- Repetir EC04, EC05, EC06 y EC07 con la unidad de análisis y la escala definidas en 8.2.5, y registrar los costos necesarios para F01–F03 antes de aceptar o refutar H01–H10.
+- Configurar reglas de protección de rama en `main` que exijan aprobación y CI satisfactoria antes de integrar, y condicionar el despliegue automático del Backend en Railway a la finalización satisfactoria del CI.
+
+**Mediano plazo**
+
 - Instrumentar la recepción y calificación de las solicitudes de demostración de la Landing Page para medir M11 y F03 en el Test A/B comercial de EC10.
-- Implementar primero las modificaciones de severidad 3 de la auditoría recibida (6.4.2.4) y registrar el commit o Pull Request de cada corrección.
-- Actualizar las dependencias de producción del Frontend Web y de la Landing Page con vulnerabilidades confirmadas, aplicar el formato definido con Prettier y refactorizar los flujos CRUD con mayor duplicación.
-- Incorporar la revisión por pares obligatoria en los Pull Requests y protecciones sobre main, y condicionar el despliegue automático del Backend en Railway a la finalización satisfactoria del CI.
-- Acreditar la ejecución programada del monitoreo continuo y ampliar sus alertas y notificaciones a partir de la política de incidentes con GitHub Issues.
 - Implementar un entorno aislado de pruebas para los escenarios E2E, de manera que puedan ejecutarse de forma automatizada sin utilizar datos compartidos del Backend productivo.
-- Definir una estrategia de distribución para la aplicación Mobile que permita conservar versiones del APK y, posteriormente, evaluar un mecanismo controlado de publicación.
+- Definir una estrategia de distribución para la aplicación móvil a partir de los artefactos de APK conservados en CI y evaluar un mecanismo controlado de publicación.
+- Medir el consumo de infraestructura y los tiempos y costos operativos en uso real para cuantificar los indicadores del resumen GEES.
+
+**Continuo**
+
+- Mantener la revisión independiente de Pull Requests, las auditorías de dependencias y el monitoreo con registro de incidentes en cada cambio.
 - Mantener sincronizados el Product Backlog, el Question Backlog, la documentación técnica y el estado real de los repositorios a medida que se obtengan nuevos resultados de validación.
 - Utilizar los resultados de los siguientes experimentos para repriorizar el Product Backlog y definir el Roadmap de ArquiTech con base en evidencia sobre el valor para los usuarios y la viabilidad del modelo de negocio.
 
