@@ -723,6 +723,10 @@ En el siguiente cuadro se describe las acciones realizadas y enunciados de concl
 
 <strong>AV2:</strong> Durante el AV2, el equipo emitió juicios informados al vincular cada experimento con métricas de negocio y financieras, lo que permitió evaluar el impacto económico esperado para las pymes constructoras, el impacto social de la transparencia hacia los contratantes y la importancia de la privacidad y la disponibilidad del servicio. Asimismo, reconoció que estos impactos solo podrán afirmarse cuando los experimentos se repitan con usuarios reales y se midan sus costos.
 
+<br><br>
+
+<strong>TB2:</strong> Durante el TB2, el equipo complementó sus juicios con el resumen GEES y la Matriz de Evaluación Ética y de Impacto, que relacionan las funcionalidades de ArquiTech con estándares de referencia y con los riesgos para supervisores, contratantes y trabajadores de obra. Las correcciones de la auditoría y la eliminación de vulnerabilidades en las dependencias redujeron riesgos concretos para los datos y las decisiones de obra. Sin embargo, el equipo mantiene que los beneficios económicos y ambientales esperados solo podrán afirmarse cuando se midan costos, tiempos y consumo con usuarios reales.
+
   </td>
 </tr>
 
