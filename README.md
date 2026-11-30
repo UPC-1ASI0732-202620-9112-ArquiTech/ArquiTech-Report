@@ -11983,7 +11983,7 @@ El Learning Workflow describe cómo fluye el conocimiento en el ciclo Experiment
 | Insumos revisados | Sección 8.4.1 integrada mediante el [Pull Request #34](https://github.com/educmz/ArquiTech-Report/pull/34) y sección 8.4.2 con el Question Backlog re-puntuado.                     |
 | Agenda            | 1) Resultados por experimento y limitaciones de la evidencia. 2) Nuevas prioridades del Question Backlog. 3) Decisiones por experimento. 4) Responsables de la siguiente iteración. |
 
-**Figura 232**  
+**Figura 233**  
 _Sesión de Shareback del equipo ArquiTech en Google Meet_
 
 <p align="center">
