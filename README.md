@@ -68,15 +68,12 @@ Quispe Barzola, Fabricio Fabian - U202320442
 |  3.13   | 11/11/2026 | Chacaliaza Minaya, Eduardo Fabian | <span style="display:block; text-align:justify;">Incorporación de evidencias visuales en las secciones 8.3.3.2 Implemented To-Be Landing Page Evidence, 8.3.3.3 Implemented To-Be Frontend-Web Application Evidence y 8.3.3.4 Implemented To-Be Native-Mobile Application Evidence, con la actualización de la numeración de figuras y sus referencias.</span>                                                                                                                                                                                                             |
 |  3.14   | 11/11/2026 | Garcia Cerpa, Braden Raid         | <span style="display:block; text-align:justify;">Ejecución y registro de la entrevista de validación con un supervisor de obra (6.3.2), evaluación según heurísticas de sus resultados (6.3.3) y formato aplicado en 6.3.1; actualización del índice, las Conclusiones y el Student Outcome, y corrección de la carátula.</span>                                                                                                                                                                                                                                           |
 |   4.0   | 27/11/2026 | Garcia Cerpa, Braden Raid         | <span style="display:block; text-align:justify;">Entrega TB2 (Integrante 1): actualización de 6.1.1 a 6.1.4 con las pruebas unitarias, de integración, BDD y de sistema de las mejoras To-Be y de las correcciones de la auditoría; 6.4.2.4 con los 26 hallazgos corregidos y sus commits; 8.3.1 con TB-HU11 a TB-HU13 y criterios derivados de la auditoría; 8.3.2 con la repriorización TB2; 8.3.3.1 con el Sprint Backlog TB2; y 8.3.3.2 a 8.3.3.4 con nuevas evidencias.</span>                                                                                        |
-
-| 4.1 | 27/11/2026 | Espino Rossi, Victor Manuel | <span style="display:block; text-align:justify;">Revisión de las secciones 8.1.1 a 8.2.7 y de los cálculos de 8.2.5, con la incorporación del contraste entre la escala diseñada y la escala ejecutada; corrección de la regla de confianza en 8.4.2; corrección del formato del Registro de Versiones y del rango de versiones del AV2 en el Project Report Collaboration Insights; y actualización de las referencias de PRODUCE, INEI y Swan et al. en la Bibliografía.</span> |
-
-| 4.2 | 28/11/2026 | Espino Rossi, Victor Manuel | <span style="display:block; text-align:justify;">Ajuste de la carátula a los campos del enunciado (universidad, código y nombre completo del curso), incorporación del URL del repositorio en el Project Report Collaboration Insights y corrección de la entrada Conclusiones en la tabla de contenido.</span> |
-
-| 4.3 | 28/11/2026 | Quispe Barzola, Fabricio Fabian | <span style="display:block; text-align:justify;">Consolidación documental de la entrega TB2 (Integrante 3): planificación y registros de entrevistas en 6.3.1 a 6.3.3, validación móvil complementaria de S01, recorridos cualitativos To-Be y trazabilidad en 8.3.4 y 8.4.1, y preparación de About-the-Product Intro Video y Video App Validation.</span> |
-| 4.4 | 28/11/2026 | Quispe Barzola, Fabricio Fabian | <span style="display:block; text-align:justify;">Verificación del entorno público y del escenario ficticio Web, trazabilidad de 65 actividades, revisión heurística y consolidación de la evidencia técnica y audiovisual de TB2.</span> |
-| 4.5 | 28/11/2026 | Quispe Barzola, Fabricio Fabian | <span style="display:block; text-align:justify;">Consolidación de los diez guiones TB2 en las nueve secciones asignadas, con perfiles de demostración, escenarios y criterios por rol, evidencia técnica de referencia y secuencias audiovisuales.</span> |
-| 4.6 | 30/11/2026 | Espino Rossi, Victor Manuel | <span style="display:block; text-align:justify;">Actualización de 8.3.3.6 Team Collaboration Insights con las contribuciones del TB2 en Frontend Web, Frontend Mobile, Landing Page y Backend (Insights → Contributors y pull requests fusionados desde el 12/11/2026) y renumeración de la figura siguiente.</span> |
+|   4.1   | 27/11/2026 | Espino Rossi, Victor Manuel       | <span style="display:block; text-align:justify;">Revisión de las secciones 8.1.1 a 8.2.7 y de los cálculos de 8.2.5, con la incorporación del contraste entre la escala diseñada y la escala ejecutada; corrección de la regla de confianza en 8.4.2; corrección del formato del Registro de Versiones y del rango de versiones del AV2 en el Project Report Collaboration Insights; y actualización de las referencias de PRODUCE, INEI y Swan et al. en la Bibliografía.</span>                                                                                          |
+|   4.2   | 28/11/2026 | Espino Rossi, Victor Manuel       | <span style="display:block; text-align:justify;">Ajuste de la carátula a los campos del enunciado (universidad, código y nombre completo del curso), incorporación del URL del repositorio en el Project Report Collaboration Insights y corrección de la entrada Conclusiones en la tabla de contenido.</span>                                                                                                                                                                                                                                                            |
+|   4.3   | 28/11/2026 | Quispe Barzola, Fabricio Fabian   | <span style="display:block; text-align:justify;">Consolidación documental de la entrega TB2 (Integrante 3): planificación y registros de entrevistas en 6.3.1 a 6.3.3, validación móvil complementaria de S01, recorridos cualitativos To-Be y trazabilidad en 8.3.4 y 8.4.1, y preparación de About-the-Product Intro Video y Video App Validation.</span>                                                                                                                                                                                                                |
+|   4.4   | 28/11/2026 | Quispe Barzola, Fabricio Fabian   | <span style="display:block; text-align:justify;">Verificación del entorno público y del escenario ficticio Web, trazabilidad de 65 actividades, revisión heurística y consolidación de la evidencia técnica y audiovisual de TB2.</span>                                                                                                                                                                                                                                                                                                                                   |
+|   4.5   | 28/11/2026 | Quispe Barzola, Fabricio Fabian   | <span style="display:block; text-align:justify;">Consolidación de los diez guiones TB2 en las nueve secciones asignadas, con perfiles de demostración, escenarios y criterios por rol, evidencia técnica de referencia y secuencias audiovisuales.</span>                                                                                                                                                                                                                                                                                                                  |
+|   4.6   | 30/11/2026 | Espino Rossi, Victor Manuel       | <span style="display:block; text-align:justify;">Actualización de 8.3.3.6 Team Collaboration Insights con las contribuciones del TB2 en Frontend Web, Frontend Mobile, Landing Page y Backend (Insights → Contributors y pull requests fusionados desde el 12/11/2026) y renumeración de la figura siguiente.</span>                                                                                                                                                                                                                                                       |
 
 # Project Report Collaboration Insights
 
@@ -202,7 +199,6 @@ _Commits realizados durante la entrega AV2_
 
 <div style="page-break-before: always;"></div>
 
-
 ## Entrega Nº4: TB2
 
 <p align="justify">
@@ -218,6 +214,7 @@ Los aportes se integraron a la rama principal mediante los pull requests #40 a #
 </p>
 
 <!-- Numerar en la revisión final de formato -->
+
 _Analíticas de colaboración durante la entrega TB2_
 
 <p align="center">
@@ -227,6 +224,7 @@ _Analíticas de colaboración durante la entrega TB2_
 </p>
 
 <!-- Numerar en la revisión final de formato -->
+
 _Pull requests fusionados durante la entrega TB2_
 
 <p align="center">
@@ -236,6 +234,7 @@ _Pull requests fusionados durante la entrega TB2_
 </p>
 
 <!-- Numerar en la revisión final de formato -->
+
 _Commits realizados durante la entrega TB2 por integrante_
 
 <p align="center">
@@ -255,7 +254,6 @@ _Commits realizados durante la entrega TB2 por integrante_
   <img src="assets/project-report-collaboration-insights/tb2-commits-bradengarcia.png" alt="Commits de BradenGarcia durante TB2" width="700">
 
 </p>
-
 
 # Contenido
 
