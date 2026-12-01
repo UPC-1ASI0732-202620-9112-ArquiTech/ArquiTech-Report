@@ -11548,32 +11548,32 @@ El caso de referencia favorable de EC05 no anula los errores detectados al busca
 | H09 | La guía de la vista mejorada identifica la obra de trabajo. El estudio de primer uso aún requiere personas nuevas, asignación independiente y medición de ayuda. |
 | H10 | Se corrigió la continuidad de la página, del idioma y del contacto. Faltan atribución, recepción, calificación y gasto comercial para M11/F03. |
 
-**Alcance de la evidencia audiovisual en el contraste**
+**Interpretación conjunta de los guiones, las grabaciones y los ensayos**
 
 <p align="justify">
 
-Las cinco entrevistas individuales de 6.3.2 y las dos grupales de 8.3.4.2 cuentan con capturas de videollamada y enlaces institucionales. Las capturas acreditan el registro visual de las sesiones. El acceso a Stream no permitió revisar acciones, ayudas, tiempos ni respuestas. Por ello, estas fuentes no aportan observaciones por tarea al cálculo de M01–M11 ni registros económicos para F01–F03. Las portadas de 8.6.1 y Video App Validation documentan las piezas de presentación.
+Las cinco entrevistas individuales y las dos sesiones To-Be corroboran que se discutieron escenarios por rol. La revisión de los MP4 locales aporta duración y contenido del diálogo. Los videos promocional y móvil aportan demostraciones del presentador. La matriz de 6.3.2 y las marcas de 8.3.4.2 permiten localizar los escenarios. Estas fuentes no aportan series comparables de operaciones, sesiones de primer uso asignadas, bitácoras longitudinales ni datos de costos. Las escalas y valores verbalizados dentro de la representación quedan fuera de las métricas de satisfacción y de los contrastes H01–H10.
 
 </p>
 
-| Experimento o pregunta | Registro audiovisual relacionado | Interpretación y límite del contraste |
+| Experimento o pregunta | Aporte del escenario grabado | Conclusión técnica y límite del contraste |
 | --- | --- | --- |
-| EC01 | S02 y To-Be Supervisores. | P1 y el Backend BDD respaldan el movimiento, la actualización del saldo y la persistencia. Falta distinguir la ruta elegida y medir el primer intento en condiciones comparables (M01, F01). |
-| EC02 | S03 y To-Be Supervisores. | P4 y las pruebas de asistencia comprueban estados, historial y rechazo de duplicados. Falta medir jornadas completas y correcciones con supervisores (M02, F01). |
-| EC03 | S03 y To-Be Supervisores. | P5 respalda la asignación y el orden esperado por fecha y estado. Falta verificar qué criterio utilizó el participante y medir el acierto y el tiempo (M03, F01). |
-| EC04 | C01–C03 y To-Be Contratantes. | P3 y P6 respaldan la consulta y el PDF. El logro técnico no permite estimar consultas sin ayuda ni ahorro de atención (M04, F01). |
-| EC05 | C02 y ambas sesiones To-Be. | P6 confirma la disponibilidad de movimientos y el laboratorio muestra errores al confundir uso y entrada. Falta cotejar el movimiento, autor y fecha identificados y medir el tiempo (M05, F01). |
-| EC06 | S02 y To-Be Supervisores. | P3 respalda la exportación y el contenido del reporte. Los tiempos de navegación asistida no estiman el tiempo humano de elaboración ni los costos (M06, M07, F02). |
-| EC07 | S02, S03, C01 y ambas sesiones To-Be. | P2 y P6 respaldan registro y consulta. Una consulta de pantalla no acredita la detección oportuna. Sigue pendiente el piloto longitudinal de dos semanas con tiempos y costos (M08, F01). |
-| EC08 | S02, S03 y To-Be Supervisores. | El laboratorio Android con Backend aislado registró 40/40 borradores conciliados, sin duplicados y con cola vacía a los 50,7 s. El Backend BDD respalda el reintento idempotente. Falta contrastar con supervisores, identificar la compilación y el API efectivos y estimar el costo de reproceso (M09, F01). |
-| EC09 | C03 y To-Be Contratantes. | La guía por rol se verificó técnicamente. El estudio exige personas nuevas, asignación independiente y registro de ayuda y costo (M10, F01). |
-| EC10 | C01–C03 y To-Be Contratantes. | P7 y las 422 verificaciones de la variante B anterior tras las correcciones respaldan controles funcionales. Faltan visitas únicas, solicitudes recibidas y calificadas y gasto por variante (M11, F03). |
-| Q11 | S02, S03 y To-Be Supervisores. | Faltan respuestas verificadas sobre dispositivos, momento de registro, cortes y recuperación. El lote de laboratorio de EC08 no responde esta pregunta de contexto. |
-| Q12 | C03 y To-Be Contratantes. | Faltan respuestas verificadas sobre herramientas, funcionalidades, presupuesto, aprobación y barreras. S/ 150 corresponde al escenario ficticio y queda fuera de los resultados de disposición de pago o contratación. |
+| EC01 | S02 y el grupo de supervisores explican la relación entre entrada, saldo e historial. | P1 y BDD corroboran la actualización 620 → 820 y la persistencia de una entrada. Separar alta y movimiento reduce ambigüedad. Faltan aciertos al primer intento y costo de corrección en condiciones comparables (M01, F01). |
+| EC02 | S03 y Supervisores abordan estados de asistencia y recuperación de una tardanza. | P4 acredita la consulta de la jornada y el historial. BDD preserva registros frente a duplicados. La lectura del estado y del filtro son controles distintos. Faltan jornadas completas y reproceso por condición (M02, F01). |
+| EC03 | La grabación grupal explica la selección por estado pendiente y vencimiento. | P5 confirma la asignación con la nómina cargada y el orden del caso de referencia. La comprensión del criterio aparece en el diálogo. El acierto y el tiempo de una decisión autónoma siguen sin estimación (M03, F01). |
+| EC04 | Los contratantes describen avance, maquinaria y PDF como fuentes de seguimiento. | P3 y P6 acreditan la consulta y la exportación por obra. El panel reúne datos de seguimiento. La frescura del avance y la ayuda requerida deben medirse en la consulta real (M04, F01). |
+| EC05 | C02 y las sesiones To-Be explican la diferencia entre una salida y una entrada posterior. | P6 confirma la disponibilidad de tipo, cantidad, fecha y responsable. Los errores de laboratorio al confundir el último uso con la entrada reciente justifican mejorar filtros y jerarquía. Falta estimar exactitud y tiempo de consulta bajo el diseño (M05, F01). |
+| EC06 | Supervisores describen qué debe contener un reporte y cómo cotejar obra y periodo. | Los PDF de P3 corroboran avance, actividades, movimientos e incidencias en su contexto. El método asistido mostró completitud técnica en laboratorio. Los tiempos de navegación asistida no permiten estimar el ahorro de preparación humana ni su costo (M06, M07, F02). |
+| EC07 | Los grupos identifican verbalmente severidad, estado y datos útiles de una alerta. | P2 y P6 acreditan registro y consulta. La eficacia de los avisos exige detección en el tiempo previsto sin imponer recarga. Falta la bitácora de dos semanas y el costo de seguimiento (M08, F01). |
+| EC08 | Supervisores describen campo sin red, borrador, reinicio y sincronización condicionada. | El laboratorio Android con Backend aislado concilió 40/40 borradores, sin duplicados y con cola vacía a los 50,7 s. BDD respalda el reintento idempotente. El saldo 18 → 16 m³ es el criterio del escenario. La presentación móvil no acredita esa conciliación ni el costo de reproceso (M09, F01). |
+| EC09 | Contratantes discuten los nombres del menú y la localización de Materiales. | El funcionamiento de «Primeros pasos» está respaldado por la prueba técnica. Se requiere un primer uso independiente con registro de tiempo, ayuda y capacitación (M10, F01). |
+| EC10 | C03 y el grupo de contratantes describen beneficios segmentados y la preparación del correo. | P7 y las 422 verificaciones funcionales de la variante anterior tras las correcciones respaldan el flujo. El acto de preparar contacto no acredita recepción ni calificación. Faltan visitas únicas y gasto atribuible por variante (M11, F03). |
+| Q11 | S02, S03 y Supervisores abordan celular en campo, computadora para consolidación y notas cuando falla la conexión. | La representación contextualiza el uso de borradores. Falta evidencia sobre frecuencia, duración y costo de las interrupciones en obras reales. |
+| Q12 | C03 y Contratantes abordan funciones, herramientas, soporte y aprobación de la compra. | Las respuestas ilustran criterios de adopción. S/ 150 es un importe del escenario. Falta una medición de disposición de pago o decisión de compra con decisores y condiciones verificables. |
 
 <p align="justify">
 
-Las diez hipótesis se mantienen inconclusas. La evidencia técnica y la inspección heurística permiten identificar controles y riesgos. Para una síntesis por tarea se requiere acreditar la unidad de observación, la autonomía, la ayuda, los tiempos y la base válida de cada indicador. La captación comercial y los costos se acreditan con registros operativos independientes.
+El análisis establece qué controles funcionaron en el laboratorio y qué conceptos aparecen en las grabaciones. Los resultados técnicos se interpretan bajo su versión, datos y unidad de análisis. Las diez hipótesis permanecen inconclusas con sus criterios originales porque la representación audiovisual no permite estimar las métricas humanas, longitudinales, comerciales y financieras requeridas.
 
 </p>
 
@@ -11596,11 +11596,11 @@ Las diez hipótesis se mantienen inconclusas. La evidencia técnica y la inspecc
 
 <p align="justify">
 
-La matriz de 8.3.4.2 permite registrar por separado la comprobación técnica y la nueva evidencia por participante, incidencia, registro o visita. F01–F03 permanecen sin estimación. La revisión local no identificó nuevas mediciones humanas que modifiquen las decisiones del análisis original.
+El registro de 8.3.4.2 distingue los temas discutidos de la comprobación técnica. F01–F03 permanecen sin estimación. Las grabaciones no contienen nuevas mediciones comparables que modifiquen la decisión experimental.
 
 </p>
 
-Las preguntas exploratorias **Q11 y Q12** no se convierten en hipótesis con resultados inventados. Q11 sigue requiriendo evidencia sobre conectividad/contexto antes de completar EC08; no se identificó en los informes consultados un resultado exploratorio documentado que cierre Q12. La repriorización formal del Question Backlog corresponde a **8.4.2**, fuera del alcance de esta subsección.
+Q11 y Q12 aportan contexto de conectividad y contratación a partir de escenarios representados. El contraste de EC08 y EC10 requiere evidencia de campo y registros comerciales obtenidos con las unidades previstas. La repriorización del Question Backlog se documenta en 8.4.2.
 
 #### 8.4.1.5. Amenazas a la validez e implicaciones
 
