@@ -11588,41 +11588,32 @@ El caso de referencia favorable de EC05 no anula los errores detectados al busca
 | H09 | La guía de la vista mejorada identifica la obra de trabajo. El estudio de primer uso aún requiere personas nuevas, asignación independiente y medición de ayuda. |
 | H10 | Se corrigió la continuidad de la página, del idioma y del contacto. Faltan atribución, recepción, calificación y gasto comercial para M11/F03. |
 
-**Incorporación de la evidencia de las entrevistas planificadas**
+**Alcance de la evidencia audiovisual en el contraste**
 
 <p align="justify">
 
-Una vez realizadas las sesiones, las observaciones de 8.3.4.2 se contrastarán con los criterios de cada Experiment Card y con los resultados técnicos documentados. El análisis cualitativo identificará qué tareas se comprendieron, qué dificultades surgieron y qué limitaciones se observaron por rol. La incorporación de estas observaciones conservará la procedencia y la unidad de cada evidencia.
+Las cinco entrevistas individuales de 6.3.2 y las dos grupales de 8.3.4.2 cuentan con capturas de videollamada y enlaces institucionales. Las capturas acreditan el registro visual de las sesiones. El acceso a Stream no permitió revisar acciones, ayudas, tiempos ni respuestas. Por ello, estas fuentes no aportan observaciones por tarea al cálculo de M01–M11 ni registros económicos para F01–F03. Las portadas de 8.6.1 y Video App Validation documentan las piezas de presentación.
 
 </p>
 
-| Experimento | Observaciones previstas para el análisis | Evidencia necesaria para contrastar la hipótesis |
+| Experimento o pregunta | Registro audiovisual relacionado | Interpretación y límite del contraste |
 | --- | --- | --- |
-| EC01 | S02. Distinción entre alta y entrada, y verificación del saldo. | Operaciones comparables por condición, acierto al primer intento y costo de corrección (M01, F01). |
-| EC02 | S03. Registro de asistencia y consulta de tardanzas en el historial. | Completitud por jornada, condiciones comparables y costo de registro y corrección (M02, F01). |
-| EC03 | S03. Asignación de una actividad e identificación de una tarea prioritaria. | Acierto y tiempo en los casos de referencia, junto con el costo de coordinación (M03, F01). |
-| EC04 | C01–C03. Consulta del estado, del avance y del reporte de una obra asignada. Se registrará si el participante localiza los datos sin ayuda y qué consultas habría trasladado al supervisor. | Consultas comparables con registro de autonomía, tiempo y costo de atención (M04, F01). |
-| EC05 | C02 y recorridos 07 y 08. Distinción entre último uso y entrada posterior y reconocimiento del autor y la fecha cuando estén visibles. | Casos comparables con respuestas de referencia, tiempo de resolución y costo de búsqueda (M05, F01). |
-| EC06 | S02. Generación, verificación y utilidad percibida del reporte. | Comparación entre preparación manual y asistida con registro de tiempo, completitud y costo (M06, M07, F02). |
-| EC07 | S02, S03 y C01. Comprensión del registro o la consulta de incidencias y de los datos que indican su prioridad. | Piloto longitudinal de dos semanas con eventos, tiempos de detección y costos de seguimiento (M08, F01). |
-| EC08 | S02 y S03. Respuestas a Q11 sobre registro en obra, dispositivos y cortes de conexión. Si el recorrido cualitativo incluye un borrador, se registrará el estado observado durante el corte y al volver la red, con la versión y compatibilidad del entorno. | Ensayo con cortes comparables, verificación de persistencia y sincronización íntegra y costo de reproceso (M09, F01). |
-| EC09 | C03. Observación exploratoria de la facilidad de navegación. | Usuarios nuevos, asignación previa, primera tarea y registro de ayuda y costo de capacitación (M10, F01). |
-| EC10 | C01–C03. Comprensión de la propuesta de valor y, en C03, localización del mecanismo de contacto y respuestas a Q12 sobre funcionalidades, precio y decisión de contratación. | Visitas únicas por variante, solicitudes recibidas y calificadas, y gasto atribuible (M11, F03). |
+| EC01 | S02 y To-Be Supervisores. | P1 y el Backend BDD respaldan el movimiento, la actualización del saldo y la persistencia. Falta distinguir la ruta elegida y medir el primer intento en condiciones comparables (M01, F01). |
+| EC02 | S03 y To-Be Supervisores. | P4 y las pruebas de asistencia comprueban estados, historial y rechazo de duplicados. Falta medir jornadas completas y correcciones con supervisores (M02, F01). |
+| EC03 | S03 y To-Be Supervisores. | P5 respalda la asignación y el orden esperado por fecha y estado. Falta verificar qué criterio utilizó el participante y medir el acierto y el tiempo (M03, F01). |
+| EC04 | C01–C03 y To-Be Contratantes. | P3 y P6 respaldan la consulta y el PDF. El logro técnico no permite estimar consultas sin ayuda ni ahorro de atención (M04, F01). |
+| EC05 | C02 y ambas sesiones To-Be. | P6 confirma la disponibilidad de movimientos y el laboratorio muestra errores al confundir uso y entrada. Falta cotejar el movimiento, autor y fecha identificados y medir el tiempo (M05, F01). |
+| EC06 | S02 y To-Be Supervisores. | P3 respalda la exportación y el contenido del reporte. Los tiempos de navegación asistida no estiman el tiempo humano de elaboración ni los costos (M06, M07, F02). |
+| EC07 | S02, S03, C01 y ambas sesiones To-Be. | P2 y P6 respaldan registro y consulta. Una consulta de pantalla no acredita la detección oportuna. Sigue pendiente el piloto longitudinal de dos semanas con tiempos y costos (M08, F01). |
+| EC08 | S02, S03 y To-Be Supervisores. | El laboratorio Android con Backend aislado registró 40/40 borradores conciliados, sin duplicados y con cola vacía a los 50,7 s. El Backend BDD respalda el reintento idempotente. Falta contrastar con supervisores, identificar la compilación y el API efectivos y estimar el costo de reproceso (M09, F01). |
+| EC09 | C03 y To-Be Contratantes. | La guía por rol se verificó técnicamente. El estudio exige personas nuevas, asignación independiente y registro de ayuda y costo (M10, F01). |
+| EC10 | C01–C03 y To-Be Contratantes. | P7 y las 422 verificaciones de la variante B anterior tras las correcciones respaldan controles funcionales. Faltan visitas únicas, solicitudes recibidas y calificadas y gasto por variante (M11, F03). |
+| Q11 | S02, S03 y To-Be Supervisores. | Faltan respuestas verificadas sobre dispositivos, momento de registro, cortes y recuperación. El lote de laboratorio de EC08 no responde esta pregunta de contexto. |
+| Q12 | C03 y To-Be Contratantes. | Faltan respuestas verificadas sobre herramientas, funcionalidades, presupuesto, aprobación y barreras. S/ 150 corresponde al escenario ficticio y queda fuera de los resultados de disposición de pago o contratación. |
 
 <p align="justify">
 
-Las observaciones y las intenciones declaradas se incorporarán como evidencia cualitativa. Las conversiones comerciales se medirán mediante solicitudes recibidas y calificadas, y los indicadores financieros mediante los registros de costos o de gasto de adquisición correspondientes. H01–H10 permanecen inconclusas hasta contar con evidencia suficiente en las condiciones y escalas previstas.
-
-</p>
-
-<p align="justify">
-
-P1, P4 y P5 acreditan que el escenario permite comprobar saldo, estados y prioridad en la versión de laboratorio. P3 y P6 acreditan la lectura del PDF y del historial con el rol asignado. En EC05, una entrada posterior es un distractor verificable: la respuesta se cotejará con el tipo de movimiento además de la fecha. Los recuentos del PDF de Torre dependen del punto de partida: la sesión limpia del Contratante tiene un incidente semanal y el ensayo de S02 tiene dos después del alta. Al comparar grabaciones se registra esa diferencia de datos antes de interpretar el resultado.
-
-</p>
-<p align="justify">
-
-Para sintetizar la evidencia humana se contará, por tarea, cuántas personas completaron sin ayuda o con ayuda y cuántas quedaron incompletas, bloqueadas u omitidas. Se registrará el denominador de tiempos y SEQ y se documentarán las exclusiones por entorno. Los ejemplos de actuación, las calificaciones guionizadas y el presupuesto ficticio de C03 quedan fuera de esos denominadores. El caso previsto de 18 → 16 m³ se cotejará con la bitácora de la compilación que se instale. Las 40 conciliaciones históricas conservan el entorno y la versión indicados en EC08. La revisión de un CTA en EC10 se registra como comprensión de interfaz. Las solicitudes calificadas y el gasto se acreditan con registros de campaña.
+Las diez hipótesis se mantienen inconclusas. La evidencia técnica y la inspección heurística permiten identificar controles y riesgos. Para una síntesis por tarea se requiere acreditar la unidad de observación, la autonomía, la ayuda, los tiempos y la base válida de cada indicador. La captación comercial y los costos se acreditan con registros operativos independientes.
 
 </p>
 
