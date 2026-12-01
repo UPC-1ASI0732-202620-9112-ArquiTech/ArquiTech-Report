@@ -7110,28 +7110,28 @@ Para la comprobación de los resultados se fijan saldos iniciales, estados de as
 
 </p>
 
-**Planificación de las entrevistas**
+**Diseño y alcance de los recorridos**
 
 <p align="justify">
 
-El diseño comprende dos entrevistas de supervisores y tres de contratantes para TB2. Con S01, cuyo registro de AV2 se conserva, el registro reúne tres identificadores por segmento, dentro del rango de 3 a 5 previsto en el Project Statement. Las cinco sesiones de TB2 cuentan con evidencia audiovisual en 6.3.2. El uso de Android se verifica por separado, incluida la validación móvil complementaria prevista para S01.
+El diseño comprende dos entrevistas de supervisores y tres de contratantes para TB2. Con S01, cuyo registro de AV2 se conserva, el registro reúne tres identificadores por segmento, dentro del rango de 3 a 5 previsto en el Project Statement. Las cinco sesiones de TB2 se documentan en 6.3.2. La cobertura de los productos se distingue por modalidad de evidencia: la descripción oral del escenario, la demostración en pantalla y la ejecución atribuible a un participante.
 
 </p>
 
 | Código | Segmento objetivo | Enfoque de validación | Productos evaluados o previstos | Funcionalidades principales | Estado de ejecución |
 | --- | --- | --- | --- | --- | --- |
 | S01 (Oscar Vara) | Supervisores de obra | Validación general de AV2 y validación móvil complementaria | Landing Page y Frontend Web Application (AV2). Frontend Mobile Application (TB2). | En AV2, propuesta de valor, acceso, compra de cemento, incidencias y reporte semanal. En Android, stock, trabajadores, asistencia e incidencias. | AV2 realizada y registrada. Sesión móvil sin evidencia adicional. |
-| S02 (Miguel) | Supervisores de obra | Materiales, incidencias y reportes | Landing Page, Frontend Web Application y Frontend Mobile Application | Entrada de material existente, saldo, falla de maquinaria, PDF semanal, stock e incidencias en Android y preguntas de conectividad. | Captura y video registrados. Ejecución por tarea sin verificar. |
-| S03 (Luis) | Supervisores de obra | Trabajadores, asistencia, tareas prioritarias y conectividad | Landing Page, Frontend Web Application y Frontend Mobile Application | Asistencia e historial, asignación y prioridad de tareas, incidencias, reporte y consultas de personal en Android. | Captura y video registrados. Ejecución por tarea sin verificar. |
-| C01 (Carlos) | Contratantes de empresas privadas | Seguimiento del avance y transparencia | Landing Page, Frontend Web Application y Frontend Mobile Application | Estado y avance de obra, maquinaria en mantenimiento, incidencias, PDF semanal y seguimiento en Android. | Captura y video registrados. Ejecución por tarea sin verificar. |
-| C02 (José) | Contratantes de empresas privadas | Materiales, trazabilidad y confiabilidad de los reportes | Landing Page, Frontend Web Application y Frontend Mobile Application | Consumo, historial, responsable y fecha cuando estén visibles, permisos, incidencias, PDF Web y consulta del reporte en Android. | Captura y video registrados. Ejecución por tarea sin verificar. |
-| C03 (Diego) | Contratantes de empresas privadas | Facilidad de uso, propuesta de valor e intención de contratación | Landing Page, Frontend Web Application y Frontend Mobile Application | Plan y solicitud de demostración, navegación por obra, maquinaria, materiales, incidencias, PDF Web y seguimiento en Android. | Captura y video registrados. Ejecución por tarea sin verificar. |
+| S02 (Miguel) | Supervisores de obra | Materiales, incidencias y reportes | Landing Page, Frontend Web Application y Frontend Mobile Application | Entrada de material existente, saldo, falla de maquinaria, PDF semanal, stock e incidencias en Android y preguntas de conectividad. | Entrevista grabada. El alcance de la evidencia se detalla en 6.3.2. |
+| S03 (Luis) | Supervisores de obra | Trabajadores, asistencia, tareas prioritarias y conectividad | Landing Page, Frontend Web Application y Frontend Mobile Application | Asistencia e historial, asignación y prioridad de tareas, incidencias, reporte y consultas de personal en Android. | Entrevista grabada. El alcance de la evidencia se detalla en 6.3.2. |
+| C01 (Carlos) | Contratantes de empresas privadas | Seguimiento del avance y transparencia | Landing Page, Frontend Web Application y Frontend Mobile Application | Estado y avance de obra, maquinaria en mantenimiento, incidencias, PDF semanal y seguimiento en Android. | Entrevista grabada. El alcance de la evidencia se detalla en 6.3.2. |
+| C02 (José) | Contratantes de empresas privadas | Materiales, trazabilidad y confiabilidad de los reportes | Landing Page, Frontend Web Application y Frontend Mobile Application | Consumo, historial, responsable y fecha cuando estén visibles, permisos, incidencias, PDF Web y consulta del reporte en Android. | Entrevista grabada. El alcance de la evidencia se detalla en 6.3.2. |
+| C03 (Diego) | Contratantes de empresas privadas | Facilidad de uso, propuesta de valor e intención de contratación | Landing Page, Frontend Web Application y Frontend Mobile Application | Plan y solicitud de demostración, navegación por obra, maquinaria, materiales, incidencias, PDF Web y seguimiento en Android. | Entrevista grabada. El alcance de la evidencia se detalla en 6.3.2. |
 
 **Perfiles y guiones de referencia**
 
 <p align="justify">
 
-Los códigos S01–S03 y C01–C03 enlazan el diseño, los registros individuales y los recorridos To-Be. Se emplean los identificadores autorizados en 6.3.2. Las cuentas, el personal y los datos de obra de los escenarios pertenecen al entorno de laboratorio.
+Los códigos S01–S03 y C01–C03 enlazan el diseño, los registros individuales y los recorridos To-Be. Se emplean los identificadores autorizados en 6.3.2. Los perfiles de los guiones solo contextualizan los roles: los de supervisión representan el registro de campo, la coordinación y el cierre de jornada; los de contratación representan el seguimiento, la trazabilidad y la decisión de adopción. Sus nombres, edades, distritos y experiencia son ficticios. Las cuentas, la nómina y los datos de obra pertenecen al entorno de laboratorio.
 
 </p>
 
@@ -7154,13 +7154,13 @@ Los guiones 07 y 08 se desarrollan en 8.3.4.1. El 09 corresponde a About-the-Pro
 
 <p align="justify">
 
-La sesión complementaria de Oscar Vara tendrá una duración estimada de 5 a 10 minutos. Tras ingresar a ArquiTech desde Android y seleccionar la obra asignada, el supervisor consultará el stock de arena gruesa (M1), la información de los trabajadores y sus registros de asistencia (M2), y las incidencias pendientes para identificar cuál requiere mayor atención (M3). Se mantendrá el protocolo Think-Aloud y se registrarán el resultado por tarea, el tiempo, los errores, las solicitudes de ayuda, la facilidad percibida (SEQ de 1 a 7), las observaciones, las sugerencias y la probabilidad de recomendación (1 a 10).
+El recorrido complementario de S01 se diseñó para comparar las consultas Android de material, asistencia e incidencias con el uso Web registrado en AV2. El protocolo considera think-aloud, tiempo, errores, solicitudes de ayuda, SEQ de 1 a 7 y probabilidad de recomendación de 1 a 10. El alcance funcional y la evidencia correspondiente se describen en 6.3.2.
 
 </p>
 
 <p align="justify">
 
-En el cierre se preguntará «¿Qué diferencias encontró respecto a la aplicación web que usó en AV2?», «¿En qué actividad de supervisión le resultaría útil usar Android?» y «¿Qué dificultad de navegación o lectura encontró y qué mejoraría?». La sesión conservará el código S01 y aportará evidencia complementaria del mismo participante.
+El cierre del diseño explora las diferencias de navegación, lectura y utilidad entre Web y Android. La comparación del escenario sirve para distinguir la gestión desde computadora de la consulta de campo. La evidencia personal de S01 corresponde a AV2.
 
 </p>
 
