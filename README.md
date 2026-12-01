@@ -11345,12 +11345,18 @@ El recorrido para supervisores se concentra en materiales, personal, prioridades
 | EC09 | En el guion 08, abrir Torre como Contratante y consultar en el inventario los 450 kg de cemento. En el estudio formal por rol, asignar condición antes de cualquier exposición y usar participantes nuevos. | ¿Qué le indicó por dónde empezar? ¿Dónde necesitó orientación? | Verificar el dato consultado, autonomía, tiempo y esfuerzo de capacitación. |
 | EC10 | En la revisión moderada de B, elegir «Soy contratante» y abrir «Solicitar demostración». Identificar organización, correo y el siguiente paso. Detenerse antes de abrir el cliente. | ¿Qué beneficio reconoce para su rol? ¿Qué espera que ocurra al solicitar la demostración? | Registrar comprensión cualitativa. El experimento comercial mide visitas únicas, solicitudes recibidas y calificadas, y gasto por variante. |
 
-**Secuencia para los recorridos cualitativos**
+**Secuencia prevista para los recorridos cualitativos**
 
 | Guion y segmento | Secuencia | Control |
 | --- | --- | --- |
-| 07 · S02 y S03 · Supervisor · 15 a 20 min | Centro: EC01 y EC06. Torre: EC02, EC03, EC05 y EC07. Cierre con Q11 y bloque Android EC08. | Usar la semilla inicial para la consulta de la falta de fierro y restablecer los datos entre condiciones. El corte EC08 se ejecuta en QA. |
-| 08 · C01, C02 y C03 · Contratante · 10 a 15 min | EC09 al inicio si se cumplen los criterios de primer uso. Torre: EC04, EC05 y EC07. Landing: EC10 B y Q12 cuando corresponda. | Registrar módulo de referencia o Vista mejorada y condición únicamente si fue asignada. Las consultas Android se realizan con datos equivalentes en QA. |
+| 07 · S02 y S03 · Supervisores · 15 a 20 min previstos | Centro: EC01 (620 → 820 bolsas) y EC06 (generación y PDF). Torre: EC02 (asistencia e historial), EC03 (pendiente vencida), EC05 (entradas y salidas) y EC07 (severidad, estado y avisos). Q11 recoge los dispositivos, momentos de registro y cortes. EC08 contempla borrador local, reinicio, retorno de red y sincronización si el API es compatible (18 → 16 m³). | Restablecer la semilla para comparaciones formales. En EC08, registrar el borrador recuperado y verificar permiso y capacidad del API antes del envío. |
+| 08 · C01, C02 y C03 · Contratantes · 10 a 15 min previstos | EC09 aborda orientación y localización. En Torre, EC04 reúne avance, maquinaria y reporte, EC05 revisa tipo de movimiento, fecha y responsable disponible, y EC07 explora incidencias y utilidad de avisos. EC10 recorre variante B, «Soy contratante» y «Solicitar demostración». Q12 cubre herramientas, condiciones, presupuesto, aprobación y barreras. | Separar la navegación cualitativa del estudio formal de primer uso. Registrar la condición solo cuando exista asignación conforme al diseño, y verificar equivalencia de datos si se consulta Android. |
+
+<p align="justify">
+
+La duración indicada corresponde al diseño de las sesiones grupales. Al revisar la evidencia se distingue entre acción autónoma, acción asistida, demostración guiada, tarea no completada y tarea no evaluada. La tabla de condiciones y tamaños muestrales de EC01–EC10 conserva los criterios del contraste formal.
+
+</p>
 
 <p align="justify">
 
