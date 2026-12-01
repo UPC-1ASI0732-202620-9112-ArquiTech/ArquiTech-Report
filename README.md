@@ -7830,90 +7830,50 @@ En conjunto, la sesión aporta evidencia favorable sobre la facilidad de uso de 
 
 </p>
 
-**Seguimiento de los hallazgos de AV2 en TB2**
+**Evaluación de la experiencia de usuario en TB2**
 
 <p align="justify">
 
-Las severidades de la entrevista se mantienen en la escala de 1 a 4 de la sección 6.4.2.3, conforme al Anexo D del Project Statement. Las observaciones de AV2 se compararon con la implementación local de Landing Page y Web, y con las pruebas y capturas documentadas en 6.1 y 8.3.3.2–8.3.3.3. La inspección Mobile se incorpora como nueva evidencia técnica. Su impacto en usuarios permanece pendiente de observación.
+Foundex revisó las tareas de supervisión y seguimiento de ArquiTech en la Landing Page, la aplicación Web y Android. La evaluación comprende el registro de materiales, la consulta de asistencia e inventario, la asignación de tareas, el seguimiento de obra y la orientación comercial. Se aplica la estructura del Anexo D: alcance, escala, tabla resumen y descripción del problema con su evidencia y recomendación. Los hallazgos de AV2 conservan su severidad. Las grabaciones TB2 permiten identificar temas discutidos y las pruebas técnicas permiten observar comportamientos de la interfaz. Se asigna un nivel únicamente cuando el problema está respaldado.
 
 </p>
 
-| Hallazgo de AV2 | Severidad | Implementación y verificación disponible | Validación pendiente y trazabilidad |
-| --- | :---: | --- | --- |
-| 1. Idioma inicial | 2 | Landing recuerda el idioma elegido y usa el idioma preferido del navegador, con español cuando la preferencia principal no es inglés. El contraste de interfaz y el cambio de idioma se documentan en 6.1 y 6.4.2.4, hallazgo 14. | Repetir el primer vistazo con perfiles hispanohablantes y revisar en ambos idiomas que navegación, CTA y formulario sean coherentes. EC10 / TB-HU10. |
-| 2. Alta en lugar de entrada | 2 | Web distingue las columnas «Ingresado» y «Disponible» y el flujo guiado valida cantidad y stock. Los cambios de formulación y validación tienen respaldo técnico en 6.1 y 6.4.2.4. La sugerencia de materiales de nombre similar sigue pendiente de verificar. | Observar si se registra una compra en el material existente y si el usuario distingue alta, entrada y uso. HS1, EC01 / TB-HU01; EC05 para historial. |
-| 3. Formato de RUC | 1 | La auditoría documenta texto de ayuda y un ejemplo de longitud antes del error. Debe comprobarse en el formulario y estado en que se produjo la dificultad. Véase el hallazgo 19 de 6.4.2.4. | Verificar comprensión del formato, prefijos y recuperación ante un dato inválido con teclado y lector de pantalla. |
-| 4. Orientación inicial | 2 | La vista mejorada de Web incluye «Primeros pasos» por rol e identifica la obra de la guía. La corrección se documenta en 8.3.3.3 y 6.4.2.4, hallazgo 11. | Aplicar EC09 con usuarios nuevos y registrar ayuda, tiempo y autonomía. TB-HU09. |
-| 5. Estado vacío de Asistencia | 3 | Web ofrece «Mostrando: hoy», un estado vacío específico y acciones para registrar asistencia o ver días anteriores. La prueba unitaria UT-32 y la prueba de integración de 6.1 respaldan este estado con datos controlados. | Observar si el supervisor distingue ausencia de registros, filtro activo y fallo de conexión, y si el contratante entiende el alcance de su acceso. EC02 / TB-HU02. |
+| Nivel | Criterio del Anexo D |
+| ---: | --- |
+| 1 | Problema superficial, poco frecuente o fácil de superar. |
+| 2 | Problema menor que dificulta la tarea y admite una corrección de baja prioridad. |
+| 3 | Problema mayor por su frecuencia o dificultad de recuperación. Requiere prioridad alta. |
+| 4 | Problema muy grave que impide continuar. Requiere corregirse antes del lanzamiento. |
 
-**Inspección técnica por producto**
+**Tabla resumen**
 
-| Producto | Heurísticas y elementos inspeccionados | Comprobación pendiente |
-| --- | --- | --- |
-| Landing Page | Coherencia de mensajes ES/EN, acceso Web en navegación móvil y visibilidad del formulario EC10. El formulario anuncia que abrirá un correo y ofrece copiar el destino. | Revisar orden de foco, estados de validación y continuidad con y sin un cliente de correo configurado. El envío y la recepción se verifican por separado. EC10 / Q15. |
-| Frontend Web Application | Vista de tarjetas en pantallas estrechas, campos obligatorios con `aria-required`, acciones por rol y aviso para seleccionar una obra. Las pruebas de auditoría cubren estos comportamientos en escenarios controlados. | Confirmar con ambos roles la navegación por teclado, la lectura de etiquetas y errores y la comprensión de la jerarquía de obra y módulos. EC04 / EC09. |
-| Aplicación móvil | Navegación por obra y rol, texto ampliado, alto contraste, reducción de movimiento e idioma. Mobile incluye estados de borrador y verificación de conexión para Supervisor. Las suites de roles y navegación y la evidencia histórica EC08 respaldan escenarios técnicos acotados. | Evaluar en Android físico la navegación con TalkBack, la lectura con texto ampliado y la comprensión de estados sin red, pendiente de envío y conflicto. Conciliar historial y saldo en un entorno compatible. EC08 / TB-HU08. |
+| # | Problema u oportunidad de mejora | Severidad | Heurística o principio |
+| --- | --- | --- | --- |
+| 1 | S02 · Distinción entre alta y registro de entrada. | 2 en AV2. | Consistencia y prevención de errores. |
+| 2 | S03 · Filtros e historial de asistencia. | 3 en AV2 para el estado vacío. El filtro rediseñado no tiene una nueva calificación. | Reconocimiento y arquitectura de información. |
+| 3 | S03 · Retroalimentación durante la carga de responsables. | Sin calificación de frecuencia o bloqueo residual. | Visibilidad del estado del sistema. |
+| 4 | C01 · Fecha de actualización de la información. | Sin severidad asignada. | Visibilidad del estado del sistema. |
+| 5 | C02 · Presentación de filtros y tipos de movimiento. | 2 en la inspección de EC05 por confusión recuperable. | Flexibilidad y eficiencia. |
+| 6 | C02 · Identificación de fecha y responsable. | Sin severidad asignada. | Reconocimiento y arquitectura de información. |
+| 7 | C03 · Orientación inicial. | 2 en AV2. El efecto de la guía no se midió con usuarios nuevos. | Ayuda y documentación. |
+| 8 | C03 · Claridad de condiciones comerciales. | Sin severidad asignada. | Correspondencia con el mundo real. |
+
+**Descripción de problemas y oportunidades**
+
+- **1. Alta y entrada.** En Web › Materiales, las dos acciones tienen efectos distintos. P1 comprobó la entrada sobre un material existente, el saldo de 820 bolsas y un único movimiento. Confundir los controles puede duplicar la ficha o introducir un saldo inconsistente. Se recomienda distinguir las etiquetas y confirmar material, cantidad, unidad y saldo. Véase la [evidencia del formulario](assets/chapter-8/tb2/web-17-18-19-24-formulario-material.png).
+- **2. Historial de asistencia.** En Web › Asistencia, «Mostrando: hoy» y el estado vacío ayudan a distinguir una jornada sin registros del historial. P4 comprobó el acceso a los días previos. Un filtro poco visible puede hacer que una tardanza parezca ausente. Se recomienda conservar fecha y estado activos en pantalla, un acceso visible al historial y un control para limpiar el filtro. Véase el [estado de la jornada](assets/chapter-8/tb2/web-03-asistencia-hoy.png).
+- **3. Carga del selector de responsables.** En Web › Tareas › Asignar tarea, la comprobación P5 requirió esperar a que cargara la nómina antes de abrir el selector. La revisión técnica identificó la disponibilidad del selector como dependiente de esa carga. Una espera sin señal puede confundirse con falta de personal e interrumpir la asignación. Se recomienda indicar carga y recuperación e inhabilitar el selector temporalmente con un mensaje explicativo.
+- **4. Fecha de actualización.** En Web › Proyectos y Maquinaria, P6 acredita la consulta de estado, avance y equipos, mientras P3 identifica el periodo del reporte. El escenario C01 plantea que el contratante necesita saber cuán reciente es cada dato. Se recomienda mostrar fecha y hora de actualización junto al avance y los estados, distinguiéndolas del periodo del reporte.
+- **5. Filtros del historial.** En Web › Materiales › Movimientos, la cohorte EC05 confundió la entrada posterior con el último uso en casos múltiples. Una búsqueda incorrecta puede alterar el análisis del consumo. Se recomienda ofrecer filtros visibles por material, tipo y fecha, mostrar los filtros activos y permitir restablecerlos.
+- **6. Fecha y responsable.** P6 verificó la consulta del historial y del autor disponible para Contratante. Si fecha y responsable están alejados del tipo y la cantidad, aumenta el esfuerzo para reconstruir el movimiento. Se recomienda agrupar los cuatro datos en cada fila y mantener encabezados legibles en la vista estrecha.
+- **7. Orientación inicial.** Web › Vista mejorada ofrece «Primeros pasos» por rol y señala la obra activa. EC09 acredita su funcionamiento técnico. Se recomienda que la guía identifique la primera tarea y pueda reabrirse y recorrerse con teclado. La autonomía en primer uso requiere el contraste de EC09.
+- **8. Condiciones comerciales.** En Landing › Plan y variante B, P7 comprobó el plan único, la llamada a la acción segmentada y el formulario de organización y correo. La preparación de un correo puede confundirse con una solicitud enviada. Se recomienda explicar qué cubre el plan, qué condiciones se acuerdan y qué ocurre al elegir «Solicitar demostración». Véase el [formulario de demostración](assets/chapter-8/tb2/landing-13-formulario-demo.png).
 
 <p align="justify">
 
-Las primeras verificaciones con usuarios priorizan la asistencia por su severidad observada, la distinción entre alta y movimiento de materiales y la orientación inicial en personas con menor experiencia digital. Para cada verificación se registra el producto, la versión, el rol, la tarea, el resultado observado, la severidad y la heurística o principio correspondiente.
+Los controles revisados de idioma, permisos por rol y navegación móvil se complementan con las evidencias de 6.1 y 8.3.3. La revisión inclusiva conserva los criterios de etiquetas, navegación por teclado, ampliación, contraste y lector de pantalla. Los registros de videollamada de TB2 contextualizan las oportunidades de diseño. Su revisión no basta para atribuir a los participantes las dificultades identificadas por el equipo en P1–P7.
 
 </p>
-
-**Contraste técnico del 28/11/2026**
-
-| Hallazgo de AV2 o criterio | Evidencia e impacto | Recomendación o verificación en sesión |
-| --- | --- | --- |
-| 1 · Idioma inicial | P7 confirmó español e inglés según preferencia en la portada y cambio de segmento en EC10 B. El idioma inicial afecta la primera lectura. | Comprobar si la persona entiende la propuesta y localiza beneficios, plan, contacto y selector de idioma. |
-| 2 · Alta en lugar de entrada | P1 confirmó que «Registrar entrada» sobre el material existente modifica el saldo y crea un movimiento. El Supervisor debe distinguir inventario, unidad e historial. | En S02 observar la acción elegida, la unidad y cómo se verifican confirmación y saldo. La sugerencia por material similar queda por verificar. |
-| 3 · RUC | El código del alta vincula la pista de 11 dígitos al campo y valida el formato. W2 sobre material existente usa material, cantidad, fecha, proveedor y nota. | En una prueba específica de alta, comprobar comprensión y anuncio del error con teclado y lector de pantalla. |
-| 4 · Orientación inicial | El código de Vista mejorada activa «Primeros pasos» por obra. EC09 cubre la guía en laboratorio. | Registrar primer paso, desvíos y ayuda. Aplicar asignación independiente para el estudio formal de primer uso. |
-| 5 · Asistencia vacía | P4 confirmó «Mostrando: hoy», el estado vacío y el acceso a días previos. Estos mensajes ayudan a distinguir el día sin registros del historial. | En S03 precargar la tardanza y observar si se identifica el filtro, se cambia de fecha y se interpretan los estados. |
-| Carga al asignar tareas | En una apertura temprana, el selector de responsable apareció vacío. P5 guardó la tarea después de cargar la nómina. La vista de prioridades usa estado y vencimiento. | Mostrar el estado de carga o deshabilitar temporalmente la acción. En la grabación esperar la nómina y registrar si el problema se reproduce. |
-| Arquitectura de información, estados y reportes | P2, P3 y P6 vinculan incidencia, maquinaria y PDF a la obra. Torre y Centro usan unidades distintas de cemento. Los recuentos del PDF dependen de obra, semana y registros previos. | Mantener obra y fecha visibles al confirmar. Observar si se distingue severidad de estado y se encuentra el período correcto. |
-| Trazabilidad y permisos | P6 comprobó fecha, autor, tipo y cantidad, junto con los controles de consulta del Contratante. El autor ausente se muestra con raya. La salida puede quedar debajo de una entrada más reciente. | En C02 observar filtrado, interpretación de «Salida» y comprensión de los permisos. Mostrar una etiqueta legible si falta un dato de trazabilidad. |
-| Contacto y accesibilidad | P7 comprobó los campos obligatorios y el aviso de apertura de correo. La persona puede confundir la preparación del mensaje con su envío. | En C03 pedir que explique el siguiente paso. Revisar teclado, foco, etiquetas, contraste y errores, deteniéndose antes de abrir el correo. |
-| Navegación móvil y conectividad | El código y el laboratorio EC08 documentan estados de borrador, persistencia y confirmación de capacidad. El APK de referencia requiere QA para verificar el recorrido de campo. | Revisar legibilidad, TalkBack, texto ampliado y orientación. En EC08 observar si se distingue un borrador de un registro sincronizado y si se entiende el estado al volver la red. |
-
-<p align="justify">
-
-La inspección y P1–P7 documentan condiciones técnicas. Las severidades asignadas en AV2 se conservan. En sesiones reales se registrará el paso, la evidencia autorizada, la frecuencia observada y el impacto en la tarea antes de clasificar cada hallazgo con la escala existente.
-
-</p>
-
-**Criterios de observación para las entrevistas planificadas**
-
-<p align="justify">
-
-La tabla identifica aspectos que se observarán en las nuevas sesiones. La severidad se asignará a los problemas que se documenten durante la evaluación. Los hallazgos de AV2 y las comprobaciones técnicas previas conservan su propio registro.
-
-</p>
-
-| Participantes y tareas | Heurística o criterio | Qué se observará |
-| --- | --- | --- |
-| S02, S03 y C01–C03 · Landing Page (L1–L3 y L5, según la sesión) | Comprensión de la propuesta de valor, consistencia, arquitectura de información, navegación y accesibilidad. | Comprensión espontánea del mensaje, identificación de beneficios según el rol y localización del plan, contacto o solicitud de demostración. Se observarán el idioma, las etiquetas y el acceso a los controles. |
-| S02 · Entrada y saldo (W2, W2a), incidencia (W6) y reporte (W7) | Visibilidad del estado del sistema, prevención de errores y control y libertad del usuario. | Distinción entre alta y entrada de un material, comprensión de la unidad, confirmación del cambio de saldo y reconocimiento del estado de la incidencia y de la descarga. |
-| S03 · Asistencia e historial (W4, W4a) y tareas (W5, W5a) | Visibilidad del estado del sistema, reconocimiento antes que recuerdo, ayuda y documentación. | Comprensión del filtro, de los estados de asistencia y del estado vacío. Localización del historial e identificación de la prioridad y del vencimiento según el escenario. |
-| C01–C03 · Seguimiento de obra, historial y reporte (W1–W6, según la sesión) | Arquitectura de información, consistencia, permisos por rol y trazabilidad. | Identificación de la obra, del avance y de la maquinaria. En C02 se observarán la distinción entre entrada y uso, la consulta del responsable y la fecha cuando estén visibles y la comprensión del alcance de lectura. |
-| S01–S03 y C01–C03 · Consultas Android (M1–M3, según la sesión) y Q11 en S02 y S03 | Navegación, accesibilidad, diseño inclusivo y estados de conectividad. | Legibilidad y localización de funciones en pantallas pequeñas. En S01 se observará la facilidad para cambiar entre las consultas de stock, asistencia e incidencias y reconocer la de mayor atención. Q11 recogerá dificultades de conectividad en supervisión. |
-| Recorridos To-Be · Incidencias (EC07), reportes (EC04 y EC06) y borradores (EC08) | Visibilidad del estado del sistema, arquitectura de información y retroalimentación. | Identificación de incidencias prioritarias y del reporte de la obra y periodo correctos. En Android se observará si el supervisor distingue un borrador pendiente de uno sincronizado y cómo interpreta la confirmación o el error de envío cuando el entorno admite la sincronización. |
-
-**Evidencia audiovisual e impacto de la inspección técnica**
-
-<p align="justify">
-
-Las capturas de S02, S03 y C01–C03 en 6.3.2 acreditan el registro visual de las sesiones. No muestran pantallas, errores ni intervenciones del moderador. La reproducción en Stream no estuvo disponible, por lo que los hallazgos con participantes conservan el alcance de AV2. La tabla siguiente interpreta evidencia técnica de TB2 y distingue controles comprobados de riesgos por validar. Se mantiene la escala original de 1 a 4.
-
-</p>
-
-| Pantalla y evidencia | Observación técnica | Heurística o criterio | Impacto y severidad | Recomendación |
-| --- | --- | --- | --- | --- |
-| Web › Materiales e historial. P1, P6 y EC05. | P1 comprobó una sola entrada de 200 bolsas, saldo 620 → 820 y registro en el historial. EC05 mostró confusiones de laboratorio entre la entrada posterior y el último uso. | Correspondencia con el trabajo de obra, prevención de errores y reconocimiento. | **2**, como barrera técnica de interpretación local. Puede motivar elegir el movimiento equivocado y se corrige al cotejar el tipo. | Distinguir alta, entrada y uso junto al control, mantener unidad y saldo visibles y confirmar tipo, cantidad y saldo final. Añadir filtros por movimiento y fecha que se puedan restablecer. |
-| Web › Asistencia. P4, UT-32 y auditoría de 6.4.2.4. | «Mostrando: hoy» y las acciones del estado vacío orientan hacia el registro y los días previos. | Visibilidad del estado, recuperación y arquitectura de información. | El antecedente AV2 conserva **3** por el riesgo de confundir una jornada vacía con ausencia de historial. La severidad residual requiere observación. | Mantener el filtro activo visible y diferenciar consulta vacía, carga y error de red. Cotejar la recuperación del historial y la tardanza en S03. |
-| Web › Tareas. P5 y EC03. | La comprobación esperó la carga de responsables y verificó la tarea asignada y la prioridad por estado y vencimiento en la vista mejorada. | Visibilidad, reconocimiento y flexibilidad. | Sin nueva severidad. Una carga sin señal puede impedir la asignación y una fecha poco visible retrasar la decisión. | Indicar carga y falta de responsables, mantener fecha y estado juntos y mostrar la regla de prioridad antes de ordenar. |
-| Web › Maquinaria, incidencias y reporte. P2, P3 y P6. | El laboratorio distinguió maquinaria en mantenimiento, estados y severidades de incidencias y reportes por obra y periodo. P6 comprobó la consulta por rol. | Consistencia, visibilidad del estado y correspondencia. | Sin nueva severidad. Confundir clasificación, obra o periodo cambia la decisión de seguimiento. | Usar etiquetas textuales además del color, mostrar la obra y el periodo junto al PDF y explicar las acciones restringidas al rol. |
-| Landing › Plan, selector y formulario. P7 y pruebas de 6.1.4. | Se comprobó el cambio de idioma, la variante segmentada y el destino de correo copiable. La comunicación comercial corresponde a un plan sin tarifa pública acreditada. | Control y libertad, ayuda, consistencia y diseño minimalista. | Sin nueva severidad. Si se confunde abrir el correo con enviar la solicitud, se pierde visibilidad del siguiente paso. | Diferenciar el plan del contacto, anticipar la apertura del cliente y conservar un destino copiable con etiquetas accesibles. |
-| Web › Primeros pasos y Mobile › Navegación por obra. EC09, inspección de interfaz y antecedente EC08. | La guía identifica la obra. Las comprobaciones Mobile cubren rutas por rol y estados de borrador en entornos técnicos. | Ayuda, arquitectura de información y accesibilidad. | Sin nueva severidad. Falta comprobar la orientación inicial y la lectura de etiquetas, alertas y errores con tecnologías de asistencia. | Revisar foco, nombres accesibles, contraste, ampliación de texto y TalkBack en un dispositivo físico. Registrar por separado ayuda, desvíos y comprensión del estado offline. |
 
 ## 6.4. Auditoría de Experiencias de Usuario
 
