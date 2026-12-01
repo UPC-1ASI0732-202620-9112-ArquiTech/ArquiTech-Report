@@ -11272,7 +11272,7 @@ Para concluir el estudio conforme a 8.2 se requiere completar las mediciones con
 <div style="text-align: justify;">
 <p align="justify">
 
-La validación To-Be vincula las preguntas del Question Backlog (8.1.4) con EC01–EC10 y H01–H10. Parte de la evidencia técnica de 8.3.3 y de las comprobaciones P1–P7. Las entrevistas generales de 6.3 observan el uso del producto en tareas habituales. Los recorridos To-Be exploran cómo cada segmento interpreta las mejoras y qué dificultades encuentra.
+La validación To-Be vincula las preguntas del Question Backlog (8.1.4) con EC01–EC10 y H01–H10. Parte de la evidencia técnica de 8.3.3 y de las comprobaciones P1–P7. Las entrevistas generales de 6.3 documentan tareas habituales de los dos segmentos. Las sesiones To-Be se centran en la comprensión del escenario mejorado y en las condiciones que facilitarían su adopción.
 
 </p>
 <p align="justify">
@@ -11282,7 +11282,7 @@ Se registran dos grabaciones grupales de TB2: [To-Be Validation Supervisores](#t
 </p>
 <p align="justify">
 
-El protocolo cualitativo identifica producto, versión, rol, obra y tarea, y distingue las acciones del participante de las demostraciones del moderador. Las capturas respaldan el registro de ambas sesiones grupales. Las pantallas, el orden efectivo, las ayudas y las marcas de tiempo requieren revisar las grabaciones. Un contraste formal se documenta únicamente cuando satisface la selección, asignación, condiciones, escalas y medición de 8.2.4 a 8.2.6.
+La revisión de los MP4 locales corrobora una discusión moderada por segmento. Los videos registran intervenciones sobre los escenarios del guion y se interpretan como evidencia cualitativa de representación. Identificar una respuesta, un valor mencionado o una explicación de la interfaz no acredita por sí solo manejo autónomo ni asignación a la condición A o B. El registro de 8.3.4.2 separa las intervenciones de la ejecución técnica. El contraste formal se rige por las secciones 8.2.4 a 8.2.6.
 
 </p>
 <p align="justify">
