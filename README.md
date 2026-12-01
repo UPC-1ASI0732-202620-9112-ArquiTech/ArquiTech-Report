@@ -11355,7 +11355,7 @@ El recorrido para supervisores se concentra en materiales, personal, prioridades
 
 <p align="justify">
 
-La duración indicada corresponde al diseño de las sesiones grupales. Al revisar la evidencia se distingue entre acción autónoma, acción asistida, demostración guiada, tarea no completada y tarea no evaluada. La tabla de condiciones y tamaños muestrales de EC01–EC10 conserva los criterios del contraste formal.
+Los tiempos de la secuencia corresponden al diseño de los bloques. El registro de la sesión distingue la explicación oral, la demostración en pantalla, la acción autónoma, la acción asistida y la tarea sin ejecución verificable. Una respuesta preparada no cuenta como resolución autónoma ni como medición SEQ de satisfacción.
 
 </p>
 
@@ -11375,12 +11375,12 @@ En las comparaciones entre condiciones se verifica la equivalencia de obra, cant
 <div style="text-align: justify;">
 <p align="justify">
 
-Q11 recoge ejemplos recientes de trabajo en campo y oficina antes de EC08. Q12 explora funciones necesarias, alternativas, presupuesto y proceso de compra. La disposición declarada de pago se registra como evidencia cualitativa. El presupuesto ficticio indicado para C03 en 6.3.2 se usa en la representación y se omite de las preguntas de la sesión real. Al cierre de ambos recorridos se preguntará «¿Qué funcionalidad le resultó más útil?», «¿En qué paso necesitó apoyo?», «¿Qué dificultades encontró o qué tuvo que hacer dos veces?», «¿Qué información adicional necesitaría para confiar en la plataforma?» y «¿Qué aspectos mejoraría?».
+Q11 recoge ejemplos recientes de trabajo en campo y oficina antes de EC08. Q12 explora funciones necesarias, alternativas, presupuesto y proceso de compra. El escenario explora funcionalidades, herramientas, soporte, presupuesto y aprobación. S/ 150 mensuales es el presupuesto ficticio utilizado para representar la decisión, separado de cualquier disposición de pago de una organización. El protocolo de cierre incluye las preguntas «¿Qué funcionalidad le resultó más útil?», «¿En qué paso necesitó apoyo?», «¿Qué dificultades encontró o qué tuvo que hacer dos veces?», «¿Qué información adicional necesitaría para confiar en la plataforma?» y «¿Qué aspectos mejoraría?».
 
 </p>
 </div>
 
-**Trazabilidad de las entrevistas planificadas**
+**Trazabilidad de los escenarios por segmento**
 
 | Participante | Segmento | Funcionalidades evaluadas | Experimentos y preguntas relacionados | Tipo de evidencia |
 | --- | --- | --- | --- | --- |
