@@ -11825,40 +11825,35 @@ La sesión permitió que todo el equipo compartiera una misma interpretación de
 
 ### 8.6.1. About-the-Product Intro Video
 
-<div style="text-align: justify;">
 <p align="justify">
 
-El guion 09 presenta a Foundex y ArquiTech. ArquiTech reúne la información de cada proyecto de construcción para facilitar la gestión del Supervisor y dar al Contratante acceso a las obras que tiene asignadas. El Supervisor gestiona materiales, trabajadores, asistencia, tareas, maquinaria e incidencias y consolida el reporte semanal. El Contratante consulta estado y avance, materiales e historial, maquinaria, incidencias y reportes. La Landing presenta un plan SaaS único con condiciones acordadas con cada organización y un canal de contacto.
+El About-the-Product Intro Video presenta la propuesta de valor de ArquiTech, una plataforma que centraliza la información de los proyectos de construcción para facilitar la supervisión de obra y el seguimiento por contratantes de empresas privadas. El enfoque promocional describe el plan SaaS y el canal de contacto en la Landing Page, la gestión por rol en Web y la consulta desde Android, a partir de funcionalidades generales del producto.
 
 </p>
-<p align="justify">
 
-El Project Statement local del periodo 202620, Anexo C, página 51 del PDF, establece 1 a 3 minutos, formato MP4, orientación promocional, escenas de uso y al menos una opinión por segmento. La edición tendrá una portada Foundex/ArquiTech, música de fondo y rótulos por escena. Se propone una secuencia de 2 min 30 s con los datos de 6.3.1. Los enlaces autorizados de Microsoft Stream y YouTube y la captura se incorporarán tras la edición. La inserción en la Landing se realizará una vez publicado el video.
+- **Título:** ArquiTech · About-the-Product Intro Video · TB2.
+- **Responsable:** Fabricio Fabian Quispe Barzola (U202320442).
+- **Fecha de publicación y duración real:** Sin verificar. El guion final tiene una duración objetivo de 2:30.
+- **Video:** [Ver About-the-Product Intro Video en OneDrive institucional](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202320442_upc_edu_pe/IQCx5meFT3SpS6XN7ktjBha7AVcw5Oc8WRIoFqUVXjYBfxQ?e=gUdlP1).
 
-</p>
-</div>
+<p align="center"><img src="assets/chapter-8/tb2/ArquiTech-TB2-About-the-Product-Intro-Video.png" width="800" alt="Portada de ArquiTech para About-the-Product Intro Video"></p>
+<p align="center"><em>Portada de About-the-Product Intro Video · TB2.</em></p>
 
-| Tiempo previsto | Pantalla y contenido |
+| Tiempo previsto | Contenido del guion final |
 | --- | --- |
-| 00:00–00:25 | Portada de Foundex y ArquiTech. Mostrar la Landing y explicar la propuesta de valor para ambos roles. |
-| 00:25–01:05 | Web Supervisor. En Centro, mostrar la entrada de 200 bolsas, la confirmación 620 → 820 y el historial. En Torre, mostrar la jornada de asistencia y el acceso al reporte semanal. |
-| 01:05–01:40 | Web Contratante. Abrir Torre activa al 62 %, identificar GR118 en mantenimiento, revisar la falta de fierro alta y pendiente y abrir el PDF. |
-| 01:40–02:05 | Android en QA. Mostrar la obra asignada y una consulta de stock, personal o incidentes como Supervisor. Como Contratante, mostrar avance o maquinaria. |
-| 02:05–02:30 | Incluir una opinión auténtica autorizada por segmento. Cerrar con plan y contacto en la Landing. |
+| 00:00–00:25 | Introducción y problemática del sector de la construcción. |
+| 00:25–00:40 | Propuesta de valor y beneficios de ArquiTech para ambos segmentos. |
+| 00:40–01:10 | Web Supervisor: materiales y movimientos, personal, asistencia, tareas, maquinaria, incidencias y reportes. |
+| 01:10–01:40 | Web Contratante: consulta de proyectos, estado, avance, materiales e historial, maquinaria, incidencias y reportes. |
+| 01:40–02:00 | Android: acceso a proyectos asignados y consulta de información por rol. |
+| 02:00–02:20 | Espacio previsto para opiniones auténticas autorizadas de ambos segmentos. |
+| 02:20–02:30 | Cierre comercial y presentación del canal de contacto. |
 
 <p align="justify">
 
-Las tomas Web siguen los resultados P1, P3, P4 y P6 en las obras de referencia. La edición identifica la cuenta por rol, la obra y el periodo cuando sean relevantes. La toma móvil requiere comprobar la compilación y los datos de QA. La secuencia promocional se centra en las consultas por rol y la prueba de sincronización se desarrolla en el guion 10. La captura de entrega mostrará una interacción reconocible del producto.
+La captura acredita la portada y el branding de ArquiTech. El Anexo C del Project Statement (p. 51 del PDF) exige una pieza promocional en MP4, de 1 a 3 minutos, con escenas de interacción, al menos una opinión por segmento, portada, música de fondo y rótulos por escena. El informe incorpora captura y enlace institucional. La respuesta HTTP 403 de Stream impidió verificar el archivo, su duración, la secuencia efectiva, la música, los rótulos, las escenas de uso y los testimonios autorizados. La revisión del 01/12/2026 no identificó un enlace de YouTube ni una inserción del video en la [Landing Page pública](https://upc-1asi0732-202620-9112-arquitech.github.io/ArquiTech-LandingPage/). Ambos requisitos quedan pendientes de acreditación.
 
 </p>
-
-- **Nombre del video:** ArquiTech · About-the-Product Intro Video · TB2.
-- **Presentador previsto:** Fabricio Fabian Quispe Barzola (u202320442).
-- **Duración prevista de edición:** 2:30.
-- **Duración definitiva y fecha de publicación:** Pendientes.
-- **Enlaces de Microsoft Stream y YouTube:** Pendientes.
-- **Testimonios autorizados:** Pendientes. El testimonio de Supervisor de AV2 podrá reutilizarse con autorización.
-- **Captura:** Pendiente.
 
 # Conclusiones
 
