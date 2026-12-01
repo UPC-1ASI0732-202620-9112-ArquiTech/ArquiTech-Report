@@ -11399,66 +11399,77 @@ La revisión cualitativa de incidencias mantiene pendiente el piloto de dos sema
 
 #### 8.3.4.2. Registro de Entrevistas
 
-<div style="text-align: justify;">
 <p align="justify">
 
-La evidencia disponible para EC01–EC10 corresponde a recorridos automatizados o asistidos por inteligencia artificial, ensayos con datos de prueba, un emulador Android y registros funcionales de la Landing Page. Se conserva en 8.3.3 y se interpreta en 8.4.1. La entrevista AV2 de 6.3.2 aporta evidencia de uso general. Al cierre de esta actualización no se identificaron entrevistas humanas To-Be con asignación y mediciones de las condiciones del capítulo VIII.
+La evidencia de las sesiones grupales comprende una captura por segmento y un enlace institucional por grabación. Las imágenes muestran la videollamada. Stream devolvió HTTP 403 durante la revisión del 01/12/2026. Las fechas de las sesiones, las duraciones, los fragmentos, la secuencia, la versión evaluada y las intervenciones no se pudieron verificar. Los recorridos que se describen a continuación corresponden a los guiones 07 y 08 y se cotejan con la evidencia técnica de 8.3.3 y 8.4.1.
 
 </p>
-</div>
+
+##### To-Be Validation — Supervisores
+
+- **Segmento:** Supervisores de obra.
+- **Participantes previstos:** S02 (Miguel) y S03 (Luis).
+- **Entrevistador consignado en el diseño:** Fabricio Fabian Quispe Barzola.
+- **Fecha, duración y marcas de tiempo:** Sin verificar.
+- **Experimentos y pregunta:** EC01, EC02, EC03, EC05, EC06, EC07, EC08 y Q11.
+- **Video:** [Ver To-Be Validation Supervisores en OneDrive institucional](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202320442_upc_edu_pe/IQA9TbSHJDksTo-JArnAbgitAXVi-Q9s3RXoZ8rRY9k18oI?e=XvQexh).
+
+<p align="justify">
+
+El alcance previsto reúne el registro de una entrada de cemento y su comprobación en el saldo y el historial (P1), la generación del reporte semanal (P3), la consulta de la jornada y la tardanza (P4), la identificación de tareas vencidas (P5), y el registro o la consulta de incidencias (P2 y P6). EC08 y Q11 exploran interrupciones, persistencia y recuperación de borradores. En QA, 18 → 16 m³, una salida y la cola vacía son criterios del escenario cuando el API admite el envío.
+
+</p>
+
+<p align="justify">
+
+La evidencia visual muestra una sesión grupal de tres recuadros de videollamada. El desempeño, la ayuda y las respuestas de Q11 quedan sin verificar. Para evaluar oportunidades de mejora, conviene cotejar la comprensión de la confirmación del inventario, la prioridad por fecha y estado, y la distinción entre borrador local y movimiento sincronizado. El ensayo histórico Android y la prueba BDD son fuentes técnicas separadas.
+
+</p>
+
+<p align="center"><img src="assets/chapter-8/tb2/ArquiTech-TB2-To-Be-Validation-Supervisores.png" width="800" alt="Captura de la videollamada To-Be del segmento de supervisores"></p>
+<p align="center"><em>Evidencia audiovisual TB2. To-Be Validation — Supervisores.</em></p>
+
+##### To-Be Validation — Contratantes
+
+- **Segmento:** Contratantes de empresas privadas.
+- **Participantes previstos:** C01 (Carlos), C02 (José) y C03 (Diego).
+- **Entrevistador consignado en el diseño:** Fabricio Fabian Quispe Barzola.
+- **Fecha, duración y marcas de tiempo:** Sin verificar.
+- **Experimentos y pregunta:** EC04, EC05, EC07, EC09, EC10 y Q12.
+- **Video:** [Ver To-Be Validation Contratantes en OneDrive institucional](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202320442_upc_edu_pe/IQDFS9CiwGIsToY3DAP8skUpAcrgCxBCUK8Ifajj3vZj2-Y?e=c5PSsP).
+
+<p align="justify">
+
+El alcance previsto comprende la consulta del avance, maquinaria, incidencias, reporte y trazabilidad de Torre Residencial Norte (P3 y P6), la orientación por rol y el recorrido del formulario segmentado (P7). Q12 explora herramientas, funcionalidades indispensables, presupuesto y aprobación. El avance de referencia del 62 % y GR118 en mantenimiento son datos de la semilla.
+
+</p>
+
+<p align="justify">
+
+La evidencia visual muestra una sesión grupal de cuatro recuadros de videollamada. Quedan sin verificar la navegación, las respuestas exploratorias, las solicitudes de ayuda y cualquier intención de compra. Las oportunidades que corresponde cotejar son la distinción de entradas y salidas, la visibilidad de fecha y responsable, el reconocimiento de incidencias prioritarias y la claridad del contacto de demostración. La captación requiere constancia de solicitudes recibidas y calificadas.
+
+</p>
+
+<p align="center"><img src="assets/chapter-8/tb2/ArquiTech-TB2-To-Be-Validation-Contratantes.png" width="800" alt="Captura de la videollamada To-Be del segmento de contratantes"></p>
+<p align="center"><em>Evidencia audiovisual TB2. To-Be Validation — Contratantes.</em></p>
+
+**Trazabilidad de los recorridos previstos**
+
+| Participante | Segmento | Experimentos y preguntas relacionados | Funcionalidades previstas | Objetivo de la observación | Tipo de evidencia esperada | Condición experimental | Estado de la evidencia |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| [S02](#entrevista-s02) | Supervisor | EC01, EC05, EC06, EC07, EC08 y Q11. | Inventario, historial, reporte semanal, incidencias y conectividad. | Observar cómo verifica la entrada, el saldo y el reporte, y conocer cómo registra información con conectividad limitada. | Observación cualitativa de tareas y respuestas a Q11. | Sin asignación | Registro grupal incorporado. Tareas sin verificar. |
+| [S03](#entrevista-s03) | Supervisor | EC02, EC03, EC05, EC07, EC08 y Q11. | Asistencia, tareas prioritarias, historial, incidencias y conectividad. | Observar el registro de asistencia y el criterio de prioridad, y conocer las prácticas de registro sin conexión. | Observación cualitativa de tareas y respuestas a Q11. | Sin asignación | Registro grupal incorporado. Tareas sin verificar. |
+| [C01](#entrevista-c01) | Contratante | EC04, EC07 y EC10. | Seguimiento de obra, maquinaria, incidencias, reporte y propuesta de valor. | Observar el acceso a la información de obra y explorar cómo se forma la confianza en el seguimiento digital. | Observación cualitativa de tareas y respuestas de cierre. | Sin asignación | Registro grupal incorporado. Tareas sin verificar. |
+| [C02](#entrevista-c02) | Contratante | EC04, EC05 y EC10. | Consumo, movimientos, historial, reporte, permisos y propuesta de valor. | Observar si distingue entradas y usos e interpreta los datos de trazabilidad disponibles para su rol. | Observación cualitativa de tareas y respuestas de cierre. | Sin asignación | Registro grupal incorporado. Tareas sin verificar. |
+| [C03](#entrevista-c03) | Contratante | EC04, EC09, EC10 y Q12. | Navegación, seguimiento, propuesta de valor, demostración y criterios de contratación. | Explorar la facilidad de navegación, la comprensión del mecanismo de contacto y las condiciones de una posible contratación. | Observación cualitativa de tareas y respuestas exploratorias a Q12. | Sin asignación | Registro grupal incorporado. Tareas sin verificar. |
 
 | Bloque | Evidencia disponible | Evidencia pendiente |
 | --- | --- | --- |
 | EC01–EC06 | Recorridos de laboratorio Web, datos simulados y comprobaciones de interfaz y API. | Sesiones comparables por rol, casos correctos, tiempos, ayuda, errores, reintentos, reportes y costos conforme a la escala de cada tarjeta. |
 | EC07 | Registro del ensayo técnico con incidencias simuladas y evidencia de la interfaz de alertas. | Piloto de dos semanas, bitácora de eventos, confirmación de detección y costo de seguimiento. |
-| EC08 y Q11 | Ensayo técnico Android, conciliación del lote y pruebas del contrato idempotente. | Entrevistas sobre contexto de conectividad, validación del entorno y ensayo con supervisores y costos de reproceso. |
+| EC08 y Q11 | Ensayo técnico Android, conciliación del lote y pruebas del contrato idempotente. | Respuestas verificadas sobre contexto de conectividad, validación del entorno y ensayo con supervisores y costos de reproceso. |
 | EC09 | Recorridos técnicos y evidencia de la guía por rol. | Sesiones con usuarios nuevos, asignación independiente, registro de autonomía, asistencia y capacitación. |
-| EC10 y Q12 | Evidencia de variantes, continuidad del formulario e intención local de contacto. | Visitas únicas, solicitudes realmente recibidas y calificadas, gasto y entrevistas exploratorias con decisores. |
-
-<div style="text-align: justify;">
-<p align="justify">
-
-Después de cada sesión se registran el código del participante, el segmento, la versión, las tareas, los tiempos, los errores, la ayuda, los resultados, las limitaciones y las referencias autorizadas a video y capturas. Cuando corresponda, se registra también la condición asignada. Los datos de seguimiento, conciliación o adquisición se vinculan con su unidad de análisis. Para cada experimento se documentan los denominadores, las exclusiones y los costos aplicables antes de interpretar los resultados.
-
-</p>
-</div>
-
-<p align="justify">
-
-Las fuentes de referencia se conservan por producto y actividad. El guion 07 usa P1 y P3 para cotejar la entrada de 200 bolsas y el PDF de Centro, P4 y P5 para asistencia y prioridad de tareas en Torre y P2 y P6 para incidentes e historial. Para EC08, el resultado esperado del guion es 18 → 16 m³, una salida y cola vacía. La evidencia técnica disponible corresponde al laboratorio Android y al Backend BDD documentados en 8.4.1.
-
-</p>
-<p align="justify">
-
-El guion 08 usa P6 para cotejar Activo, 62 %, GR118 en mantenimiento e historial de Torre, P3 para el reporte y P7 para el formulario segmentado. La actividad de primer uso se registra como cualitativa salvo que cumpla la asignación y selección de EC09. Los casos Android registran APK, API y datos efectivos. La sesión complementaria de S01 aporta evidencia de validación general.
-
-</p>
-
-**Observaciones To-Be previstas por participante**
-
-<div style="text-align: justify;">
-<p align="justify">
-
-Los códigos y las tareas referenciadas remiten a los registros individuales de 6.3.2. Las cinco sesiones se han planificado para observación cualitativa y carecen de una asignación experimental. La condición se consignará únicamente cuando exista una asignación conforme al protocolo aplicable. Cuando ambos recorridos formen parte de una misma sesión, se utilizará el enlace de la grabación compartida. El timing y la duración permitirán localizar el fragmento To-Be dentro de la grabación consolidada. Las tareas adicionales de EC05 o EC08 se identifican por guion y experimento, con su propia referencia de video, cuando no tengan un código en la entrevista general.
-
-</p>
-</div>
-
-| Participante | Segmento | Experimentos y preguntas relacionados | Funcionalidades previstas | Objetivo de la observación | Tipo de evidencia esperada | Condición experimental | Estado de ejecución |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| [S02](#entrevista-s02) | Supervisor | EC01, EC05, EC06, EC07, EC08 y Q11. | Inventario, historial, reporte semanal, incidencias y conectividad. | Observar cómo verifica la entrada, el saldo y el reporte, y conocer cómo registra información con conectividad limitada. | Observación cualitativa de tareas y respuestas a Q11. | Sin asignación | Pendiente de ejecución |
-| [S03](#entrevista-s03) | Supervisor | EC02, EC03, EC05, EC07, EC08 y Q11. | Asistencia, tareas prioritarias, historial, incidencias y conectividad. | Observar el registro de asistencia y el criterio de prioridad, y conocer las prácticas de registro sin conexión. | Observación cualitativa de tareas y respuestas a Q11. | Sin asignación | Pendiente de ejecución |
-| [C01](#entrevista-c01) | Contratante | EC04, EC07 y EC10. | Seguimiento de obra, maquinaria, incidencias, reporte y propuesta de valor. | Observar el acceso a la información de obra y explorar cómo se forma la confianza en el seguimiento digital. | Observación cualitativa de tareas y respuestas de cierre. | Sin asignación | Pendiente de ejecución |
-| [C02](#entrevista-c02) | Contratante | EC04, EC05 y EC10. | Consumo, movimientos, historial, reporte, permisos y propuesta de valor. | Observar si distingue entradas y usos e interpreta los datos de trazabilidad disponibles para su rol. | Observación cualitativa de tareas y respuestas de cierre. | Sin asignación | Pendiente de ejecución |
-| [C03](#entrevista-c03) | Contratante | EC04, EC09, EC10 y Q12. | Navegación, seguimiento, propuesta de valor, demostración y criterios de contratación. | Explorar la facilidad de navegación, la comprensión del mecanismo de contacto y las condiciones de una posible contratación. | Observación cualitativa de tareas y respuestas exploratorias a Q12. | Sin asignación | Pendiente de ejecución |
-
-| Participante | Tareas relacionadas en 6.3.2 | Resultados observados | Tiempo | Errores | Solicitudes de ayuda | Respuestas a preguntas exploratorias | Limitaciones | Captura | Enlace del video | Timing | Duración del fragmento |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| [S02](#entrevista-s02) | W2, W2a, W6, W7 y Q11 | Pendiente | Pendiente | Pendiente | Pendiente | Pendiente (Q11) | Pendiente | Pendiente <!-- Pendiente: incorporar captura To-Be autorizada de S02. --> | Pendiente | Pendiente | Pendiente |
-| [S03](#entrevista-s03) | W4, W4a, W5, W5a, W6 y Q11 | Pendiente | Pendiente | Pendiente | Pendiente | Pendiente (Q11) | Pendiente | Pendiente <!-- Pendiente: incorporar captura To-Be autorizada de S03. --> | Pendiente | Pendiente | Pendiente |
-| [C01](#entrevista-c01) | L1–L3, W1a, W4, W5 y PC | Pendiente | Pendiente | Pendiente | Pendiente | Pendiente (preguntas de cierre) | Pendiente | Pendiente <!-- Pendiente: incorporar captura To-Be autorizada de C01. --> | Pendiente | Pendiente | Pendiente |
-| [C02](#entrevista-c02) | L1, L3, W1, W3–W3c, W5 y PC | Pendiente | Pendiente | Pendiente | Pendiente | Pendiente (preguntas de cierre) | Pendiente | Pendiente <!-- Pendiente: incorporar captura To-Be autorizada de C02. --> | Pendiente | Pendiente | Pendiente |
-| [C03](#entrevista-c03) | L1, L3, L5, W1a, W3, W5 y Q12a–Q12d | Pendiente | Pendiente | Pendiente | Pendiente | Pendiente (Q12) | Pendiente | Pendiente <!-- Pendiente: incorporar captura To-Be autorizada de C03. --> | Pendiente | Pendiente | Pendiente |
+| EC10 y Q12 | Evidencia de variantes, continuidad del formulario e intención local de contacto. | Visitas únicas, solicitudes realmente recibidas y calificadas, gasto y respuestas verificadas de decisores. |
 
 ## 8.4. Experiment Aftermath & Analysis
 
