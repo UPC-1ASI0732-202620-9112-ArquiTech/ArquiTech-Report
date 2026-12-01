@@ -11276,12 +11276,12 @@ La validación To-Be vincula las preguntas del Question Backlog (8.1.4) con EC01
 </p>
 <p align="justify">
 
-El guion 07 prevé observar a S02 y S03 durante 15 a 20 minutos adicionales. Usa Centro Logístico Sur para la entrada y el reporte asistido y Torre Residencial Norte para asistencia, prioridades, historial, incidencias y Q11. El guion 08 prevé observar a C01, C02 y C03 durante 10 a 15 minutos adicionales. Usa Torre para seguimiento y trazabilidad, y la Landing segmentada para explorar contacto y decisión de contratación. S01 conserva su sesión complementaria de validación general en Android. Los códigos corresponden a los recorridos identificados en 6.3.1.
+Se registran dos grabaciones grupales de TB2: [To-Be Validation Supervisores](#to-be-validation--supervisores) y [To-Be Validation Contratantes](#to-be-validation--contratantes). El guion 07 reúne materiales, asistencia, prioridades, historial, reportes, incidencias y conectividad con S02 y S03 como participantes previstos. El guion 08 aborda seguimiento, trazabilidad, avisos, navegación y contratación con C01, C02 y C03 como participantes previstos. Los códigos remiten a las entrevistas individuales de 6.3.2 y cada persona se cuenta una sola vez. S01 conserva un recorrido Android complementario previsto dentro de la validación general.
 
 </p>
 <p align="justify">
 
-El moderador identifica versión, rol y obra, comprueba la semilla y registra el inicio del fragmento To-Be dentro de la sesión. Los recorridos Web utilizan las respuestas de referencia de 6.3.2. El ensayo de conectividad requiere Android y un API de QA compatible. Los tiempos indicados son duraciones previstas del bloque cualitativo. Si se ejecuta un contraste formal, se aplican los criterios de selección, asignación, condición, escala y medición de 8.2.4 a 8.2.6.
+El protocolo cualitativo identifica producto, versión, rol, obra y tarea, y distingue las acciones del participante de las demostraciones del moderador. Las capturas respaldan el registro de ambas sesiones grupales. Las pantallas, el orden efectivo, las ayudas y las marcas de tiempo requieren revisar las grabaciones. Un contraste formal se documenta únicamente cuando satisface la selección, asignación, condiciones, escalas y medición de 8.2.4 a 8.2.6.
 
 </p>
 <p align="justify">
