@@ -7113,35 +7113,35 @@ Para la comprobación de los resultados se fijan saldos iniciales, estados de as
 
 <p align="justify">
 
-La planificación comprende cinco entrevistas adicionales, dos del segmento de supervisores de obra y tres del segmento de contratantes de empresas privadas. Si se ejecutan y documentan las cinco sesiones, se alcanzarán tres participantes registrados por segmento, dentro del rango de 3 a 5 establecido en el Project Statement. La cobertura en Android se registra por separado e incluye una sesión complementaria con S01, cuya validación de Landing Page y Web se realizó en AV2.
+El diseño comprende dos entrevistas de supervisores y tres de contratantes para TB2. Con S01, cuyo registro de AV2 se conserva, el registro reúne tres identificadores por segmento, dentro del rango de 3 a 5 previsto en el Project Statement. Las cinco sesiones de TB2 cuentan con evidencia audiovisual en 6.3.2. El uso de Android se verifica por separado, incluida la validación móvil complementaria prevista para S01.
 
 </p>
 
 | Código | Segmento objetivo | Enfoque de validación | Productos evaluados o previstos | Funcionalidades principales | Estado de ejecución |
 | --- | --- | --- | --- | --- | --- |
-| S01 (Oscar Vara) | Supervisores de obra | Validación general de AV2 y validación móvil complementaria | Landing Page y Frontend Web Application (AV2). Frontend Mobile Application (TB2). | En AV2, propuesta de valor, acceso, compra de cemento, incidencias y reporte semanal. En Android, stock, trabajadores, asistencia e incidencias. | AV2 realizada y registrada. Sesión móvil pendiente de ejecución. |
-| S02 | Supervisores de obra | Materiales, incidencias y reportes | Landing Page, Frontend Web Application y Frontend Mobile Application | Entrada de material existente, saldo, falla de maquinaria, PDF semanal, stock e incidencias en Android y preguntas de conectividad. | Pendiente de ejecución |
-| S03 | Supervisores de obra | Trabajadores, asistencia, tareas prioritarias y conectividad | Landing Page, Frontend Web Application y Frontend Mobile Application | Asistencia e historial, asignación y prioridad de tareas, incidencias, reporte y consultas de personal en Android. | Pendiente de ejecución |
-| C01 | Contratantes de empresas privadas | Seguimiento del avance y transparencia | Landing Page, Frontend Web Application y Frontend Mobile Application | Estado y avance de obra, maquinaria en mantenimiento, incidencias, PDF semanal y seguimiento en Android. | Pendiente de ejecución |
-| C02 | Contratantes de empresas privadas | Materiales, trazabilidad y confiabilidad de los reportes | Landing Page, Frontend Web Application y Frontend Mobile Application | Consumo, historial, responsable y fecha cuando estén visibles, permisos, incidencias, PDF Web y consulta del reporte en Android. | Pendiente de ejecución |
-| C03 | Contratantes de empresas privadas | Facilidad de uso, propuesta de valor e intención de contratación | Landing Page, Frontend Web Application y Frontend Mobile Application | Plan y solicitud de demostración, navegación por obra, maquinaria, materiales, incidencias, PDF Web y seguimiento en Android. | Pendiente de ejecución |
+| S01 (Oscar Vara) | Supervisores de obra | Validación general de AV2 y validación móvil complementaria | Landing Page y Frontend Web Application (AV2). Frontend Mobile Application (TB2). | En AV2, propuesta de valor, acceso, compra de cemento, incidencias y reporte semanal. En Android, stock, trabajadores, asistencia e incidencias. | AV2 realizada y registrada. Sesión móvil sin evidencia adicional. |
+| S02 (Miguel) | Supervisores de obra | Materiales, incidencias y reportes | Landing Page, Frontend Web Application y Frontend Mobile Application | Entrada de material existente, saldo, falla de maquinaria, PDF semanal, stock e incidencias en Android y preguntas de conectividad. | Captura y video registrados. Ejecución por tarea sin verificar. |
+| S03 (Luis) | Supervisores de obra | Trabajadores, asistencia, tareas prioritarias y conectividad | Landing Page, Frontend Web Application y Frontend Mobile Application | Asistencia e historial, asignación y prioridad de tareas, incidencias, reporte y consultas de personal en Android. | Captura y video registrados. Ejecución por tarea sin verificar. |
+| C01 (Carlos) | Contratantes de empresas privadas | Seguimiento del avance y transparencia | Landing Page, Frontend Web Application y Frontend Mobile Application | Estado y avance de obra, maquinaria en mantenimiento, incidencias, PDF semanal y seguimiento en Android. | Captura y video registrados. Ejecución por tarea sin verificar. |
+| C02 (José) | Contratantes de empresas privadas | Materiales, trazabilidad y confiabilidad de los reportes | Landing Page, Frontend Web Application y Frontend Mobile Application | Consumo, historial, responsable y fecha cuando estén visibles, permisos, incidencias, PDF Web y consulta del reporte en Android. | Captura y video registrados. Ejecución por tarea sin verificar. |
+| C03 (Diego) | Contratantes de empresas privadas | Facilidad de uso, propuesta de valor e intención de contratación | Landing Page, Frontend Web Application y Frontend Mobile Application | Plan y solicitud de demostración, navegación por obra, maquinaria, materiales, incidencias, PDF Web y seguimiento en Android. | Captura y video registrados. Ejecución por tarea sin verificar. |
 
 **Perfiles y guiones de referencia**
 
 <p align="justify">
 
-Los códigos S01–S03 y C01–C03 enlazan diseño, registros y evidencias. S01 identifica a Oscar Vara, entrevistado en AV2. Los otros cinco nombres y sus características describen personajes ficticios varones para ensayar la moderación y representar los flujos. Los datos autorizados de las personas entrevistadas se incorporarán en 6.3.2. Los personajes son independientes de las cuentas y del personal ficticio del mock.
+Los códigos S01–S03 y C01–C03 enlazan el diseño, los registros individuales y los recorridos To-Be. Se emplean los identificadores autorizados en 6.3.2. Las cuentas, el personal y los datos de obra de los escenarios pertenecen al entorno de laboratorio.
 
 </p>
 
-| Código | Segmento | Participante histórico o perfil ficticio de demostración | Guion |
+| Código | Segmento | Participante o identificador autorizado | Guion |
 | --- | --- | --- | --- |
-| S01 | Supervisor | Oscar Vara, registro histórico de AV2 y sesión móvil complementaria. | 06 |
-| S02 | Supervisor | Miguel Ángel Torres Ramírez, 34 años, Ate, 8 años de experiencia. | 01 y 07 |
-| S03 | Supervisor | Luis Alberto Mendoza Flores, 38 años, San Juan de Lurigancho, 12 años de experiencia. | 02 y 07 |
-| C01 | Contratante | Carlos Eduardo Rojas Salazar, 42 años, Santiago de Surco, 15 años de experiencia. | 03 y 08 |
-| C02 | Contratante | José Antonio Vargas Medina, 36 años, San Miguel, 9 años de experiencia. | 04 y 08 |
-| C03 | Contratante | Diego Fernando Castillo Ramos, 32 años, Los Olivos, 7 años de experiencia. | 05 y 08 |
+| S01 | Supervisor | Oscar Vara, registro histórico de AV2 y validación Android complementaria prevista. | 06 |
+| S02 | Supervisor | Miguel | 01 y 07 |
+| S03 | Supervisor | Luis | 02 y 07 |
+| C01 | Contratante | Carlos | 03 y 08 |
+| C02 | Contratante | José | 04 y 08 |
+| C03 | Contratante | Diego | 05 y 08 |
 
 <p align="justify">
 
