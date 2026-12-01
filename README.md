@@ -76,6 +76,7 @@ Quispe Barzola, Fabricio Fabian - U202320442
 | 4.3 | 28/11/2026 | Quispe Barzola, Fabricio Fabian | <span style="display:block; text-align:justify;">Consolidación documental de la entrega TB2 (Integrante 3): planificación y registros de entrevistas en 6.3.1 a 6.3.3, validación móvil complementaria de S01, recorridos cualitativos To-Be y trazabilidad en 8.3.4 y 8.4.1, y preparación de About-the-Product Intro Video y Video App Validation.</span> |
 | 4.4 | 28/11/2026 | Quispe Barzola, Fabricio Fabian | <span style="display:block; text-align:justify;">Verificación del entorno público y del escenario ficticio Web, trazabilidad de 65 actividades, revisión heurística y consolidación de la evidencia técnica y audiovisual de TB2.</span> |
 | 4.5 | 28/11/2026 | Quispe Barzola, Fabricio Fabian | <span style="display:block; text-align:justify;">Consolidación de los diez guiones TB2 en las nueve secciones asignadas, con perfiles de demostración, escenarios y criterios por rol, evidencia técnica de referencia y secuencias audiovisuales.</span> |
+| 4.6 | 01/12/2026 | Quispe Barzola, Fabricio Fabian | <span style="display:block; text-align:justify;">Incorporación de nueve evidencias audiovisuales de TB2, actualización del diseño y registro de entrevistas generales y To-Be, evaluación heurística y análisis de EC01–EC10 y Q11–Q12, e integración de About-the-Product Intro Video y Video App Validation con sus límites de verificación.</span> |
 
 # Project Report Collaboration Insights
 
@@ -11940,43 +11941,41 @@ Finalmente, ArquiTech cuenta con una base funcional y con una primera evaluació
 
 <p align="justify">
 
-El guion 10 documenta el protocolo de validación de ArquiTech para Android con usuarios mediante Firebase App Distribution. El Project Statement local describe este procedimiento en la página 34 del PDF. La evidencia histórica de 5.2.5 corresponde a una distribución anterior. La toma inicial identificará a Foundex, la compilación aprobada y el alcance de la prueba con ambos roles.
+El Video App Validation presenta ArquiTech para Android y el procedimiento previsto de distribución mediante Firebase App Distribution. Su alcance comprende el acceso a las obras asignadas y las funciones de supervisión y seguimiento disponibles para cada perfil. La documentación distingue las demostraciones del presentador, el laboratorio en emulador, las instalaciones de testers, las pruebas en dispositivos físicos y la validación con participantes.
 
 </p>
 
-| Evidencia | Resultado comprobado |
+- **Título:** ArquiTech · Video App Validation · TB2.
+- **Responsable:** Fabricio Fabian Quispe Barzola (U202320442).
+- **Fecha de publicación y duración exacta:** Sin verificar. El guion simplificado tiene una duración objetivo de aproximadamente 4:30.
+- **Video:** [Ver Video App Validation en OneDrive institucional](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202320442_upc_edu_pe/IQBDbQFYkkf0RY6WZsbwQuAQAZflLfUqwbQwgqziQ8G_hWc?e=BofCBN).
+- **Compilación mostrada o distribuida:** Sin verificar. La referencia histórica de CI es 1.0.1, compilación 3, paquete <code>com.foundex.arquitech</code>.
+
+<p align="center"><img src="assets/chapter-8/tb2/ArquiTech-TB2-Video-App-Validation.png" width="800" alt="Portada de Video App Validation con ArquiTech y Firebase App Distribution"></p>
+<p align="center"><em>Portada de Video App Validation · TB2.</em></p>
+
+| Bloque del guion final | Duración objetivo | Contenido previsto |
+| --- | ---: | --- |
+| Presentación | 20 s | Introducción de Foundex, ArquiTech y el alcance de la validación. |
+| Firebase App Distribution | 40 s | Consola, versiones, testers y distribución de compilaciones; invitación, acceso, descarga e instalación. |
+| Presentación de la aplicación | 30 s | Inicio de sesión y acceso a proyectos asignados. |
+| Perfil Supervisor | 60 s | Materiales, personal, asistencia, maquinaria e incidencias para supervisión de obra. |
+| Perfil Contratante | 60 s | Estado y avance, materiales, maquinaria, incidencias y reportes para seguimiento de obras. |
+| Validación con usuarios | 30 s | Identificación de la evidencia de uso o evaluación por participantes que pueda verificarse. |
+| Conclusiones | 30 s | Alcance funcional y limitaciones de la validación. |
+
+| Evidencia técnica de referencia | Resultado o alcance |
 | --- | --- |
 | Binario de CI | Se descargó <code>app-debug.apk</code> de [GitHub Actions](https://github.com/UPC-1ASI0732-202620-9112-ArquiTech/ArquiTech-FrontendMobile/actions/runs/46160065191), artefacto 15269253666 del commit <code>03e35ca</code>. Manifiesto: <code>com.foundex.arquitech</code>, versión 1.0.1, compilación 3, Android mínimo API 24. SHA-256 <code>de694e0dd7e741a74332c7ee43666bf1581bfa53c64786314101a998bda52c66</code>. La retención informada finaliza el 12/12/2026. |
-| Firebase | Se conserva el antecedente de 5.2.5. La compilación de CI se verificó como binario de depuración. Su disponibilidad en el panel de Firebase y la instalación del APK por testers requieren confirmación. |
+| Firebase | 5.2.5 documenta una distribución anterior. La versión de la compilación mostrada, la entrega efectiva a testers y la instalación en Android requieren comprobación directa. |
 | Compatibilidad | El cliente Mobile apunta a Railway por defecto y admite un API alternativo al compilar. El OpenAPI publicado contiene la consulta de capacidades y el envío de movimientos offline. El GET de capacidad sin sesión devolvió 401. Se requiere un Supervisor autorizado para verificar la capacidad habilitada antes de sincronizar. |
-| Laboratorio EC08 | En el emulador histórico, 40 borradores persistieron durante el corte y reinicio. Se conciliaron 40/40, sin duplicados y con cola vacía, a los 50,7 s. En Backend BDD, un reenvío preservó un solo movimiento y saldo 35. La ejecución con el APK de CI y un dispositivo autorizado queda por documentar. |
+| Laboratorio EC08 | En el emulador y Backend aislado se conciliaron 40/40 borradores sin duplicados y con cola vacía a los 50,7 s. En Backend BDD, un reenvío preservó un solo movimiento y saldo 35. La prueba detallada de conectividad se omitió del guion simplificado. |
 
 <p align="justify">
 
-El responsable de Firebase seleccionará la aplicación, cargará o seleccionará la compilación aprobada, comprobará número y huella y la asignará a testers autorizados. Cada tester deberá aceptar la invitación con la cuenta invitada, descargar el APK, instalarlo y comprobar versión en Android. La sesión de producto inicia después, con autenticación en ArquiTech y elección de la obra de QA asignada. Registrar el APK instalado, versión de Android, dispositivo, rol, obra y API usado. Antes de medir, verificar que el catálogo y la asistencia correspondan a la semilla y que los permisos coincidan con el rol. La secuencia sigue la [guía de distribución de Firebase](https://firebase.google.com/docs/app-distribution/android/distribute-console) y la [guía de aceptación e instalación](https://firebase.google.com/docs/app-distribution/get-set-up-as-a-tester). En la captura se ocultan credenciales, cuentas e invitaciones privadas.
+La captura acredita la presentación inicial. La revisión de Stream devolvió HTTP 403. Quedan sin verificar las escenas efectivas, la compilación mostrada, las invitaciones, las instalaciones, los dispositivos y los resultados de participantes. El APK de GitHub Actions acredita una compilación técnica y requiere corroboración independiente con Firebase para establecer qué binario se distribuyó. Los resultados históricos de EC08 permanecen vinculados al laboratorio de 8.4.1.
 
 </p>
-
-| Tiempo previsto | Grabación y resultado esperado |
-| --- | --- |
-| 00:00–00:20 | Presentar Foundex, ArquiTech y el alcance de la validación. |
-| 00:20–00:55 | Mostrar la app y la compilación seleccionada en Firebase. La referencia de CI es 1.0.1, compilación 3, paquete <code>com.foundex.arquitech</code>. |
-| 00:55–01:40 | Mostrar invitación de tester autorizado, aceptación, descarga, instalación y verificación de versión. Registrar dispositivo y Android. |
-| 01:40–03:30 | Supervisor. Iniciar sesión en Torre de QA, consultar arena gruesa (18 m³, mínimo 10 m³), nómina y asistencia. Identificar la falta de fierro Alta y Pendiente. |
-| 03:30–04:50 | Contratante. Iniciar sesión en Torre de QA, consultar Activa y 62 %, GR118 en mantenimiento y Más → Reportes. Mostrar los controles de consulta. |
-| 04:50–06:50 | EC08. Precargar catálogo con saldo de 18 m³. Desactivar Wi-Fi y datos móviles y guardar un borrador de uso de 2 m³. Reiniciar y confirmar persistencia. Reconectar y consultar la capacidad autenticada del API. Si el API admite la operación, sincronizar y contrastar saldo esperado de 16 m³, una sola salida y cola vacía. Verificar unicidad con el mismo identificador en un reintento controlado. Si falta capacidad, capturar el estado del borrador y cerrar el bloque sin envío. |
-| 06:50–07:30 | Exponer los resultados observados por rol, mostrar la conciliación o documentar el bloqueo técnico y las limitaciones de la sesión. |
-
-<p align="justify">
-
-La evidencia de conectividad se compone del saldo previo, el estado de red, el borrador recuperado, la comprobación de capacidad y, si hubo envío, el historial, saldo final y estado de la cola. La edición identificará como históricos el lote de 40/40 a los 50,7 s y el caso BDD de saldo 35. Los resultados de testers se asociarán a la versión efectivamente instalada y a su entorno.
-
-</p>
-
-- **Responsable previsto:** Fabricio Fabian Quispe Barzola (u202320442).
-- **Fecha, testers, dispositivos, errores y resultados observados:** Pendientes de la sesión.
-- **Duración prevista:** 7:30.
-- **Duración definitiva, enlace y captura:** Pendientes de publicación.
 
 # Bibliografía
 
