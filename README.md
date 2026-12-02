@@ -86,6 +86,7 @@ Quispe Barzola, Fabricio Fabian - U202320442
 |  4.16   | 01/12/2026 | Espino Rossi, Victor Manuel       | <span style="display:block; text-align:justify;">Incorporación de la sección Video About-the-Team con la descripción, la portada, la secuencia de intervenciones y el enlace de YouTube.</span>                                                                                                                                                                                                                                                                                                                                                                            |
 |  4.17   | 01/12/2026 | Garcia Cerpa, Braden Raid         | <span style="display:block; text-align:justify;">Tablero de Trello público con las listas del Sprint TB2: estados de las tareas TB2-T45 a TB2-T48, nueva tarea TB2-T49 y tres capturas del Sprint TB2 y del To-Be Product Backlog - TB2 en 8.3.3.1.</span>                                                                                                                                                                                                                                                                                                                 |
 |  4.18   | 01/12/2026 | Quispe Barzola, Fabricio Fabian   | <span style="display:block; text-align:justify;">Actualización de About-the-Product Intro Video con los enlaces de OneDrive y YouTube, las intervenciones por segmento y sus implicaciones heurísticas, y evidencia del reproductor desplegado en la Landing Page. Se deja constancia del límite de duración del Anexo C y del recorte pendiente de publicación.</span> |
+|  4.19   | 01/12/2026 | Garcia Cerpa, Braden Raid         | <span style="display:block; text-align:justify;">Enlace a la sección Nosotros de la Landing Page, donde se incrusta el Video About-the-Team.</span> |
 
 # Project Report Collaboration Insights
 
@@ -12487,6 +12488,7 @@ El video presenta al equipo Foundex, responsable del desarrollo de ArquiTech, la
 - **Fecha de publicación:** 01/12/2026.
 - **Video en Microsoft Stream:** [Ver Video About-the-Team](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202411567_upc_edu_pe/IQCk4EcQuo-wRr_25zMKg0nUAQNrwJowkvNtgL_ybGhcePs?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=TCjZzE)
 - **Video en YouTube:** [Ver Video About-the-Team](https://youtu.be/D4OGR9eWiB4)
+- **Landing Page:** [Conoce al equipo](https://upc-1asi0732-202620-9112-arquitech.github.io/ArquiTech-LandingPage/#team), en la sección Nosotros, con el reproductor de YouTube y un enlace alternativo.
 
 **Figura 276**  
 _Portada del Video About-the-Team · TB2_
