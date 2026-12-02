@@ -12448,7 +12448,7 @@ El video presenta al equipo Foundex, responsable del desarrollo de ArquiTech, la
 - **Equipo:** Foundex. Integrantes: Garcia Cerpa, Braden Raid; Chacaliaza Minaya, Eduardo Fabian; Quispe Barzola, Fabricio Fabian; y Espino Rossi, Victor Manuel.
 - **Duración:** 00:04:11.
 - **Fecha de publicación:** 01/12/2026.
-- **Video en Microsoft Stream (OneDrive institucional):** [Ver Video About-the-Team](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202411567_upc_edu_pe/IQCk4EcQuo-wRr_25zMKg0nUAQNrwJowkvNtgL_ybGhcePs?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=TCjZzE)
+- **Video en Microsoft Stream:** [Ver Video About-the-Team](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202411567_upc_edu_pe/IQCk4EcQuo-wRr_25zMKg0nUAQNrwJowkvNtgL_ybGhcePs?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=TCjZzE)
 - **Video en YouTube:** [Ver Video About-the-Team](https://youtu.be/D4OGR9eWiB4)
 
 **Figura 276**  
