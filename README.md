@@ -82,9 +82,9 @@ Quispe Barzola, Fabricio Fabian - U202320442
 |  4.12   | 01/12/2026 | Quispe Barzola, Fabricio Fabian   | <span style="display:block; text-align:justify;">Incorporación de nueve evidencias audiovisuales de TB2, actualización del diseño y registro de entrevistas generales y To-Be, evaluación heurística y análisis de EC01–EC10 y Q11–Q12, e integración de About-the-Product Intro Video y Video App Validation con sus límites de verificación.</span>                                                                                                                                                                                                                      |
 |  4.13   | 01/12/2026 | Quispe Barzola, Fabricio Fabian   | <span style="display:block; text-align:justify;">Consolidación académica de los registros de entrevistas, recorridos To-Be, evaluación heurística, resultados experimentales y documentación audiovisual TB2 a partir de los guiones, los MP4 locales y la evidencia técnica disponible.</span>                                                                                                                                                                                                                                                                            |
 |  4.14   | 01/12/2026 | Espino Rossi, Victor Manuel       | <span style="display:block; text-align:justify;">Actualización de 8.4.2, 8.5 y 8.5.1 con la revisión del Question Backlog en el TB2, el resultado de cada etapa del Learning Workflow en el TB2 y el seguimiento de los acuerdos de la sesión de Shareback.</span>                                                                                                                                                                                                                                                                                                         |
-|  4.15   | 02/12/2026 | Garcia Cerpa, Braden Raid         | <span style="display:block; text-align:justify;">Corrección del Student Outcome del Integrante 1; incorporación de las tareas de los Integrantes 2, 3 y 4 al Sprint Backlog TB2 (8.3.3.1); etiquetas de figura para las nueve capturas audiovisuales de la TB2 con renumeración de figuras y referencias; título del Capítulo IV y reemplazo de términos observados en el Anexo E del enunciado.</span>                                                                                                                                                                    |
+|  4.15   | 01/12/2026 | Garcia Cerpa, Braden Raid         | <span style="display:block; text-align:justify;">Corrección del Student Outcome del Integrante 1; incorporación de las tareas de los Integrantes 2, 3 y 4 al Sprint Backlog TB2 (8.3.3.1); etiquetas de figura para las nueve capturas audiovisuales de la TB2 con renumeración de figuras y referencias; título del Capítulo IV y reemplazo de términos observados en el Anexo E del enunciado.</span>                                                                                                                                                                    |
 |  4.16   | 01/12/2026 | Espino Rossi, Victor Manuel       | <span style="display:block; text-align:justify;">Incorporación de la sección Video About-the-Team con la descripción, la portada, la secuencia de intervenciones y el enlace de YouTube.</span>                                                                                                                                                                                                                                                                                                                                                                            |
-|  4.17   | 02/12/2026 | Garcia Cerpa, Braden Raid         | <span style="display:block; text-align:justify;">Tablero de Trello público con las listas del Sprint TB2: estados de las tareas TB2-T45 a TB2-T48, nueva tarea TB2-T49 y tres capturas del Sprint TB2 y del To-Be Product Backlog - TB2 en 8.3.3.1.</span>                                                                                                                                                                                                                                                                                                                 |
+|  4.17   | 01/12/2026 | Garcia Cerpa, Braden Raid         | <span style="display:block; text-align:justify;">Tablero de Trello público con las listas del Sprint TB2: estados de las tareas TB2-T45 a TB2-T48, nueva tarea TB2-T49 y tres capturas del Sprint TB2 y del To-Be Product Backlog - TB2 en 8.3.3.1.</span>                                                                                                                                                                                                                                                                                                                 |
 |  4.18   | 01/12/2026 | Quispe Barzola, Fabricio Fabian   | <span style="display:block; text-align:justify;">Actualización de About-the-Product Intro Video con los enlaces de OneDrive y YouTube, las intervenciones por segmento y sus implicaciones heurísticas, y evidencia del reproductor desplegado en la Landing Page. Se deja constancia del límite de duración del Anexo C y del recorte pendiente de publicación.</span> |
 
 # Project Report Collaboration Insights
@@ -10882,21 +10882,21 @@ _Listas del Sprint TB2 en Trello_
 
 <p align="center"><img src="assets/chapter-8/tb2/ArquiTech-TB2-Sprint-Board-Trello.png" width="900" alt="Listas Sprint TB2 To-do, In-Process, To-Review y Done en Trello"></p>
 
-_Nota._ Elaboración propia (tablero de Trello ArquiTech - Product Backlog, 02/12/2026).
+_Nota._ Elaboración propia (tablero de Trello ArquiTech - Product Backlog, 01/12/2026).
 
 **Figura 221**  
 _Tareas de la lista Sprint TB2 - Done con su responsable_
 
 <p align="center"><img src="assets/chapter-8/tb2/ArquiTech-TB2-Sprint-Done-Trello.png" width="900" alt="Cuarenta y nueve tarjetas de la lista Sprint TB2 - Done con etiqueta de responsable"></p>
 
-_Nota._ Elaboración propia (tablero de Trello ArquiTech - Product Backlog, 02/12/2026). La lista completa se muestra en cuatro tramos consecutivos, de izquierda a derecha.
+_Nota._ Elaboración propia (tablero de Trello ArquiTech - Product Backlog, 01/12/2026). La lista completa se muestra en cuatro tramos consecutivos, de izquierda a derecha.
 
 **Figura 222**  
 _Lista To-Be Product Backlog - TB2 con las historias TB-HU11 a TB-HU13_
 
 <p align="center"><img src="assets/chapter-8/tb2/ArquiTech-TB2-To-Be-Product-Backlog-Trello.png" width="520" alt="Trece tarjetas de la lista To-Be Product Backlog - TB2"></p>
 
-_Nota._ Elaboración propia (tablero de Trello ArquiTech - Product Backlog, 02/12/2026). La lista se muestra en dos tramos consecutivos.
+_Nota._ Elaboración propia (tablero de Trello ArquiTech - Product Backlog, 01/12/2026). La lista se muestra en dos tramos consecutivos.
 
 ##### Evidencia visual del To-Be Product Backlog
 
