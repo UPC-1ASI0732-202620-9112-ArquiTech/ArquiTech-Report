@@ -85,9 +85,10 @@ Quispe Barzola, Fabricio Fabian - U202320442
 |  4.15   | 01/12/2026 | Garcia Cerpa, Braden Raid         | <span style="display:block; text-align:justify;">Corrección del Student Outcome del Integrante 1; incorporación de las tareas de los Integrantes 2, 3 y 4 al Sprint Backlog TB2 (8.3.3.1); etiquetas de figura para las nueve capturas audiovisuales de la TB2 con renumeración de figuras y referencias; título del Capítulo IV y reemplazo de términos observados en el Anexo E del enunciado.</span>                                                                                                                                                                    |
 |  4.16   | 01/12/2026 | Espino Rossi, Victor Manuel       | <span style="display:block; text-align:justify;">Incorporación de la sección Video About-the-Team con la descripción, la portada, la secuencia de intervenciones y el enlace de YouTube.</span>                                                                                                                                                                                                                                                                                                                                                                            |
 |  4.17   | 01/12/2026 | Garcia Cerpa, Braden Raid         | <span style="display:block; text-align:justify;">Tablero de Trello público con las listas del Sprint TB2: estados de las tareas TB2-T45 a TB2-T48, nueva tarea TB2-T49 y tres capturas del Sprint TB2 y del To-Be Product Backlog - TB2 en 8.3.3.1.</span>                                                                                                                                                                                                                                                                                                                 |
-|  4.18   | 01/12/2026 | Quispe Barzola, Fabricio Fabian   | <span style="display:block; text-align:justify;">Actualización de About-the-Product Intro Video con los enlaces de OneDrive y YouTube, las intervenciones por segmento y sus implicaciones heurísticas, y evidencia del reproductor desplegado en la Landing Page. Se deja constancia del límite de duración del Anexo C y del recorte pendiente de publicación.</span> |
-|  4.19   | 01/12/2026 | Garcia Cerpa, Braden Raid         | <span style="display:block; text-align:justify;">Enlace a la sección Nosotros de la Landing Page, donde se incrusta el Video About-the-Team.</span> |
-|  4.20   | 01/12/2026 | Quispe Barzola, Fabricio Fabian   | <span style="display:block; text-align:justify;">Sustitución del About-the-Product Intro Video por la edición de 2:51,45 en YouTube, OneDrive y la Landing Page. Actualización de la secuencia audiovisual y verificación del límite de duración del Anexo C.</span> |
+|  4.18   | 01/12/2026 | Quispe Barzola, Fabricio Fabian   | <span style="display:block; text-align:justify;">Actualización de About-the-Product Intro Video con los enlaces de OneDrive y YouTube, las intervenciones por segmento y sus implicaciones heurísticas, y evidencia del reproductor desplegado en la Landing Page. Se deja constancia del límite de duración del Anexo C y del recorte pendiente de publicación.</span>                                                                                                                                                                                                    |
+|  4.19   | 01/12/2026 | Garcia Cerpa, Braden Raid         | <span style="display:block; text-align:justify;">Enlace a la sección Nosotros de la Landing Page, donde se incrusta el Video About-the-Team.</span>                                                                                                                                                                                                                                                                                                                                                                                                                        |
+|  4.20   | 01/12/2026 | Quispe Barzola, Fabricio Fabian   | <span style="display:block; text-align:justify;">Sustitución del About-the-Product Intro Video por la edición de 2:51,45 en YouTube, OneDrive y la Landing Page. Actualización de la secuencia audiovisual y verificación del límite de duración del Anexo C.</span>                                                                                                                                                                                                                                                                                                       |
+|  4.21   | 01/12/2026 | Espino Rossi, Victor Manuel       | <span style="display:block; text-align:justify;">Incorporación del video de exposición del TB2 en el Anexo A.</span>                                                                                                                                                                                                                                                                                                                                                                                                                                                       |
 
 # Project Report Collaboration Insights
 
@@ -12241,16 +12242,16 @@ La sección audiovisual está ubicada dentro de Producto, debajo de los tres cua
 
 **Secuencia de la versión publicada**
 
-| Inicio aproximado | Contenido |
-| --- | --- |
-| 00:05 | Presentación de Foundex y ArquiTech; coordinación de obras, control de recursos y actualización de información. |
-| 00:33 | Supervisor. Gestión Web de materiales y movimientos, personal, asistencia, tareas, maquinaria, incidencias y reportes. |
-| 01:03 | Contratante. Consulta de proyectos, avance, recursos, maquinaria e incidencias para facilitar el seguimiento y la toma de decisiones. |
-| 01:30 | ArquiTech para Android. Acceso a la información de obra desde dispositivos móviles con conexión a Internet. |
-| 01:58 | Cierre de la presentación promocional. |
-| 02:05 | Intervención del supervisor sobre los filtros de asistencia y el estado de carga de trabajadores. |
-| 02:19 | Intervención del contratante sobre la orientación inicial. |
-| 02:35 | Cierre sobre las funcionalidades Web y Mobile y la propuesta comercial. |
+| Inicio aproximado | Contenido                                                                                                                             |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
+| 00:05             | Presentación de Foundex y ArquiTech; coordinación de obras, control de recursos y actualización de información.                       |
+| 00:33             | Supervisor. Gestión Web de materiales y movimientos, personal, asistencia, tareas, maquinaria, incidencias y reportes.                |
+| 01:03             | Contratante. Consulta de proyectos, avance, recursos, maquinaria e incidencias para facilitar el seguimiento y la toma de decisiones. |
+| 01:30             | ArquiTech para Android. Acceso a la información de obra desde dispositivos móviles con conexión a Internet.                           |
+| 01:58             | Cierre de la presentación promocional.                                                                                                |
+| 02:05             | Intervención del supervisor sobre los filtros de asistencia y el estado de carga de trabajadores.                                     |
+| 02:19             | Intervención del contratante sobre la orientación inicial.                                                                            |
+| 02:35             | Cierre sobre las funcionalidades Web y Mobile y la propuesta comercial.                                                               |
 
 **Opiniones y valoraciones complementarias**
 
@@ -12260,10 +12261,10 @@ Según la síntesis comunicada por el responsable, ambos participantes considera
 
 </p>
 
-| Segmento representado | Valoraciones expresadas sobre 7 | Recomendación sobre 10 |
-| --- | --- | --- |
-| Supervisor de obra | Propuesta de valor 7; beneficios 6; plan 7; acceso a la obra 7; asistencia 6; historial 5; asignación 6; priorización 7; incidencias 6; reportes 7; consulta móvil de personal 6. | Entre 8 y 9. |
-| Contratante de empresa privada | Propuesta de valor 7; plan 6; solicitud de demostración 6; acceso Web 7; avance 7; maquinaria 7; materiales 6; incidencias 7. | 9. |
+| Segmento representado          | Valoraciones expresadas sobre 7                                                                                                                                                   | Recomendación sobre 10 |
+| ------------------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------- |
+| Supervisor de obra             | Propuesta de valor 7; beneficios 6; plan 7; acceso a la obra 7; asistencia 6; historial 5; asignación 6; priorización 7; incidencias 6; reportes 7; consulta móvil de personal 6. | Entre 8 y 9.           |
+| Contratante de empresa privada | Propuesta de valor 7; plan 6; solicitud de demostración 6; acceso Web 7; avance 7; maquinaria 7; materiales 6; incidencias 7.                                                     | 9.                     |
 
 <p align="justify">
 
@@ -12568,3 +12569,17 @@ Como parte de la evidencia correspondiente a la entrega AV2, se adjunta el video
 
 **Video de exposición AV2:**  
 [Exposición AV2 - ArquiTech](https://youtu.be/YmYAtcxGM_M)
+
+### TB2 - Trabajo Final
+
+<p align="justify">
+
+Como parte de la evidencia correspondiente a la entrega TB2, se adjunta el video de exposición del proyecto ArquiTech, en el cual se presentan los principales resultados desarrollados durante el Trabajo Final.
+
+</p>
+
+**Video de exposición TB2 (Microsoft Stream, OneDrive institucional):**  
+[Exposición TB2 - ArquiTech](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202411567_upc_edu_pe/IQAej-8ulqGyRZCFyt_UAkuGAUHRhFSAc2AAzk5QXH3AYBc?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=ZwvcvH)
+
+**Video de exposición TB2 (YouTube):**  
+[Exposición TB2 - ArquiTech](https://youtu.be/q1R-hNs8Z5o)
