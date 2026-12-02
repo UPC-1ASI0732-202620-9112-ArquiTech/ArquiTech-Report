@@ -82,6 +82,7 @@ Quispe Barzola, Fabricio Fabian - U202320442
 |  4.12   | 01/12/2026 | Quispe Barzola, Fabricio Fabian   | <span style="display:block; text-align:justify;">Incorporación de nueve evidencias audiovisuales de TB2, actualización del diseño y registro de entrevistas generales y To-Be, evaluación heurística y análisis de EC01–EC10 y Q11–Q12, e integración de About-the-Product Intro Video y Video App Validation con sus límites de verificación.</span>                                                                                                                                                                                                                      |
 |  4.13   | 01/12/2026 | Quispe Barzola, Fabricio Fabian   | <span style="display:block; text-align:justify;">Consolidación académica de los registros de entrevistas, recorridos To-Be, evaluación heurística, resultados experimentales y documentación audiovisual TB2 a partir de los guiones, los MP4 locales y la evidencia técnica disponible.</span>                                                                                                                                                                                                                                                                            |
 |  4.14   | 01/12/2026 | Espino Rossi, Victor Manuel       | <span style="display:block; text-align:justify;">Actualización de 8.4.2, 8.5 y 8.5.1 con la revisión del Question Backlog en el TB2, el resultado de cada etapa del Learning Workflow en el TB2 y el seguimiento de los acuerdos de la sesión de Shareback.</span>                                                                                                                                                                                                                                                                                                         |
+|  4.15   | 02/12/2026 | Garcia Cerpa, Braden Raid         | <span style="display:block; text-align:justify;">Corrección del Student Outcome del Integrante 1; incorporación de las tareas de los Integrantes 2, 3 y 4 al Sprint Backlog TB2 (8.3.3.1); etiquetas de figura para las nueve capturas audiovisuales de la TB2 con renumeración de figuras y referencias; título del Capítulo IV y reemplazo de términos observados en el Anexo E del enunciado.</span> |
 
 # Project Report Collaboration Insights
 
@@ -598,7 +599,7 @@ En el siguiente cuadro se describe las acciones realizadas y enunciados de concl
 <strong>AV2:</strong> Durante el AV2, ejecutó el análisis estático, la evaluación de seguridad y la revisión de Pull Requests (6.2), implementó el monitoreo continuo de disponibilidad con alertas y notificaciones mediante GitHub Actions e Issues (7.4) y elaboró el Web and Mobile Tracking Plan (8.2.8). Actuó con responsabilidad profesional al reportar con transparencia las limitaciones de la verificación, como la ausencia de aprobaciones humanas en los Pull Requests, y al diseñar un seguimiento sin proveedores externos de analítica que registra solo las señales necesarias.
 
 <br><br>
-<strong>TB2:</strong> Durante el TB2, actualizó el diseño y el registro de las entrevistas de validación (6.3), consolidó la metodología y los guiones de la validación To-Be (8.3.4), incorporó las verificaciones del TB2 al análisis de resultados de EC01–EC10 (8.4.1) y preparó los guiones del About-the-Product Intro Video y de la validación de la aplicación móvil. Actuó con responsabilidad profesional al declarar que, al cierre de la entrega, no existían entrevistas To-Be con asignación experimental, sin presentar recorridos asistidos por IA ni sesiones planificadas como evidencia de usuarios.
+<strong>TB2:</strong> Durante el TB2, actualizó el diseño y el registro de las entrevistas de validación (6.3), consolidó el procedimiento y los guiones de la validación To-Be (8.3.4), incorporó las verificaciones del TB2 al análisis de resultados de EC01–EC10 (8.4.1) y preparó los guiones del About-the-Product Intro Video y de la validación de la aplicación móvil. Actuó con responsabilidad profesional al declarar que, al cierre de la entrega, no existían entrevistas To-Be con asignación experimental, sin presentar recorridos asistidos por IA ni sesiones planificadas como evidencia de usuarios.
 
 <br><br>
 
@@ -626,7 +627,7 @@ En el siguiente cuadro se describe las acciones realizadas y enunciados de concl
 <strong>AV2:</strong> Durante el AV2, elaboró la planificación de experimentos del Capítulo VIII (As-Is Summary, Raw Material, Experiment-Ready Questions, Question Backlog y Experiment Cards), así como las Hypotheses y las Domain Business Metrics; además, re-priorizó el Question Backlog con los resultados de los experimentos (8.4.2), documentó la sesión de Shareback y el Learning Workflow (8.5.1) consolidó el Registro de Versiones, el Student Outcome y el Collaboration Insights del informe, y realizó y analizó la entrevista de validación con un supervisor de obra (6.3.2 y 6.3.3). Actuó con responsabilidad profesional al diferenciar las metas propuestas de los resultados observados, acompañar cada hipótesis con su hipótesis nula, exigir datos ficticios y consentimiento de los participantes, y limitar las Experiment Cards a métricas definidas previamente para evitar decisiones basadas en métricas de vanidad.
 
 <br><br>
-<strong>TB2:</strong> Durante el TB2, actualizó las pruebas unitarias, de integración, BDD y de sistema (6.1.1 a 6.1.4); corrigió en Frontend Web y Landing Page los 26 hallazgos de la auditoría UX recibida, empezando por los cinco de severidad 3, cada uno con su commit (6.4.2.4); incorporó escenarios BDD To-Be en el Backend; y actualizó las historias de usuario TB-HU11 a TB-HU13, el Product Backlog, el Sprint Backlog y las evidencias de implementación To-Be (8.3.1 a 8.3.3.4). Actuó con responsabilidad profesional al atender la retroalimentación de otro equipo con correcciones trazables y verificadas con pruebas, en particular al impedir que las acciones de ensayo de la vista mejorada modificaran el inventario y la asistencia reales.
+<strong>TB2:</strong> Durante el TB2, actualizó las pruebas unitarias, de integración, BDD y de sistema (6.1.1 a 6.1.4); corrigió en Frontend Web y Landing Page los 26 hallazgos de la auditoría UX recibida, empezando por los cinco de severidad 3, cada uno con su commit (6.4.2.4); incorporó escenarios BDD To-Be en el Backend; y actualizó las historias de usuario TB-HU11 a TB-HU13, el Product Backlog, el Sprint Backlog y las evidencias de implementación To-Be (8.3.1 a 8.3.3.4). Actuó con responsabilidad profesional al atender la retroalimentación de otro equipo con correcciones trazables y verificadas con pruebas, en particular al hacer que las acciones de la vista mejorada indicaran con claridad que registran movimientos y asistencia reales, eliminando las etiquetas «de ensayo» y las notas automáticas del experimento.
 
 </td>
 
@@ -713,7 +714,7 @@ En el siguiente cuadro se describe las acciones realizadas y enunciados de concl
 <strong>AV2:</strong> Durante el AV2, priorizó el Question Backlog con criterios de confianza, riesgo, impacto e interés, y definió para cada hipótesis una métrica de negocio y otra financiera. Esto le permitió emitir juicios sobre el impacto económico de ArquiTech para las pymes constructoras, como horas administrativas, reprocesos y costo de adquisición de clientes, y sobre su impacto social, al priorizar la transparencia y autonomía del contratante y una adopción accesible para usuarios con distinta experiencia digital.
 
 <br><br>
-<strong>TB2:</strong> Durante el TB2, las correcciones de la auditoría consideraron el impacto social y económico de la experiencia de uso: impedir que las acciones de ensayo alteren el inventario y la asistencia reales protege la información de la que dependen las decisiones de compra y de personal, mientras que la adaptación de las tablas a pantallas móviles y la consistencia del idioma facilitan el uso en obra a usuarios con distinta experiencia digital.
+<strong>TB2:</strong> Durante el TB2, las correcciones de la auditoría consideraron el impacto social y económico de la experiencia de uso: etiquetar con claridad las acciones que registran inventario y asistencia reales protege la información de la que dependen las decisiones de compra y de personal, mientras que la adaptación de las tablas a pantallas móviles y la consistencia del idioma facilitan el uso en obra a usuarios con distinta experiencia digital.
 
   </td>
 
@@ -3360,6 +3361,7 @@ _Impact Mapping de ArquiTech_
 ![Impact Mapping de ArquiTech](assets/chapter-3/impact-mapping/impact-map-final.png)
 
 </div>
+
 # Capítulo IV: Product Design
 
 ## 4.1. Style Guidelines
@@ -7475,8 +7477,12 @@ Q11 contextualiza el celular en el recorrido, la computadora al cierre y el recu
 | M3  | Localizar las incidencias pendientes en Android.                                                           | Frontend Mobile Application | Recorrido descrito oralmente.    |
 | Q11 | Describir cuándo registra información de obra, con qué dispositivo y qué hace ante cortes de conexión.     | Entrevista                  | Pregunta abordada en el diálogo. |
 
+**Figura 154**  
+_Entrevista de validación S02 — Miguel_
+
 <p align="center"><img src="assets/chapter-6/ArquiTech-TB2-Validation-Interview-S02-Miguel.png" width="800" alt="Captura de la videollamada S02 con Miguel"></p>
-<p align="center"><em>Evidencia audiovisual TB2. Entrevista de validación S02 — Miguel.</em></p>
+
+_Nota._ Elaboración propia a partir del video de la entrega TB2.
 
 ##### Entrevista S03
 
@@ -7522,8 +7528,12 @@ Se comentan las consultas móviles de personal, asistencia e incidencias. En Q11
 | M3  | Consultar las incidencias pendientes en Android.                                  | Frontend Mobile Application | Recorrido descrito oralmente.    |
 | Q11 | Describir cómo registra y recupera información de obra cuando pierde la conexión. | Entrevista                  | Pregunta abordada en el diálogo. |
 
+**Figura 155**  
+_Entrevista de validación S03 — Luis_
+
 <p align="center"><img src="assets/chapter-6/ArquiTech-TB2-Validation-Interview-S03-Luis.png" width="800" alt="Captura de la videollamada S03 con Luis"></p>
-<p align="center"><em>Evidencia audiovisual TB2. Entrevista de validación S03 — Luis.</em></p>
+
+_Nota._ Elaboración propia a partir del video de la entrega TB2.
 
 #### Segmento objetivo #2: Contratantes de empresas privadas
 
@@ -7570,8 +7580,12 @@ P6 comprobó la consulta por rol y el estado de la maquinaria. En el contexto li
 | M2  | Consultar la maquinaria de la obra en Android.                                        | Frontend Mobile Application | Recorrido descrito oralmente.    |
 | PC  | Explicar qué información aporta transparencia, le resulta útil y le genera confianza. | Entrevista                  | Pregunta abordada en el diálogo. |
 
+**Figura 156**  
+_Entrevista de validación C01 — Carlos_
+
 <p align="center"><img src="assets/chapter-6/ArquiTech-TB2-Validation-Interview-C01-Carlos.png" width="800" alt="Captura de la videollamada C01 con Carlos"></p>
-<p align="center"><em>Evidencia audiovisual TB2. Entrevista de validación C01 — Carlos.</em></p>
+
+_Nota._ Elaboración propia a partir del video de la entrega TB2.
 
 ##### Entrevista C02
 
@@ -7611,8 +7625,12 @@ Se describen las incidencias de fierro y ladrillos, el PDF semanal del 23 al 29/
 | M3  | Consultar el reporte disponible en Android.                                                         | Frontend Mobile Application | Recorrido descrito oralmente.    |
 | PC  | Explicar qué datos sustentan la confianza, la trazabilidad y la utilidad del reporte.               | Entrevista                  | Pregunta abordada en el diálogo. |
 
+**Figura 157**  
+_Entrevista de validación C02 — José_
+
 <p align="center"><img src="assets/chapter-6/ArquiTech-TB2-Validation-Interview-C02-Jose.png" width="800" alt="Captura de la videollamada C02 con José"></p>
-<p align="center"><em>Evidencia audiovisual TB2. Entrevista de validación C02 — José.</em></p>
+
+_Nota._ Elaboración propia a partir del video de la entrega TB2.
 
 ##### Entrevista C03
 
@@ -7660,8 +7678,12 @@ Q12 ilustra la decisión de contratación con seguimiento, materiales, incidenci
 | Q12c | Indicar qué precio mensual consideraría razonable y bajo qué condiciones.                             | Entrevista                  | Pregunta abordada en el diálogo. |
 | Q12d | Identificar quién aprueba la contratación en la empresa.                                              | Entrevista                  | Pregunta abordada en el diálogo. |
 
+**Figura 158**  
+_Entrevista de validación C03 — Diego_
+
 <p align="center"><img src="assets/chapter-6/ArquiTech-TB2-Validation-Interview-C03-Diego.png" width="800" alt="Captura de la videollamada C03 con Diego"></p>
-<p align="center"><em>Evidencia audiovisual TB2. Entrevista de validación C03 — Diego.</em></p>
+
+_Nota._ Elaboración propia a partir del video de la entrega TB2.
 
 #### Limitaciones de las entrevistas
 
@@ -7966,7 +7988,7 @@ Los problemas se clasifican según la siguiente escala de severidad.
 
 Las operaciones de crear, editar y eliminar dispositivos solo definen qué ocurre cuando tienen éxito. La vista no presenta el error de estas operaciones: el formulario puede permanecer abierto después de pulsar Guardar, o el dispositivo puede seguir en la lista tras confirmar su eliminación, sin explicar si hubo un problema de conexión, validación o permisos. El mensaje de error de carga inicial no cubre estos fallos de guardado.
 
-**Figura 154**  
+**Figura 159**  
 _Formulario de dispositivo después de un intento de guardado fallido, sin explicación visible_
 
 <p align="center">
@@ -7986,7 +8008,7 @@ Mostrar un mensaje junto al formulario o la tarjeta, conservar los datos ingresa
 
 En Alertas, las acciones de marcar una alerta como resuelta, crear un umbral y cambiar una preferencia de notificación no muestran un error propio si la petición falla. La persona puede repetir la acción sin saber si se guardó o pensar que desactivó un aviso cuando el cambio no se confirmó.
 
-**Figura 155**  
+**Figura 160**  
 _Preferencia de notificación que no se guarda y no presenta un mensaje de error_
 
 <p align="center">
@@ -8006,7 +8028,7 @@ Incorporar mensajes de éxito y error por acción. Mantener el estado anterior s
 
 La vista de Suscripción muestra «¡Pago realizado! Tu comprobante llegará por correo.» al encontrar paid=1 en la dirección. Ese mensaje no espera una confirmación del estado del pago desde el servidor. Por ello, la interfaz puede anunciar un pago exitoso sin haberlo comprobado.
 
-**Figura 156**  
+**Figura 161**  
 _Mensaje de pago realizado al abrir la ruta con paid=1 sin completar una compra_
 
 <p align="center">
@@ -8026,7 +8048,7 @@ Mostrar «Estamos verificando tu pago» al regresar de la pasarela. Consultar el
 
 Los interruptores comunican si están activados o desactivados, pero no tienen un nombre accesible ni muestran el texto que se les asigna desde el formulario. En Notificaciones, el nombre del canal está en un elemento separado sin asociación con el botón. En Nuevo local no se muestra la etiqueta «Los domingos no cuentan como hora punta». El estado queda visible sin una etiqueta que explique con claridad qué se cambia.
 
-**Figura 157**  
+**Figura 162**  
 _Interruptor de exclusión de domingos sin su etiqueta en el formulario de local_
 
 <p align="center">
@@ -8046,7 +8068,7 @@ Asignar a cada interruptor un nombre mediante aria-label o aria-labelledby y mos
 
 Los diálogos no relacionan su título con el nombre accesible, no llevan el foco al contenido al abrirse, no contienen el recorrido de Tab ni devuelven el foco al control de origen al cerrarse. Se contempla el cierre con Escape. Esto deja sin implementar la orientación y el recorrido necesarios para completar los formularios con teclado o lector de pantalla.
 
-**Figura 158**  
+**Figura 163**  
 _Recorrido de teclado del formulario de dispositivo con foco fuera del diálogo_
 
 <p align="center">
@@ -8066,7 +8088,7 @@ Asociar el título con aria-labelledby, llevar el foco al primer control útil, 
 
 El diálogo se centra en una capa fija, pero UiModal no define altura máxima ni desplazamiento vertical para su contenido. Agregar dispositivo contiene numerosos campos. Esta combinación presenta un riesgo de que el inicio o los botones del formulario queden fuera del área visible en un celular o con zoom.
 
-**Figura 159**  
+**Figura 164**  
 _Comprobación de alcance de los controles de Agregar dispositivo en vista móvil_
 
 <p align="center">
@@ -8086,7 +8108,7 @@ Limitar el contenido a la altura disponible y habilitar desplazamiento vertical 
 
 Login muestra «Verifica tus credenciales» para cualquier excepción, incluida una falta de conexión. Registro responde «No se pudo crear la cuenta. Intenta nuevamente.» sin orientar sobre la causa ni el siguiente paso. Una persona puede cambiar una contraseña correcta o repetir un registro que no podrá completarse hasta que se restablezca el servicio.
 
-**Figura 160**  
+**Figura 165**  
 _Error de conexión presentado como un problema de credenciales en el inicio de sesión_
 
 <p align="center">
@@ -8106,7 +8128,7 @@ Diferenciar problemas de conexión y disponibilidad de los errores de validació
 
 En Métodos de pago, el botón de papelera llama directamente a la eliminación de la tarjeta. No se presenta una confirmación con sus últimos dígitos ni una opción para deshacer. Un clic accidental puede obligar a volver a registrar el medio de pago. La mutación tampoco presenta un mensaje específico si la eliminación falla.
 
-**Figura 161**  
+**Figura 166**  
 _Eliminación directa de un medio de pago desde su botón de papelera_
 
 <p align="center">
@@ -8126,7 +8148,7 @@ Pedir confirmación antes de retirar la tarjeta e identificarla por marca y últ
 
 La pantalla de verificación utiliza el mismo estado de error cuando falta el enlace válido o la petición falla. En ese estado no ofrece un control para reenviar el correo de verificación. La persona no puede resolver desde esa pantalla la necesidad de un nuevo enlace.
 
-**Figura 162**  
+**Figura 167**  
 _Estado de error de verificación sin acción para reenviar el enlace_
 
 <p align="center">
@@ -8146,7 +8168,7 @@ Ofrecer «Solicitar otro correo de verificación» y una explicación en lenguaj
 
 El formulario traduce los tipos de equipo, por ejemplo COLD_ROOM como «Cámara de frío», pero la tarjeta muestra directamente el código del tipo. Tras registrar el equipo, la persona puede ver COLD_ROOM o DISPLAY_FRIDGE en lugar del nombre que eligió. La misma entidad usa dos vocabularios distintos en el formulario y en su tarjeta.
 
-**Figura 163**  
+**Figura 168**  
 _Tarjeta de dispositivo con un tipo interno como COLD_ROOM o DISPLAY_FRIDGE_
 
 <p align="center">
@@ -8166,7 +8188,7 @@ Compartir el mismo diccionario de etiquetas entre formulario, tarjetas, filtros 
 
 Los nombres de los perfiles de consumo están definidos solo en español. El selector del formulario y la tarjeta los muestran sin traducir, incluso cuando las etiquetas de alrededor están en inglés. Se produce una mezcla de idiomas en una misma tarea.
 
-**Figura 164**  
+**Figura 169**  
 _Formulario en inglés con perfiles como Cámara de frío o Sin perfil en español_
 
 <p align="center">
@@ -8186,7 +8208,7 @@ Definir una clave de traducción por perfil y resolver su etiqueta según el idi
 
 Ubicación y Perfil de consumo aparecen en el mismo formulario que los datos enviados al servidor, pero se guardan por separado en localStorage. La interfaz no explica esa diferencia. Al entrar desde otro navegador, los valores pueden faltar aunque el dispositivo siga registrado, lo que parece una pérdida de datos para quien completó el formulario.
 
-**Figura 165**  
+**Figura 170**  
 _Comparación de un mismo dispositivo con y sin sus datos locales en dos navegadores_
 
 <p align="center">
@@ -8206,7 +8228,7 @@ Guardar esos campos en el servidor junto al dispositivo o identificarlos expresa
 
 En Configuración, el segmento se selecciona en una tarjeta independiente que indica «Recuerda guardar los cambios arriba». El botón Guardar cambios pertenece visualmente a Datos de la cuenta. Idioma y tema, en cambio, se aplican al pulsarlos. La persona debe recordar qué preferencias se guardan inmediatamente y cuáles requieren volver a otra tarjeta.
 
-**Figura 166**  
+**Figura 171**  
 _Selección de segmento separada del botón que confirma su guardado_
 
 <p align="center">
@@ -8226,7 +8248,7 @@ Colocar una acción de guardado junto al segmento o unificar el formulario con u
 
 El enlace del pie de página rotulado About Energix, o su traducción al español, apunta a #problem. Su destino explica el problema energético en lugar de presentar a la empresa o al equipo. La etiqueta promete un contenido diferente del que la persona encuentra.
 
-**Figura 167**  
+**Figura 172**  
 _Destino del enlace Acerca de Energix en la sección del problema energético_
 
 <p align="center">
@@ -8246,7 +8268,7 @@ Crear una sección sobre Energix y enlazarla desde el pie, o cambiar la etiqueta
 
 Cuando falla el inicio de la cámara, el lector QR muestra «No se pudo acceder a la cámara. Revisa los permisos.». No ofrece Reintentar ni instrucciones para recuperar el permiso desde ese mismo estado. La persona debe deducir que necesita cambiar los permisos y cerrar y volver a abrir el lector.
 
-**Figura 168**  
+**Figura 173**  
 _Lector QR con permiso de cámara denegado y sin acción de reintento_
 
 <p align="center">
@@ -8266,7 +8288,7 @@ Añadir Reintentar y una indicación breve para habilitar la cámara. Ofrecer co
 
 En Nuevo local y Agregar dispositivo, varios campos son obligatorios, pero sus etiquetas no incorporan una marca o leyenda que lo indique. Algunos campos sí se anuncian como opcionales, como Zona, mientras otros opcionales, como Ubicación, no lo indican. La persona descubre parte de los requisitos recién al intentar guardar.
 
-**Figura 169**  
+**Figura 174**  
 _Campos obligatorios y opcionales sin una identificación visual uniforme_
 
 <p align="center">
@@ -8419,7 +8441,7 @@ Los errores serán puntuados tomando en cuenta la siguiente escala de severidad:
 
 En la vista mejorada, el registro guiado de materiales tiene el botón "Confirmar movimiento en datos de ensayo", el registro rápido de asistencia tiene "Guardar asistencia de ensayo" y la guía de Proyectos invita a "Registrar un material en entorno de ensayo". Estos textos hacen creer al usuario que trabaja en un entorno de prueba, pero las acciones se guardan en los datos reales de la obra: al confirmar un uso de 1 kg de cemento aparece el mensaje "Movimiento de ensayo registrado. Se actualizará el stock." y el stock del inventario baja de 450 kg a 449 kg. Además, los registros se guardan con notas internas como "EC01 - escenario controlado" y "EC02 - jornada de ensayo", que luego aparecen en el historial de la obra. Un supervisor podría "probar" la función y alterar sin querer el inventario o la asistencia.
 
-**Figura 170**  
+**Figura 175**  
 _Movimiento "de ensayo" que descuenta el stock real del inventario_
 
 <p align="center">
@@ -8439,7 +8461,7 @@ Quitar la palabra "ensayo" de los botones y mensajes si la acción guarda datos 
 
 La variante B del experimento EC10 tiene sus textos nuevos escritos directamente en español ("Menos tiempo registrando, más tiempo supervisando.", "Soy supervisor", "Solicitar demostración"), pero el resto del Landing Page sigue el idioma activo, que por defecto es inglés. El resultado es una misma pantalla con el menú, la tarjeta "From the site to the office" y las secciones "Our proposal" o "Benefits" en inglés, junto a titulares y botones en español. El selector de idioma no corrige el problema, porque los textos de la variante B no están traducidos.
 
-**Figura 171**  
+**Figura 176**  
 _Variante B del Landing Page con titulares en español y el resto en inglés_
 
 <p align="center">
@@ -8459,7 +8481,7 @@ Pasar los textos de la variante B a los archivos de traducción (`i18n`) con su 
 
 Al ingresar a Asistencia, la lista se filtra automáticamente por la fecha de hoy (desde y hasta) y el botón "Filtrar" muestra un contador "2". Si todavía no se ha registrado asistencia en el día, la pantalla muestra "No hay resultados para tu búsqueda. Prueba con otras palabras o limpia los filtros", aunque el usuario no escribió ninguna búsqueda. El supervisor puede pensar que la obra no tiene registros de asistencia, cuando el historial existe y solo está oculto por un filtro que él no aplicó. El problema se mantiene en la vista mejorada, donde el mensaje aparece debajo del panel de registro rápido.
 
-**Figura 172**  
+**Figura 177**  
 _Pantalla de Asistencia vacía con dos filtros activos por defecto_
 
 <p align="center">
@@ -8479,7 +8501,7 @@ Mostrar el filtro activo sobre la lista (por ejemplo, un chip "Hoy" con opción 
 
 El supervisor de obra trabaja principalmente en campo, desde el celular. En la vista móvil, las tablas (Materiales, Tareas, Trabajadores, Incidentes) conservan todas sus columnas dentro de una tarjeta con desplazamiento horizontal. En Materiales, la tabla mide 908 px dentro de una pantalla de 390 px: solo se ven Material, Cantidad y Stock, y el precio, la unidad, el proveedor y el menú de acciones (⋮), que sirve para editar o registrar movimientos, quedan fuera de la pantalla sin ninguna indicación de que se puede deslizar.
 
-**Figura 173**  
+**Figura 178**  
 _Tabla de Materiales en vista móvil con columnas recortadas_
 
 <p align="center">
@@ -8499,7 +8521,7 @@ En pantallas angostas, mostrar cada registro como una tarjeta (nombre, stock con
 
 Al hacer clic en "¿Olvidaste tu contraseña?", la aplicación muestra: "Por seguridad, el restablecimiento lo realiza el equipo de soporte de ArquiTech. Escríbenos desde el correo registrado en tu cuenta". No indica a qué correo escribir, y el texto "¿Necesitas ayuda? Contacta a soporte" no es un enlace. Un usuario que olvidó su contraseña no tiene forma de recuperar el acceso desde la aplicación; el correo de contacto (contacto@arquitech.com) solo aparece en el pie del Landing Page.
 
-**Figura 174**  
+**Figura 179**  
 _Mensaje de recuperación de contraseña sin medio de contacto_
 
 <p align="center">
@@ -8517,9 +8539,9 @@ Incluir el correo de soporte como enlace `mailto:` con el asunto ya escrito ("Re
 
 **Problema:**
 
-Varias pantallas muestran al usuario el vocabulario interno del equipo. La página de mejoras se titula "Laboratorio experimental" y cada tarjeta lleva un código como "EC06 · Variante B" o "EC01 · Variante B". En el Landing Page, la variante B muestra sobre el titular la etiqueta "ARQUITECH - EC10 / VARIANTE B" (Figura 171), y el formulario de demostración termina con "Prototipo experimental. No guarda correos en un servidor ni confirma conversiones comerciales" (Figura 183). Para un supervisor o un posible cliente estos términos no tienen significado y transmiten que el producto no está terminado.
+Varias pantallas muestran al usuario el vocabulario interno del equipo. La página de mejoras se titula "Laboratorio experimental" y cada tarjeta lleva un código como "EC06 · Variante B" o "EC01 · Variante B". En el Landing Page, la variante B muestra sobre el titular la etiqueta "ARQUITECH - EC10 / VARIANTE B" (Figura 176), y el formulario de demostración termina con "Prototipo experimental. No guarda correos en un servidor ni confirma conversiones comerciales" (Figura 188). Para un supervisor o un posible cliente estos términos no tienen significado y transmiten que el producto no está terminado.
 
-**Figura 175**  
+**Figura 180**  
 _Página "Laboratorio experimental" con los códigos de cada experimento_
 
 <p align="center">
@@ -8539,14 +8561,14 @@ Reservar los códigos de experimento para el registro interno de métricas y mos
 
 Los paneles de la vista mejorada muestran algunos valores tal como los envía el Backend. En "Alertas priorizadas de obra" el tipo de incidente aparece como "MATERIAL_SHORTAGE", mientras que la tabla de abajo dice "Falta de material", y el contador dice "1 alertas críticas". En el "Reporte asistido" del supervisor y en el panel del contratante el estado de la obra aparece como "ACTIVE", aunque el resto de la aplicación usa "Activo". El reporte asistido también resume los movimientos como "Entradas y usos: 1 y 3", un formato difícil de leer.
 
-**Figura 176**  
+**Figura 181**  
 _Alerta crítica con el tipo de incidente "MATERIAL_SHORTAGE"_
 
 <p align="center">
   <img src="assets/chapter-6/auditoria-recibida/07-alertas-valor-tecnico.png" width="900" alt="Panel Alertas priorizadas de obra con el texto 1 alertas críticas y la alerta MATERIAL_SHORTAGE">
 </p>
 
-**Figura 177**  
+**Figura 182**  
 _Reporte asistido con el estado "ACTIVE" y el resumen "Entradas y usos: 1 y 3"_
 
 <p align="center">
@@ -8566,7 +8588,7 @@ Reutilizar en los paneles las mismas traducciones de estados y tipos que ya usan
 
 Cada panel de la vista mejorada se inserta encima del contenido del módulo y en varios casos repite lo que ya está en la página. En Movimientos de materiales, el "Historial con trazabilidad" muestra los mismos movimientos que la tabla de abajo, por lo que el usuario ve dos veces el historial completo. En Tareas, el panel vuelve a listar las cinco tareas de la tabla. En el Reporte semanal del contratante, el panel repite avance, tareas e incidencias y ofrece un botón "Abrir reporte semanal" estando ya en esa página; en el del supervisor conviven "Descargar PDF" y "Generar PDF con datos consolidados" sin explicar la diferencia. En Materiales, el registro guiado duplica los botones "Registrar entrada" y "Registrar salida". Como consecuencia, en una pantalla de 1366 × 800 px la tabla principal de Materiales o de Movimientos empieza por debajo del primer pantallazo.
 
-**Figura 178**  
+**Figura 183**  
 _Movimientos de materiales con el historial mostrado dos veces_
 
 <p align="center">
@@ -8586,7 +8608,7 @@ Integrar cada mejora en el componente que ya existe en lugar de agregar un bloqu
 
 Cuando el panel y la tabla muestran los mismos datos, no coinciden. En Tareas, "Vaciado de losa del piso 7" figura como "Pendiente" en el panel y como "En progreso" en la tabla, y la etiqueta de vencida aparece como "VENCIDA" en el panel y "Vencida" en la tabla. En Movimientos, el panel usa "Uso" y "Entrada de material" mientras que la tabla usa "Salida" y "Entrada". Las fechas también cambian de formato: el panel muestra "10/11/2026 09:00" y la tabla "10 Nov 2026, 09:00", y las cantidades aparecen como "1000 unidad" en el panel y "+1,000 unidad" en la tabla.
 
-**Figura 179**  
+**Figura 184**  
 _Misma tarea con estado "Pendiente" en el panel y "En progreso" en la tabla_
 
 <p align="center">
@@ -8606,7 +8628,7 @@ Usar en los paneles los mismos componentes de etiqueta de estado, los mismos té
 
 El panel "Registro rápido por jornada" lista a los 12 trabajadores de la obra, cada uno con un desplegable "Seleccionar", y el botón "Guardar asistencia de ensayo" se mantiene deshabilitado hasta que se elige el estado de todos. No hay opción para marcar a todos como presentes y luego cambiar solo las excepciones, ni para guardar los que ya se completaron. En una obra real con decenas de trabajadores, el registro "rápido" exige tantas selecciones como personas.
 
-**Figura 180**  
+**Figura 185**  
 _Registro rápido con un desplegable por trabajador y el botón de guardar deshabilitado_
 
 <p align="center">
@@ -8626,7 +8648,7 @@ Agregar la acción "Marcar todos como presentes" y dejar como presente el valor 
 
 En la pantalla de Proyectos, la vista mejorada muestra la guía "Primeros pasos para supervisor" con botones "Explorar" para revisar tareas, registrar un material y revisar alertas. Esos botones abren el módulo del primer proyecto que aparece en la tabla, pero la guía no dice qué proyecto es. Si el usuario ordena, filtra o cambia de página, el destino cambia sin aviso, y puede terminar registrando un material en una obra distinta de la que pensaba.
 
-**Figura 181**  
+**Figura 186**  
 _Guía "Primeros pasos" en la lista de proyectos, sin indicar la obra de destino_
 
 <p align="center">
@@ -8646,7 +8668,7 @@ Mostrar la guía dentro de un proyecto ya seleccionado o pedir que el usuario el
 
 El nuevo botón "Vista original / Vista mejorada" ocupa espacio en la barra superior. En una pantalla de 390 px de ancho, el avatar que abre el menú de usuario (perfil y cierre de sesión) queda cortado en el borde derecho y la página entera se puede desplazar hacia los lados: mide 412 px con la vista original y 421 px con la vista mejorada. En la vista mejorada, además, el botón "Confirmar movimiento en datos de ensayo" se sale de su tarjeta.
 
-**Figura 182**  
+**Figura 187**  
 _Barra superior en celular con el avatar cortado en el borde derecho_
 
 <p align="center">
@@ -8666,7 +8688,7 @@ En pantallas angostas, mostrar el selector de vista solo con su ícono o moverlo
 
 En la variante B, el formulario "Solicitar demostración" pide la organización y el correo, pero el botón "Preparar solicitud de demostración" no envía nada: abre un correo prellenado en la aplicación de correo del dispositivo. Muchas personas usan el correo desde el navegador (Gmail u Outlook web) y no tienen una aplicación de correo configurada; en ese caso el clic no produce ningún resultado visible. El formulario no avisa antes de esta dependencia y la nota al pie habla de "prototipo experimental".
 
-**Figura 183**  
+**Figura 188**  
 _Formulario de solicitud de demostración de la variante B_
 
 <p align="center">
@@ -8686,7 +8708,7 @@ Enviar la solicitud a un servicio propio o de formularios y confirmar en pantall
 
 El segmento objetivo son supervisores de obra y contratantes de empresas en Lima, pero el Landing Page carga siempre en inglés ("Your site, organized. Your decisions, clear."), aunque el navegador esté configurado en español. El visitante tiene que encontrar el selector de idioma para leer la propuesta en su idioma. La aplicación web, en cambio, sí respeta el idioma del navegador, por lo que el paso del Landing Page a la aplicación se siente inconsistente.
 
-**Figura 184**  
+**Figura 189**  
 _Landing Page cargado en inglés con el navegador configurado en español_
 
 <p align="center">
@@ -8704,7 +8726,7 @@ Usar el español como idioma por defecto, o detectar el idioma del navegador en 
 
 **Problema:**
 
-En el encabezado del Landing Page (Figura 184), el botón que lleva a la aplicación web tiene como texto solo "ArquiTech →", igual que el logo de al lado. Un visitante no sabe si ese botón inicia sesión, abre una demo o vuelve al inicio de la página, y un usuario que ya tiene cuenta no encuentra una opción explícita de "Iniciar sesión".
+En el encabezado del Landing Page (Figura 189), el botón que lleva a la aplicación web tiene como texto solo "ArquiTech →", igual que el logo de al lado. Un visitante no sabe si ese botón inicia sesión, abre una demo o vuelve al inicio de la página, y un usuario que ya tiene cuenta no encuentra una opción explícita de "Iniciar sesión".
 
 **Recomendación:**
 
@@ -8719,7 +8741,7 @@ Cambiar el texto a la acción que realiza, por ejemplo "Iniciar sesión" o "Ingr
 
 En un ancho de 390 px, el bloque del video del equipo y la tarjeta de Misión y Visión miden más que la pantalla (522 px). Toda la página puede desplazarse hacia los lados y los textos de Misión y Visión quedan cortados en el borde derecho. Ocurre tanto en la versión pública como en las dos variantes del experimento EC10.
 
-**Figura 185**  
+**Figura 190**  
 _Sección Nosotros en vista móvil con el texto cortado a la derecha_
 
 <p align="center">
@@ -8739,14 +8761,14 @@ Apilar el video y la tarjeta en una sola columna con `width: 100%` y `min-width:
 
 En los formularios de registro, como "Registrar material" o "Registrar proyecto", ningún campo indica si es obligatorio u opcional. El usuario lo descubre al presionar el botón de guardar, cuando aparecen varios mensajes "Este campo es obligatorio" a la vez (en Registrar material: Material, Unidad de medida, Proveedor y RUC del proveedor).
 
-**Figura 186**  
+**Figura 191**  
 _Formulario Registrar material antes de enviar, sin marcas de campos obligatorios_
 
 <p align="center">
   <img src="assets/chapter-6/auditoria-recibida/17-registrar-material.png" width="900" alt="Diálogo Registrar material con todos los campos sin indicación de obligatorio">
 </p>
 
-**Figura 187**  
+**Figura 192**  
 _El mismo formulario después de intentar guardarlo vacío_
 
 <p align="center">
@@ -8764,7 +8786,7 @@ Marcar los campos obligatorios con un asterisco y una leyenda "\* Campo obligato
 
 **Problema:**
 
-En "Registrar material" (Figura 186), la unidad de medida se escribe a mano, sin opciones ni ejemplo. Esto permite registrar el mismo material con unidades escritas de formas distintas ("kg", "Kg", "kilos"; "unidad", "und") y dificulta comparar cantidades y leer los reportes. En el inventario evaluado ya conviven abreviaturas y palabras completas: "kg", "m³", "varilla", "unidad" y "litro".
+En "Registrar material" (Figura 191), la unidad de medida se escribe a mano, sin opciones ni ejemplo. Esto permite registrar el mismo material con unidades escritas de formas distintas ("kg", "Kg", "kilos"; "unidad", "und") y dificulta comparar cantidades y leer los reportes. En el inventario evaluado ya conviven abreviaturas y palabras completas: "kg", "m³", "varilla", "unidad" y "litro".
 
 **Recomendación:**
 
@@ -8777,7 +8799,7 @@ Reemplazar el campo por una lista desplegable con las unidades más usadas en ob
 
 **Problema:**
 
-El campo de contraseña del inicio de sesión muestra "••••••••" como placeholder (Figura 174), por lo que parece que ya tiene una contraseña guardada. En "Registrar material" (Figura 186), el placeholder del RUC del proveedor es "20100124567", un RUC completo de 11 dígitos con un color muy parecido al de un valor ingresado. En ambos casos el usuario puede creer que el campo ya está lleno.
+El campo de contraseña del inicio de sesión muestra "••••••••" como placeholder (Figura 179), por lo que parece que ya tiene una contraseña guardada. En "Registrar material" (Figura 191), el placeholder del RUC del proveedor es "20100124567", un RUC completo de 11 dígitos con un color muy parecido al de un valor ingresado. En ambos casos el usuario puede creer que el campo ya está lleno.
 
 **Recomendación:**
 
@@ -8792,7 +8814,7 @@ Dejar vacío el placeholder de la contraseña y, para el RUC, usar una indicaci�
 
 La tabla de Materiales muestra dos columnas numéricas, "Cantidad" y "Stock" (por ejemplo, Cemento: 500 y 450), sin explicar que "Cantidad" es el total ingresado y "Stock" lo disponible. "Cantidad" se muestra en negrita, por lo que destaca más que el stock disponible, que es el dato que el supervisor necesita para decidir si debe reabastecer. La columna "Fecha" tampoco aclara a qué se refiere: el cemento ingresó el 01 Oct 2026, pero la tabla muestra 10 Nov 2026, la fecha de su último movimiento.
 
-**Figura 188**  
+**Figura 193**  
 _Tabla de inventario con las columnas Cantidad, Stock y Fecha_
 
 <p align="center">
@@ -8812,7 +8834,7 @@ Renombrar las columnas como "Ingresado", "Disponible" y "Último movimiento" (o 
 
 En la sección "Nosotros", junto a la Misión y la Visión, aparece un bloque oscuro con un ícono de reproducción y el texto "Space for the team video" ("Espacio para el video del equipo" en español). El ícono parece un botón, pero no reproduce nada, y el bloque ocupa más de la mitad del ancho de la sección. Transmite la idea de que el sitio no está terminado.
 
-**Figura 189**  
+**Figura 194**  
 _Bloque provisional del video del equipo en la sección Nosotros_
 
 <p align="center">
@@ -8832,7 +8854,7 @@ Incrustar el video About-the-Team cuando esté publicado o, mientras tanto, ocul
 
 En el pie del Landing Page, los íconos de Facebook, Instagram y X enlazan a `https://www.facebook.com/`, `https://www.instagram.com/` y `https://x.com/`, no a perfiles de ArquiTech. Un posible cliente que quiera conocer más de la empresa termina en la página de inicio de la red social, lo que le resta credibilidad al producto. Además, el ícono de X todavía es el pájaro de Twitter.
 
-**Figura 190**  
+**Figura 195**  
 _Pie del Landing Page con los íconos de redes sociales_
 
 <p align="center">
@@ -8852,7 +8874,7 @@ Enlazar los perfiles reales de ArquiTech o retirar los íconos de las redes en l
 
 En el Reporte semanal aparecen textos como "1 entradas · 3 salidas" y "1 material(es) por debajo del stock mínimo", y en las alertas "1 alertas críticas", que no adaptan el plural a la cantidad. Además, el menú y el módulo se llaman "Incidentes", pero el reporte usa "Incidencias registradas" y "2 sin resolver en la obra", y dentro de la misma tabla del reporte vuelve a aparecer "Tipo de incidente".
 
-**Figura 191**  
+**Figura 196**  
 _Reporte semanal con plurales sin resolver y el término "Incidencias"_
 
 <p align="center">
@@ -8870,7 +8892,7 @@ Usar la pluralización de ngx-translate (formato ICU) para mostrar "1 entrada" y
 
 **Problema:**
 
-En toda la aplicación la acción principal se muestra con un botón naranja rojizo ("Añadir material", "Nuevo proyecto", "Iniciar sesión" y los botones de la vista mejorada). En los diálogos de registro, en cambio, el botón de confirmar es verde (Figura 186). Ese verde no se usa en ningún otro botón de acción, así que la misma jerarquía de acción se ve distinta según la pantalla.
+En toda la aplicación la acción principal se muestra con un botón naranja rojizo ("Añadir material", "Nuevo proyecto", "Iniciar sesión" y los botones de la vista mejorada). En los diálogos de registro, en cambio, el botón de confirmar es verde (Figura 191). Ese verde no se usa en ningún otro botón de acción, así que la misma jerarquía de acción se ve distinta según la pantalla.
 
 **Recomendación:**
 
@@ -8885,7 +8907,7 @@ Usar el mismo estilo de botón primario en las páginas y en los diálogos, y re
 
 Al iniciar sesión, la barra lateral muestra Materiales, Trabajadores, Asistencia y los demás módulos en gris, sin poder abrirlos. La explicación ("Selecciona un proyecto para ver sus módulos") aparece en letra pequeña al pie del menú, lejos de los elementos deshabilitados, y la forma de entrar a un proyecto es el enlace "Ver detalles". Un usuario nuevo puede pensar que no tiene permisos para esos módulos.
 
-**Figura 192**  
+**Figura 197**  
 _Lista de proyectos con los módulos del menú atenuados_
 
 <p align="center">
@@ -8903,7 +8925,7 @@ Ubicar el mensaje justo debajo de "Proyectos", en el lugar de los módulos, o mo
 
 **Problema:**
 
-En Materiales, la pestaña que no está seleccionada ("Movimientos" cuando se está en Inventario, e "Inventario" cuando se está en Movimientos) usa texto gris #746f6a sobre fondo #f1ede8, con una relación de contraste de 4,26:1. Es menor que el mínimo de 4,5:1 que exige WCAG 2.1 AA para texto de ese tamaño (13 px), por lo que puede leerse con dificultad en pantallas con mucho brillo, como en obra, o por personas con baja visión (Figura 188).
+En Materiales, la pestaña que no está seleccionada ("Movimientos" cuando se está en Inventario, e "Inventario" cuando se está en Movimientos) usa texto gris #746f6a sobre fondo #f1ede8, con una relación de contraste de 4,26:1. Es menor que el mínimo de 4,5:1 que exige WCAG 2.1 AA para texto de ese tamaño (13 px), por lo que puede leerse con dificultad en pantallas con mucho brillo, como en obra, o por personas con baja visión (Figura 193).
 
 **Recomendación:**
 
@@ -9035,25 +9057,25 @@ Los cuatro paquetes anteriores se verificaron mediante el registro de artefactos
 | Frontend Mobile | [CI 90](https://github.com/UPC-1ASI0732-202620-9112-ArquiTech/ArquiTech-FrontendMobile/actions/workflows/ci.yml) | `03e35ca` | 5 min 20 s     | APK de depuración | 84,7 MB         | Success |
 | Backend         | [CI 24](https://github.com/UPC-1ASI0732-202620-9112-ArquiTech/Arquitech-Backend/actions/workflows/ci.yml)        | `f59de5a` | 40 s           | JAR               | 67,4 MB         | Success |
 
-**Figura 193**  
+**Figura 198**  
 _CI 58 de Landing Page sobre main con estado Success y un artefacto de compilación_
 
 <p align="center"><img src="assets/chapter-7/continuous-delivery/tb2-continuous-delivery-landing.png" alt="CI 58 de Landing Page sobre main con estado Success y un artefacto de compilación" width="850"></p>
 <p align="center"><em>Entrega continua de Landing Page después de integrar el PR 17: CI 58, commit e98f2b3, build estático conservado y estado Success. Fuente: GitHub Actions, 28/11/2026.</em></p>
 
-**Figura 194**  
+**Figura 199**  
 _CI 98 de Frontend Web sobre main con estado Success y un artefacto de compilación_
 
 <p align="center"><img src="assets/chapter-7/continuous-delivery/tb2-continuous-delivery-web.png" alt="CI 98 de Frontend Web sobre main con estado Success y un artefacto de compilación" width="850"></p>
 <p align="center"><em>Entrega continua de Frontend Web después de integrar el PR 15: CI 98, commit fad5f76, build Angular conservado y estado Success. Fuente: GitHub Actions, 28/11/2026.</em></p>
 
-**Figura 195**  
+**Figura 200**  
 _CI 90 de Frontend Mobile sobre main con estado Success y un artefacto de compilación_
 
 <p align="center"><img src="assets/chapter-7/continuous-delivery/tb2-continuous-delivery-mobile.png" alt="CI 90 de Frontend Mobile sobre main con estado Success y un artefacto de compilación" width="850"></p>
 <p align="center"><em>Entrega continua de Frontend Mobile después de integrar el PR 13: CI 90, commit 03e35ca, APK de depuración conservado y estado Success. Fuente: GitHub Actions, 28/11/2026.</em></p>
 
-**Figura 196**  
+**Figura 201**  
 _CI 24 de Backend sobre main con estado Success y un artefacto de compilación_
 
 <p align="center"><img src="assets/chapter-7/continuous-delivery/tb2-continuous-delivery-backend.png" alt="CI 24 de Backend sobre main con estado Success y un artefacto de compilación" width="850"></p>
@@ -9080,13 +9102,13 @@ La Landing Page cuenta con un registro exitoso de `pages build and deployment` a
 | Producto        | Pipeline de producción o alcance actual                                                                                                                                                                                                                                                                              | Evidencia                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            | Limitación                                                                                                                                                                                                     |
 | --------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Frontend Web    | En la ejecución histórica documentada, el mismo merge/push a `main` activó de forma independiente dos procesos: **GitHub Actions CI:** `npm ci` → `npm run test:ci` → `npm run build` → SUCCESS; y **Cloudflare Workers Builds:** Cloudflare build → `npm run build` → `npx wrangler deploy` → producción → SUCCESS. | El merge [`ef847113`](https://github.com/UPC-1ASI0732-202620-9112-ArquiTech/ArquiTech-FrontendWeb/commit/ef8471131bac9e345e524dba1bd461519e779d92) obtuvo [CI exitoso](https://github.com/UPC-1ASI0732-202620-9112-ArquiTech/ArquiTech-FrontendWeb/actions/runs/37579481119) y [Workers Build exitoso](https://github.com/UPC-1ASI0732-202620-9112-ArquiTech/ArquiTech-FrontendWeb/runs/112656056986). La aplicación se encuentra publicada en [`arquitech-frontendweb.echacaliazaminaya.workers.dev`](https://arquitech-frontendweb.echacaliazaminaya.workers.dev). | GitHub Actions y Cloudflare Workers Builds fueron exitosos para el mismo commit, pero no existe una dependencia secuencial entre ambos; tampoco se extiende esta evidencia a una política general de rollback. |
-| Backend         | Cambio en `main` del repositorio conectado → Railway auto deploy.                                                                                                                                                                                                                                                    | La configuración de Railway identifica `main` como production branch y muestra el auto deploy activado; las Figuras 197 y 198 conservan esta evidencia.                                                                                                                                                                                                                                                                                                                                                                                                              | **Wait for CI desactivado en la evidencia histórica**; su estado en el proyecto activo no se acreditó. No se dispone de evidencia de un staging separado.                                                      |
+| Backend         | Cambio en `main` del repositorio conectado → Railway auto deploy.                                                                                                                                                                                                                                                    | La configuración de Railway identifica `main` como production branch y muestra el auto deploy activado; las Figuras 202 y 203 conservan esta evidencia.                                                                                                                                                                                                                                                                                                                                                                                                              | **Wait for CI desactivado en la evidencia histórica**; su estado en el proyecto activo no se acreditó. No se dispone de evidencia de un staging separado.                                                      |
 | Landing Page    | Publicación existente mediante `pages build and deployment` desde `gh-pages`.                                                                                                                                                                                                                                        | [Corrida 37563025123](https://github.com/UPC-1ASI0732-202620-9112-ArquiTech/ArquiTech-LandingPage/actions/runs/37563025123), asociada al commit [`0b2b0fff`](https://github.com/UPC-1ASI0732-202620-9112-ArquiTech/ArquiTech-LandingPage/commit/0b2b0fff).                                                                                                                                                                                                                                                                                                           | No existe evidencia de que el workflow CI añadido recientemente despliegue en GitHub Pages ni de que el merge `844f69d4` haya sido publicado por ese workflow.                                                 |
 | Frontend Mobile | El pipeline termina en la validación y compilación mediante `flutter build apk --debug`.                                                                                                                                                                                                                             | [Corrida 37578152804](https://github.com/UPC-1ASI0732-202620-9112-ArquiTech/ArquiTech-FrontendMobile/actions/runs/37578152804).                                                                                                                                                                                                                                                                                                                                                                                                                                      | Continuous Deployment hacia una tienda no implementado. En TB2 el APK se conserva como artifact de CI durante 14 días (sección 7.2), lo que constituye entrega continua, no publicación automática a usuarios. |
 
 No se dispone de una ejecución documentada de rollback para ninguno de los deployments descritos; por ello, no se presenta una estrategia de recuperación como si hubiera sido ejecutada.
 
-**Figura 197**  
+**Figura 202**  
 _Origen, rama y configuración de despliegue del backend en Railway_
 
 <p align="center">
@@ -9095,7 +9117,7 @@ _Origen, rama y configuración de despliegue del backend en Railway_
 
 _Nota._ Captura de configuración incluida en las evidencias del backend. Muestra el despliegue automático activado y la espera por CI desactivada; no identifica el commit de una publicación concreta.
 
-**Figura 198**  
+**Figura 203**  
 _Servicios de producción y configuración de variables del backend_
 
 <p align="center">
@@ -9110,13 +9132,13 @@ GitHub registra [pages build and deployment, corrida 37563025123](https://github
 
 **Actualización TB2 — despliegue y recuperación del Backend (29/11/2026).** El servicio activo corresponde al proyecto Railway `shimmering-optimism`, entorno production, con Backend y MySQL Online. Tras los despliegues fallidos del PR 16 se corrigió la configuración de fechas de Jackson 3 en el [PR 17](https://github.com/UPC-1ASI0732-202620-9112-ArquiTech/Arquitech-Backend/pull/17): se reemplazó la propiedad obsoleta de serialización por `spring.jackson.datatype.datetime.write-dates-as-timestamps=false` y se alineó la configuración de pruebas. [CI 25](https://github.com/UPC-1ASI0732-202620-9112-ArquiTech/Arquitech-Backend/actions/runs/46268171546) y [Code quality and security 18](https://github.com/UPC-1ASI0732-202620-9112-ArquiTech/Arquitech-Backend/actions/runs/46268171617) finalizaron con éxito antes del merge [bb2371f](https://github.com/UPC-1ASI0732-202620-9112-ArquiTech/Arquitech-Backend/commit/bb2371f972ea23062bf4156da8e1fc206cff80c0). El PR se integró sin aprobación adicional de un par. Railway registró el merge del PR 17 como ACTIVE y Deployment successful; la interfaz identifica Java 21.0.13 como runtime de Railway, distinto del objetivo Java 17 del proyecto y del JDK de CI. El [endpoint de salud](https://arquitech-backend-production-295b35f5.up.railway.app/actuator/health) respondió `{"groups":["liveness","readiness"],"status":"UP"}`. La recuperación observada corresponde a un despliegue correctivo hacia adelante, no a una ejecución de rollback. La configuración Source del proyecto activo y la alineación del código de los consumidores y del fallback del monitoreo se verificaron posteriormente; la comprobación de salud acredita disponibilidad técnica, no la ejecución de todas las operaciones de negocio.
 
-**Figura 199**  
+**Figura 204**  
 _Railway production: PR 17 activo, deployment successful y MySQL Online_
 
 <p align="center"><img src="assets/chapter-8/tb2-continuous-deployment-railway-success.png" width="950" alt="Railway production: PR 17 activo, deployment successful y MySQL Online"></p>
 <p align="center"><em>Despliegue correctivo de TB2 del PR 17 en Railway, con servicios Backend y MySQL Online. Fuente: Railway, 29/11/2026.</em></p>
 
-**Figura 200**  
+**Figura 205**  
 _Respuesta UP del endpoint Actuator Health en el nuevo dominio Railway_
 
 <p align="center"><img src="assets/chapter-8/tb2-continuous-deployment-backend-health.png" width="950" alt="Respuesta UP del endpoint Actuator Health en el nuevo dominio Railway"></p>
@@ -9124,7 +9146,7 @@ _Respuesta UP del endpoint Actuator Health en el nuevo dominio Railway_
 
 **Configuración de despliegue automático del proyecto activo (29/11/2026).** En Railway, el servicio del Backend está conectado al repositorio de la organización, utiliza el directorio raíz `/arquitech-back-end` y la rama de producción `main`. Se habilitó el despliegue automático y la interfaz muestra `Auto deploys when pushed to GitHub`. GitHub Actions valida los cambios mediante sus workflows de CI y seguridad; la evidencia de configuración acredita el disparador de despliegue por push, no una dependencia secuencial entre CI y Railway.
 
-**Figura 201**  
+**Figura 206**  
 _Railway Source: repositorio de la organización, directorio raíz, rama main y auto deploy habilitado_
 
 <p align="center"><img src="assets/chapter-7/continuous-deployment/tb2-continuous-deployment-railway-settings.png" width="950" alt="Railway Source: repositorio de la organización, directorio raíz, rama main y auto deploy habilitado"></p>
@@ -9136,13 +9158,13 @@ _Railway Source: repositorio de la organización, directorio raíz, rama main y 
 
 **Validación posterior de los consumidores (30/11/2026).** Tras registrar datos de demostración en el nuevo entorno, se verificó el inicio de sesión del supervisor en la Web publicada y en el Frontend Mobile ejecutado localmente mediante Flutter en Chrome (`localhost:4200`). Ambas interfaces recuperaron Edificio Residencial Los Álamos (42 %), Remodelación de Oficinas Torre Miraflores (18 %) y Vivienda Multifamiliar La Molina (100 %), con estados coincidentes. La consulta de proyectos de la Web mostró la respuesta REST correspondiente. Esta validación acredita el acceso y la consistencia de los proyectos consultados, no una prueba nativa de Android ni una regresión completa de todos los módulos.
 
-**Figura 202**  
+**Figura 207**  
 _Validación de proyectos en Frontend Web publicado_
 
 <p align="center"><img src="assets/chapter-7/continuous-deployment/tb2-frontend-web-production-validation.webp" width="950" alt="Validación de proyectos en Frontend Web publicado"></p>
 <p align="center"><em>Sesión de supervisor y respuesta REST de proyectos. Fuente: navegador, 30/11/2026.</em></p>
 
-**Figura 203**  
+**Figura 208**  
 _Validación de proyectos en Frontend Mobile mediante Chrome_
 
 <p align="center"><img src="assets/chapter-7/continuous-deployment/tb2-frontend-mobile-production-validation.webp" width="450" alt="Validación de proyectos en Frontend Mobile mediante Chrome"></p>
@@ -9150,7 +9172,7 @@ _Validación de proyectos en Frontend Mobile mediante Chrome_
 
 **Comprobación del disparo automático de Cloudflare (30/11/2026).** Con el repositorio nuevamente en la organización, el commit documental `docs: clarify production environment` sobre `main` activó una compilación de Workers Builds sin invocar el Deploy Hook. El historial registra Ready en 1 min 52 s y una versión posterior `35b0f1bd` identificada como Wrangler. La evidencia confirma el disparo automático y la compilación exitosa; en la captura el panel Active deployment todavía identifica la versión anterior `acd88570`, por lo que no acredita la asignación de tráfico a la versión nueva. La Web ya había sido validada funcionalmente después del despliegue mediante hook.
 
-**Figura 204**  
+**Figura 209**  
 _Compilación automática de Cloudflare tras un commit en main_
 
 <p align="center"><img src="assets/chapter-7/continuous-deployment/tb2-frontend-web-automatic-deployment.webp" width="950" alt="Compilación automática de Cloudflare tras un commit en main"></p>
@@ -9186,7 +9208,7 @@ La comprobación del endpoint desplegado `https://arquitech-backend-production-c
 </p>
 </div>
 
-**Figura 205**<br>
+**Figura 210**<br>
 _Verificación del endpoint de salud del Backend mediante Spring Boot Actuator._
 
 <p align="center">
@@ -9250,7 +9272,7 @@ El flujo implementado es `schedule/workflow_dispatch → pruebas de la lógica �
 | [GitHub Actions, ejecución 42637273053](https://github.com/UPC-1ASI0732-202620-9112-ArquiTech/Arquitech-Backend/actions/runs/42637273053) | `Success`; rama `main`, commit `d29eaa4`, evento `workflow_dispatch`; job `Check public availability` aprobado | Backend HTTP 200 en 159 ms; Frontend Web HTTP 200 en 92 ms; Landing Page HTTP 200 en 138 ms; un intento por destino y acción de incidentes `noop`.                             |
 | Monitor local contra Web y Landing, un intento y timeout de 10000 ms                                                                      | Web HTTP 200 en 637 ms; Landing HTTP 200 en 341 ms                                                             | Observación puntual de disponibilidad pública a las `2026-11-09T07:32:03.204Z`; no constituye histórico ni SLA.                                                                |
 
-**Figura 206**<br>
+**Figura 211**<br>
 _Ejecución satisfactoria del pipeline de monitoreo continuo de ArquiTech._
 
 <p align="center">
@@ -9278,13 +9300,13 @@ El registro completo de comandos, resultados y alcance local se conserva en [`ve
 
 El [historial de Actions](https://github.com/UPC-1ASI0732-202620-9112-ArquiTech/Arquitech-Backend/actions/workflows/continuous-monitoring.yml) permite localizar todas las corridas por número. Aunque el cron solicita un intervalo de 15 minutos, las ejecuciones consecutivas observadas están separadas aproximadamente entre cinco y nueve horas; no se acredita una periodicidad efectiva de 15 minutos, un SLA, ni la duración exacta de la indisponibilidad. Tampoco se acredita monitoreo de la aplicación instalada en dispositivos móviles.
 
-**Figura 207**  
+**Figura 212**  
 _Historial de ejecuciones programadas de Continuous Monitoring_
 
 <p align="center"><img src="assets/chapter-7/continuous-monitoring/tb2-continuous-monitoring-history.png" width="850" alt="Historial de ejecuciones programadas de Continuous Monitoring"></p>
 <p align="center"><em>Historial de ejecuciones programadas de Continuous Monitoring. Fuente: GitHub, evidencia TB2.</em></p>
 
-**Figura 208**  
+**Figura 213**  
 _Corrida 68: los tres destinos disponibles, HTTP 200 y acción noop_
 
 <p align="center"><img src="assets/chapter-7/continuous-monitoring/tb2-continuous-monitoring-success.png" width="850" alt="Corrida 68: los tres destinos disponibles, HTTP 200 y acción noop"></p>
@@ -9319,19 +9341,19 @@ En la ejecución 42637273053, los tres servicios respondieron satisfactoriamente
 
 **Actualización TB2 — incidente observado.** La corrida 65 detectó HTTP 404 en la URL monitoreada de Landing Page en los tres intentos y abrió el Issue 13. La corrida 66 registró nuevamente HTTP 404 y seleccionó suppress; la acción se verificó en su resumen de ejecución, cuya captura se incorpora como evidencia TB2. La corrida 67 confirmó HTTP 200 de los tres destinos y seleccionó recover; la 68 confirmó funcionamiento normal (noop). No se establece la causa raíz del 404 ni se atribuye al monitor la reparación del servicio. Los resultados acreditan detección, deduplicación y recuperación observada.
 
-**Figura 209**  
+**Figura 214**  
 _Corrida 65: Landing Page HTTP 404 tras tres intentos y acción open_
 
 <p align="center"><img src="assets/chapter-7/continuous-monitoring/tb2-continuous-monitoring-failure.png" width="850" alt="Corrida 65: Landing Page HTTP 404 tras tres intentos y acción open"></p>
 <p align="center"><em>Corrida 65: Landing Page HTTP 404 tras tres intentos y acción open. Fuente: GitHub, evidencia TB2.</em></p>
 
-**Figura 210**  
+**Figura 215**  
 _Corrida 66: Landing Page HTTP 404 tras tres intentos y acción suppress_
 
 <p align="center"><img src="assets/chapter-7/continuous-monitoring/tb2-continuous-monitoring-suppress.png" width="850" alt="Corrida 66: Landing Page HTTP 404 tras tres intentos y acción suppress"></p>
 <p align="center"><em>Corrida 66: supresión de alertas duplicadas ante la persistencia del HTTP 404 en Landing Page. Fuente: GitHub Actions, evidencia TB2.</em></p>
 
-**Figura 211**  
+**Figura 216**  
 _Corrida 67: disponibilidad recuperada de los tres destinos y acción recover_
 
 <p align="center"><img src="assets/chapter-7/continuous-monitoring/tb2-continuous-monitoring-recovery.png" width="850" alt="Corrida 67: disponibilidad recuperada de los tres destinos y acción recover"></p>
@@ -9354,13 +9376,13 @@ La ejecución manual 42637273053 confirmó que el paso de gestión de incidentes
 
 **Actualización TB2 — registro y notificación.** El [Issue 13](https://github.com/UPC-1ASI0732-202620-9112-ArquiTech/Arquitech-Backend/issues/13) fue creado por github-actions[bot] el 28/11/2026 a las 04:39:09 UTC con la etiqueta availability-incident, enlace a la corrida 65 y JSON de los tres intentos fallidos de Landing Page. El [comentario automático de recuperación](https://github.com/UPC-1ASI0732-202620-9112-ArquiTech/Arquitech-Backend/issues/13#issuecomment-7245998867) registra la disponibilidad recuperada a las 21:24:36 UTC, con enlace a la corrida 67 y resultados HTTP 200 de los tres destinos. El Issue se cerró como completed a las 21:24:38 UTC. Estos eventos prueban la creación del registro de alerta y el cierre automatizado; no prueban que los integrantes hayan recibido correo ni notificaciones externas. La suscripción al repositorio o a los incidentes debe verificarse individualmente.
 
-**Figura 212**  
+**Figura 217**  
 _Issue 13 creado automáticamente por github-actions con evidencia estructurada_
 
 <p align="center"><img src="assets/chapter-7/continuous-monitoring/tb2-continuous-monitoring-incident.png" width="850" alt="Issue 13 creado automáticamente por github-actions con evidencia estructurada"></p>
 <p align="center"><em>Issue 13 creado automáticamente por github-actions con evidencia estructurada. Fuente: GitHub, evidencia TB2.</em></p>
 
-**Figura 213**  
+**Figura 218**  
 _Issue 13 cerrado automáticamente como completado por github-actions_
 
 <p align="center"><img src="assets/chapter-7/continuous-monitoring/tb2-continuous-monitoring-incident-closed.png" width="850" alt="Issue 13 cerrado automáticamente como completado por github-actions"></p>
@@ -9370,7 +9392,7 @@ _Issue 13 cerrado automáticamente como completado por github-actions_
 
 **Validación posterior al cambio de dominio.** La ejecución manual 70 de [Continuous Monitoring](https://github.com/UPC-1ASI0732-202620-9112-ArquiTech/Arquitech-Backend/actions/workflows/continuous-monitoring.yml), sobre main y commit 95bd89e, registró Success el 29/11/2026 a las 17:36:09.847 UTC, con duración total de 16 s. Los tres destinos respondieron HTTP 200 al primer intento: Backend 381 ms, Frontend Web 139 ms y Landing Page 145 ms. La política seleccionó noop. Se registró una advertencia de obsolescencia de Node.js 20 en las acciones, sin impedir el éxito. Esta evidencia acredita la disponibilidad observada con el workflow actualizado, no una medición del dominio explícitamente identificada en el resumen ni una garantía de disponibilidad continua.
 
-**Figura 214**  
+**Figura 219**  
 _Continuous Monitoring 70 exitoso en main tras actualización de URL del Backend_
 
 <p align="center"><img src="assets/chapter-7/continuous-monitoring/tb2-continuous-monitoring-new-backend.png" width="950" alt="Continuous Monitoring 70 exitoso en main tras actualización de URL del Backend"></p>
@@ -10780,7 +10802,7 @@ Corregir los 26 hallazgos de la auditoría recibida en la Frontend Web y el Land
 
 **Sprint TB2 - Sprint Backlog (Integrante 1: implementación y pruebas)**
 
-El tablero del Sprint en Trello se documenta junto con las tareas de los demás integrantes. Cada tarea se estimó entre 4 y 8 horas. El estado «Done» corresponde a tareas con commit, pruebas aprobadas y Pull Request abierto en el repositorio correspondiente. Las tareas de los demás integrantes se agregan en esta misma tabla.
+Cada tarea se estimó entre 4 y 8 horas. El estado «Done» corresponde a tareas con commit, pruebas aprobadas y Pull Request abierto en el repositorio correspondiente. Las tareas de los demás integrantes se agregan en esta misma tabla.
 
 | User Story Id                 | User Story Title                              | Work-Item/Task Id | Work-Item/Task Title                                             | Description                                                                                                        | Estimation (Hours) | Assigned To   | Status (To-do / In-Process / To-Review / Done) | Commit                                                                                                                                 |
 | :---------------------------- | :-------------------------------------------- | :---------------- | :--------------------------------------------------------------- | :----------------------------------------------------------------------------------------------------------------- | :----------------: | :------------ | :--------------------------------------------- | :------------------------------------------------------------------------------------------------------------------------------------- |
@@ -10806,11 +10828,49 @@ El tablero del Sprint en Trello se documenta junto con las tareas de los demás 
 
 **Total estimado del Integrante 1:** 104 horas en 19 tareas de ingeniería.
 
+**Sprint TB2 - Sprint Backlog (Integrantes 2, 3 y 4)**
+
+Las tareas de los demás integrantes siguen la misma estructura. El estado corresponde a la evidencia disponible en los repositorios al 02/12/2026; las tareas sin commit se registran como «To-do» o «In-Process».
+
+| User Story Id | User Story Title | Work-Item/Task Id | Work-Item/Task Title | Description | Estimation (Hours) | Assigned To | Status (To-do / In-Process / To-Review / Done) | Commit |
+| :------------ | :--------------- | :---------------- | :------------------- | :---------- | :----------------: | :---------- | :----- | :----- |
+| **—** | Tarea transversal (sin user story) | **TB2-T20** | DevOps: convenciones de código en los cuatro repositorios | 6.2.1.1: Prettier, Dart format y convenciones Java verificadas en CI. | 8 | Eduardo Chacaliaza | Done | [a10b706](https://github.com/UPC-1ASI0732-202620-9112-ArquiTech/ArquiTech-FrontendWeb/commit/a10b706594be35121553a0ac814a92e35df5a641), [78922d3](https://github.com/UPC-1ASI0732-202620-9112-ArquiTech/ArquiTech-FrontendWeb/commit/78922d34efeb4e9bb2dcb259cae03e7e80ec72ae), [b3150a1](https://github.com/UPC-1ASI0732-202620-9112-ArquiTech/ArquiTech-Report/commit/b3150a1f91970f4f633cf999b40c66f4fb6190e4) |
+| **—** | Tarea transversal (sin user story) | **TB2-T21** | DevOps: calidad y seguridad de dependencias | 6.2.1.2: auditoría de dependencias, migración a Angular 20 y Spring Boot 4. | 8 | Eduardo Chacaliaza | Done | [cf8533a](https://github.com/UPC-1ASI0732-202620-9112-ArquiTech/ArquiTech-FrontendWeb/commit/cf8533affa70bba7f778de5c42d6d170ef75befa), [b7a2da8](https://github.com/UPC-1ASI0732-202620-9112-ArquiTech/ArquiTech-FrontendWeb/commit/b7a2da8e9e1af3e4c914170b3a4c7b257f3147b8), [dafe11f](https://github.com/UPC-1ASI0732-202620-9112-ArquiTech/Arquitech-Backend/commit/dafe11f580d63643adaad707f9ed4da5ad47ff23), [ace3701](https://github.com/UPC-1ASI0732-202620-9112-ArquiTech/ArquiTech-Report/commit/ace370145f52586f8ebc6bf940d6821193073bfa) |
+| **—** | Tarea transversal (sin user story) | **TB2-T22** | DevOps: revisión de Pull Requests | 6.2.2: checklist de revisión estandarizado en los repositorios. | 4 | Eduardo Chacaliaza | Done | [c0c50b2](https://github.com/UPC-1ASI0732-202620-9112-ArquiTech/ArquiTech-FrontendWeb/commit/c0c50b25cfd922ef036b1a29c4249eb9e46ea292), [7877692](https://github.com/UPC-1ASI0732-202620-9112-ArquiTech/ArquiTech-Report/commit/7877692cf1a77e277b6153c56549dedf84195449) |
+| **—** | Tarea transversal (sin user story) | **TB2-T23** | DevOps: Continuous Integration | 7.1: workflows de compilación y pruebas de los cuatro productos. | 5 | Eduardo Chacaliaza | Done | [ebc517e](https://github.com/UPC-1ASI0732-202620-9112-ArquiTech/ArquiTech-Report/commit/ebc517e7bdceb8771c034b311dcf608716f925cd) |
+| **—** | Tarea transversal (sin user story) | **TB2-T24** | DevOps: Continuous Delivery | 7.2: conservación de artefactos validados para la entrega. | 6 | Eduardo Chacaliaza | Done | [68219d9](https://github.com/UPC-1ASI0732-202620-9112-ArquiTech/ArquiTech-FrontendWeb/commit/68219d99b73b88b58b8c08f82842a63c4b0e0b47), [9ba31dd](https://github.com/UPC-1ASI0732-202620-9112-ArquiTech/ArquiTech-Report/commit/9ba31dd3c08cc62b330466e050584c0e0e161305) |
+| **—** | Tarea transversal (sin user story) | **TB2-T25** | DevOps: Continuous Deployment | 7.3: despliegue automático en Railway y Cloudflare con evidencia de producción. | 6 | Eduardo Chacaliaza | Done | [e50baee](https://github.com/UPC-1ASI0732-202620-9112-ArquiTech/ArquiTech-Report/commit/e50baeeb56dd7e35e3c1f9fb061798757500bc87), [2f27c94](https://github.com/UPC-1ASI0732-202620-9112-ArquiTech/ArquiTech-Report/commit/2f27c94100e82a5cf0f63d27804b81509fda4020) |
+| **—** | Tarea transversal (sin user story) | **TB2-T26** | DevOps: Continuous Monitoring | 7.4: monitoreo programado, incidentes automáticos y nueva URL del Backend. | 6 | Eduardo Chacaliaza | Done | [d1d8390](https://github.com/UPC-1ASI0732-202620-9112-ArquiTech/Arquitech-Backend/commit/d1d8390f58bdb79526528faecf846f967934cfa9), [26a151e](https://github.com/UPC-1ASI0732-202620-9112-ArquiTech/ArquiTech-Report/commit/26a151ea350ee0da261bca678b43468e1c23e905) |
+| **TB-HU01, TB-HU04** | Tracking de experimentos Web y Mobile | **TB2-T27** | Verificación del Tracking Plan | 8.2.8: instrumentación y registro de eventos. | 4 | Eduardo Chacaliaza | Done | [f6c29d2](https://github.com/UPC-1ASI0732-202620-9112-ArquiTech/ArquiTech-Report/commit/f6c29d28b8166f74088b931ea2d4e93d8ee47986) |
+| **TB-HU08** | Guardado de borradores y sincronización | **TB2-T28** | Evidencia del RESTful API | 8.3.3.5: endpoints, Swagger, pruebas y despliegue del Backend. | 6 | Eduardo Chacaliaza | Done | [71abcbe](https://github.com/UPC-1ASI0732-202620-9112-ArquiTech/ArquiTech-Report/commit/71abcbe294a8088d61247642ccbd51685adf4a8f), [6799cd0](https://github.com/UPC-1ASI0732-202620-9112-ArquiTech/ArquiTech-Report/commit/6799cd07b62a35145d2ae806578e906b1698ecb9) |
+| **—** | Tarea transversal (sin user story) | **TB2-T29** | Resumen GEES | 8.6.2: matriz Global, Economic, Environmental y Social. | 4 | Eduardo Chacaliaza | Done | [e78efe9](https://github.com/UPC-1ASI0732-202620-9112-ArquiTech/ArquiTech-Report/commit/e78efe915a23a2566b74362ee40194b29713edc4) |
+| **—** | Tarea transversal (sin user story) | **TB2-T30** | Matriz de Evaluación Ética y de Impacto | Siete dimensiones del Anexo F con riesgos, afectados y mitigación. | 5 | Eduardo Chacaliaza | Done | [3297f2f](https://github.com/UPC-1ASI0732-202620-9112-ArquiTech/ArquiTech-Report/commit/3297f2fc2dcc07b202ec99535e5b6a78cbd37bc4) |
+| **—** | Tarea transversal (sin user story) | **TB2-T31** | Diseño de entrevistas de validación | 6.3.1: actualización del diseño para supervisores y contratantes. | 4 | Fabricio Quispe | Done | [92a2982](https://github.com/UPC-1ASI0732-202620-9112-ArquiTech/ArquiTech-Report/commit/92a29823ceb8da77630760f6e2477c31102a353a) |
+| **—** | Tarea transversal (sin user story) | **TB2-T32** | Registro de entrevistas de validación | 6.3.2: entrevistas grabadas con datos, resúmenes, capturas y enlaces. | 8 | Fabricio Quispe | Done | [97f7634](https://github.com/UPC-1ASI0732-202620-9112-ArquiTech/ArquiTech-Report/commit/97f7634ae6b34e1ccf486664ce085ddfaa37c52d), [6f59856](https://github.com/UPC-1ASI0732-202620-9112-ArquiTech/ArquiTech-Report/commit/6f598569c4815dbfd2d5fac8b0f2f95b0c9db179) |
+| **—** | Tarea transversal (sin user story) | **TB2-T33** | Evaluación según heurísticas | 6.3.3: usabilidad, diseño inclusivo y arquitectura de información. | 5 | Fabricio Quispe | Done | [1ce2b7d](https://github.com/UPC-1ASI0732-202620-9112-ArquiTech/ArquiTech-Report/commit/1ce2b7d4a97a6db95b02764f91b5860bce071e2c), [d4b09e8](https://github.com/UPC-1ASI0732-202620-9112-ArquiTech/ArquiTech-Report/commit/d4b09e8895892d1f877f719dba51e543a01f889c) |
+| **TB-HU01–TB-HU10** | Historias To-Be | **TB2-T34** | Diseño de To-Be Validation Interviews | 8.3.4.1: preguntas, tareas y recorridos por experimento. | 5 | Fabricio Quispe | Done | [ec50985](https://github.com/UPC-1ASI0732-202620-9112-ArquiTech/ArquiTech-Report/commit/ec50985ae6fd6c7a621aaa07d3ef907a23d666a4), [a98fcce](https://github.com/UPC-1ASI0732-202620-9112-ArquiTech/ArquiTech-Report/commit/a98fcce6877d275de19a3c776770546a02805635) |
+| **TB-HU01–TB-HU10** | Historias To-Be | **TB2-T35** | Registro de To-Be Validation Interviews | 8.3.4.2: sesiones grabadas de supervisores y contratantes. | 8 | Fabricio Quispe | Done | [8caa76f](https://github.com/UPC-1ASI0732-202620-9112-ArquiTech/ArquiTech-Report/commit/8caa76f7391858f1128516c99498c000b7c7c2c2), [545f961](https://github.com/UPC-1ASI0732-202620-9112-ArquiTech/ArquiTech-Report/commit/545f96140723c88054bf830a2e689e74dce44011) |
+| **TB-HU01–TB-HU10** | Historias To-Be | **TB2-T36** | Análisis e interpretación de resultados | 8.4.1: resultados de EC01–EC10 con las nuevas evidencias. | 8 | Fabricio Quispe | Done | [9f49bb0](https://github.com/UPC-1ASI0732-202620-9112-ArquiTech/ArquiTech-Report/commit/9f49bb06f5afd7149d814c34c7607cea5ba47d83), [9b8ca2d](https://github.com/UPC-1ASI0732-202620-9112-ArquiTech/ArquiTech-Report/commit/9b8ca2d52b371c5113ca0c7561e6f8a14c01b714) |
+| **—** | Tarea transversal (sin user story) | **TB2-T37** | About-the-Product Intro Video | 8.6.1: video, enlace, duración y captura. | 8 | Fabricio Quispe | Done | [0e2414f](https://github.com/UPC-1ASI0732-202620-9112-ArquiTech/ArquiTech-Report/commit/0e2414f92f9193ae9ce594b9f44ddc9b75fc7634), [8ffee9b](https://github.com/UPC-1ASI0732-202620-9112-ArquiTech/ArquiTech-Report/commit/8ffee9bb115216dcb3578eb678c26c136f5f2e04) |
+| **TB-HU08** | Guardado de borradores y sincronización | **TB2-T38** | Video App Validation | Validación Android con Firebase App Distribution y video. | 8 | Fabricio Quispe | Done | [b82b1b2](https://github.com/UPC-1ASI0732-202620-9112-ArquiTech/ArquiTech-Report/commit/b82b1b25c68ef16ea9a49384a07efc8825cb96ce), [475d22a](https://github.com/UPC-1ASI0732-202620-9112-ArquiTech/ArquiTech-Report/commit/475d22a80b065333210bb9da9c7abe715e5d8293) |
+| **—** | Tarea transversal (sin user story) | **TB2-T39** | Revisión de Experiment Planning y Design | 8.1.1 a 8.2.7: revisión de preguntas, tarjetas, hipótesis, métricas y escala. | 6 | Victor Espino | Done | [df6139d](https://github.com/UPC-1ASI0732-202620-9112-ArquiTech/ArquiTech-Report/commit/df6139df299550e0422efc2384e04667362728fb) |
+| **—** | Tarea transversal (sin user story) | **TB2-T40** | Team Collaboration Insights | 8.3.3.6: commits, ramas y Pull Requests de la TB2. | 5 | Victor Espino | Done | [1387795](https://github.com/UPC-1ASI0732-202620-9112-ArquiTech/ArquiTech-Report/commit/13877955210f1eb6eec5852cad4648fef0a3c4c0) |
+| **—** | Tarea transversal (sin user story) | **TB2-T41** | Question Backlog re-puntuado y Continuous Learning | 8.4.2, 8.5 y 8.5.1 con la revisión de la TB2. | 6 | Victor Espino | Done | [df56cd2](https://github.com/UPC-1ASI0732-202620-9112-ArquiTech/ArquiTech-Report/commit/df56cd29e5ccaef235df7b5309b44ae40db10800) |
+| **—** | Tarea transversal (sin user story) | **TB2-T42** | Student Outcome y conclusiones | Acciones TB2 de 4.c.1 y 4.c.2, conclusiones y recomendaciones. | 6 | Victor Espino | Done | [fcd830d](https://github.com/UPC-1ASI0732-202620-9112-ArquiTech/ArquiTech-Report/commit/fcd830d4a5f18447dddac824995a08281f0f88e9), [6e65ad3](https://github.com/UPC-1ASI0732-202620-9112-ArquiTech/ArquiTech-Report/commit/6e65ad341891597616ddba4ecb9f4a82245944b1), [8b4e316](https://github.com/UPC-1ASI0732-202620-9112-ArquiTech/ArquiTech-Report/commit/8b4e316e59e6cad7cb7766a6d538ca0acdf28ee0) |
+| **—** | Tarea transversal (sin user story) | **TB2-T43** | Project Report Collaboration Insights | Evidencias de colaboración del informe en la TB2. | 4 | Victor Espino | Done | [891eeda](https://github.com/UPC-1ASI0732-202620-9112-ArquiTech/ArquiTech-Report/commit/891eedaae68900a9db2694b115ee22761b93e8d2), [2685c01](https://github.com/UPC-1ASI0732-202620-9112-ArquiTech/ArquiTech-Report/commit/2685c011a3bd9df22cb4ef12cdf824e17f85dfc7) |
+| **—** | Tarea transversal (sin user story) | **TB2-T44** | Formato y Registro de Versiones | Carátula, índice, numeración de figuras y versiones de la TB2. | 6 | Victor Espino | Done | [74bef3a](https://github.com/UPC-1ASI0732-202620-9112-ArquiTech/ArquiTech-Report/commit/74bef3acf91e7d01d20ec7103bd61cdd06e03060), [37089df](https://github.com/UPC-1ASI0732-202620-9112-ArquiTech/ArquiTech-Report/commit/37089df2119c1bbb47cc2fe7faf7d025e62f1207) |
+| **—** | Tarea transversal (sin user story) | **TB2-T45** | Anexos y videos de exposición | Anexo A con los videos de TB1 y AV2; falta el de la TB2. | 4 | Victor Espino | In-Process | [792147b](https://github.com/UPC-1ASI0732-202620-9112-ArquiTech/ArquiTech-Report/commit/792147b6e5dac1dd99f855c802dbc191d7bb164d) |
+| **—** | Tarea transversal (sin user story) | **TB2-T46** | Bibliografía | Revisión de referencias en formato APA 7. | 4 | Victor Espino | To-do | — |
+| **—** | Tarea transversal (sin user story) | **TB2-T47** | Video About-the-Team | Video con grabaciones de trabajo y testimonios, con enlace en el informe. | 8 | Victor Espino | To-do | — |
+| **—** | Tarea transversal (sin user story) | **TB2-T48** | Final Project Keynote y video de exposición TB2 | Presentación final y edición del video de exposición. | 8 | Victor Espino | In-Process | — |
+
+**Total estimado de los Integrantes 2, 3 y 4:** 173 horas en 29 tareas.
+
 ##### Evidencia visual del To-Be Product Backlog
 
-Las figuras 215 y 216 muestran dos posiciones de desplazamiento del mismo tablero [ArquiTech - Product Backlog](https://trello.com/b/jDELnGdF/arquitech-product-backlog) en Trello. Se observan las **diez tarjetas To-Be** de la lista «To-Be Product Backlog - AV2» y, en paralelo, las columnas Sprint Backlog, To Do, Doing y Done con historias HU originales. Por ello, las capturas avalan la **organización del Product Backlog To-Be**, pero no demuestran que todas esas historias se hayan incluido en un Sprint formal o que se hayan asignado horas y responsables.
+Las figuras 220 y 221 muestran dos posiciones de desplazamiento del mismo tablero [ArquiTech - Product Backlog](https://trello.com/b/jDELnGdF/arquitech-product-backlog) en Trello. Se observan las **diez tarjetas To-Be** de la lista «To-Be Product Backlog - AV2» y, en paralelo, las columnas Sprint Backlog, To Do, Doing y Done con historias HU originales. Por ello, las capturas avalan la **organización del Product Backlog To-Be**, pero no demuestran que todas esas historias se hayan incluido en un Sprint formal o que se hayan asignado horas y responsables.
 
-**Figura 215**  
+**Figura 220**  
 _Vista superior del tablero Trello con diez historias To-Be y columnas operativas._
 
 <p align="center">
@@ -10819,7 +10879,7 @@ _Vista superior del tablero Trello con diez historias To-Be y columnas operativa
 
 _Nota._ Trello, ArquiTech - Product Backlog: primeras tarjetas de To-Be Product Backlog - AV2 y listas Sprint Backlog, To Do, Doing y Done; no certifica por sí sola el Sprint Planning.
 
-**Figura 216**  
+**Figura 221**  
 _Vista inferior de las historias To-Be en Trello._
 
 <p align="center">
@@ -10842,7 +10902,7 @@ Con posterioridad a la evaluación de EC10 resumida debajo, se revisó el tratam
 
 ##### Evidencia visual de la variante B de EC10
 
-**Figura 217**  
+**Figura 222**  
 _Variante B de EC10 con el perfil de supervisor seleccionado._
 
 <p align="center">
@@ -10851,7 +10911,7 @@ _Variante B de EC10 con el perfil de supervisor seleccionado._
 
 _Nota._ La página presenta contenido personalizado para supervisores y permite alternar entre los perfiles de supervisor y contratante.
 
-**Figura 218**  
+**Figura 223**  
 _Formulario de solicitud de demostración de EC10._
 
 <p align="center">
@@ -10882,7 +10942,7 @@ Las capturas se tomaron el 27/11/2026 en la rama `fix/audit-findings-tb2` con el
 | UPC-1ASI0732-202620-9112-ArquiTech/ArquiTech-LandingPage | `fix/audit-findings-tb2` | [56ab157](https://github.com/UPC-1ASI0732-202620-9112-ArquiTech/ArquiTech-LandingPage/commit/56ab15768d1b4cbb802fc48128dca69e3d0c4c7b) | `fix(layout): sign-in action, Nosotros on phones and no placeholder links` | Audit findings 15, 16, 21 and 22: 'Iniciar sesión' in the header and mobile menu, Mission and Vision in one column without horizontal scroll, no team-video placeholder and no generic social links.                                                                                              |     27/11/2026      |
 | UPC-1ASI0732-202620-9112-ArquiTech/ArquiTech-LandingPage | `fix/audit-findings-tb2` | [618752c](https://github.com/UPC-1ASI0732-202620-9112-ArquiTech/ArquiTech-LandingPage/commit/618752c7e50b205e4811fb7c9a7cfe2b04eeded2) | `test: unit and system tests for the Landing audit corrections`            | Karma specs with the real es/en translations and Playwright system tests at 360/390/414 px for findings 2, 6 and 13-22.                                                                                                                                                                           |     27/11/2026      |
 
-**Figura 219**  
+**Figura 224**  
 _Variante B del Landing Page en español y sin códigos internos_
 
 <p align="center">
@@ -10891,7 +10951,7 @@ _Variante B del Landing Page en español y sin códigos internos_
 
 _Nota._ Se retiró la etiqueta «ARQUITECH - EC10 / VARIANTE B»; el encabezado dice «Iniciar sesión» (#2, #6, #15).
 
-**Figura 220**  
+**Figura 225**  
 _Variante B del Landing Page traducida al inglés_
 
 <p align="center">
@@ -10900,7 +10960,7 @@ _Variante B del Landing Page traducida al inglés_
 
 _Nota._ Al cambiar de idioma, todos los textos de la variante B se traducen (#2).
 
-**Figura 221**  
+**Figura 226**  
 _Formulario de demostración con aviso y correo copiable_
 
 <p align="center">
@@ -10909,7 +10969,7 @@ _Formulario de demostración con aviso y correo copiable_
 
 _Nota._ El aviso se muestra antes del botón «Abrir correo con la solicitud», sin la nota «Prototipo experimental» (#6, #13).
 
-**Figura 222**  
+**Figura 227**  
 _Sección Nosotros en un celular de 390 px_
 
 <p align="center">
@@ -10918,7 +10978,7 @@ _Sección Nosotros en un celular de 390 px_
 
 _Nota._ Sin el bloque provisional del video y sin desplazamiento horizontal (#16, #21).
 
-**Figura 223**  
+**Figura 228**  
 _Menú móvil del Landing Page con «Iniciar sesión»_
 
 <p align="center">
@@ -10927,7 +10987,7 @@ _Menú móvil del Landing Page con «Iniciar sesión»_
 
 _Nota._ La acción de acceso tiene el mismo texto en el encabezado y en el menú móvil (#15).
 
-**Figura 224**  
+**Figura 229**  
 _Pie del Landing Page sin enlaces genéricos a redes sociales_
 
 <p align="center">
@@ -10960,7 +11020,7 @@ La revisión no sustituye la evaluación A/B previa y sus 132 casos; añade vali
 
 ##### Evidencia visual de la interfaz Web integrada
 
-**Figura 225**  
+**Figura 230**  
 _Vista mejorada del módulo de Materiales en EC01._
 
 <p align="center">
@@ -10969,7 +11029,7 @@ _Vista mejorada del módulo de Materiales en EC01._
 
 _Nota._ El módulo muestra el stock disponible y el stock previsto antes de confirmar un movimiento con datos de ensayo.
 
-**Figura 226**  
+**Figura 231**  
 _Alertas priorizadas en el módulo de Incidentes en EC07._
 
 <p align="center">
@@ -11024,7 +11084,7 @@ Las capturas se tomaron el 27/11/2026 en la rama `fix/audit-findings-tb2` con el
 | UPC-1ASI0732-202620-9112-ArquiTech/ArquiTech-FrontendWeb | `fix/audit-findings-tb2` | [3e6fe3d](https://github.com/UPC-1ASI0732-202620-9112-ArquiTech/ArquiTech-FrontendWeb/commit/3e6fe3d1b471df183f45ca26b9d791b77d59febb) | `test(ec10): accept the renamed demo request action`                      | Landing audit finding 13 renamed the button to 'Abrir correo con la solicitud'; the browser evaluation accepts both labels.                                                                                                                         |     27/11/2026      |
 | UPC-1ASI0732-202620-9112-ArquiTech/ArquiTech-FrontendWeb | `fix/audit-findings-tb2` | [cc6d913](https://github.com/UPC-1ASI0732-202620-9112-ArquiTech/ArquiTech-FrontendWeb/commit/cc6d913f60a151aea965cba9ba5c097afe787033) | `fix(forms): no error before typing a custom unit`                        | Choosing 'Otra' opens the unit field without showing 'Este campo es obligatorio' until the user leaves it or saves (finding 18).                                                                                                                    |     27/11/2026      |
 
-**Figura 227**  
+**Figura 232**  
 _Panel de funciones adicionales plegado en Materiales_
 
 <p align="center">
@@ -11033,7 +11093,7 @@ _Panel de funciones adicionales plegado en Materiales_
 
 _Nota._ La vista mejorada no desplaza el inventario: el panel se despliega solo cuando se solicita (#8).
 
-**Figura 228**  
+**Figura 233**  
 _Asistencia rápida con todos los trabajadores presentes_
 
 <p align="center">
@@ -11042,7 +11102,7 @@ _Asistencia rápida con todos los trabajadores presentes_
 
 _Nota._ Estado inicial «Presente», resumen del día y texto de la acción real (#1, #10).
 
-**Figura 229**  
+**Figura 234**  
 _Alertas de incidentes críticos con tipo traducido y plural_
 
 <p align="center">
@@ -11051,7 +11111,7 @@ _Alertas de incidentes críticos con tipo traducido y plural_
 
 _Nota._ Tipos traducidos, fechas con el formato de la tabla y conteo en singular o plural (#7, #9).
 
-**Figura 230**  
+**Figura 235**  
 _Asistencia con el filtro «Hoy» visible y estado vacío propio_
 
 <p align="center">
@@ -11060,7 +11120,7 @@ _Asistencia con el filtro «Hoy» visible y estado vacío propio_
 
 _Nota._ El filtro aplicado por defecto es visible y se puede quitar (#3).
 
-**Figura 231**  
+**Figura 236**  
 _Formulario «Registrar material» con obligatorios y lista de unidades_
 
 <p align="center">
@@ -11069,7 +11129,7 @@ _Formulario «Registrar material» con obligatorios y lista de unidades_
 
 _Nota._ Campos obligatorios marcados, unidad desde lista, indicación de RUC y botón primario (#17, #18, #19, #24).
 
-**Figura 232**  
+**Figura 237**  
 _Inventario con columnas explicativas_
 
 <p align="center">
@@ -11078,7 +11138,7 @@ _Inventario con columnas explicativas_
 
 _Nota._ Columnas renombradas, stock disponible destacado y pestaña inactiva con mayor contraste (#20, #26).
 
-**Figura 233**  
+**Figura 238**  
 _Materiales en un celular de 390 px_
 
 <p align="center">
@@ -11087,7 +11147,7 @@ _Materiales en un celular de 390 px_
 
 _Nota._ La barra superior cabe en la pantalla y cada material es una tarjeta con su menú de acciones (#4, #12).
 
-**Figura 234**  
+**Figura 239**  
 _Recuperación de contraseña con contacto de soporte_
 
 <p align="center">
@@ -11096,7 +11156,7 @@ _Recuperación de contraseña con contacto de soporte_
 
 _Nota._ El mensaje ofrece un correo con asunto prellenado y la contraseña no tiene placeholder (#5, #19).
 
-**Figura 235**  
+**Figura 240**  
 _Guía de primeros pasos con la obra seleccionada_
 
 <p align="center">
@@ -11113,7 +11173,7 @@ Las fuentes de implementación son el [almacén](https://github.com/UPC-1ASI0732
 
 ##### Evidencia visual del flujo Mobile de EC08
 
-**Figura 236**  
+**Figura 241**  
 _Borrador de un movimiento de material guardado sin conexión en EC08._
 
 <p align="center">
@@ -11122,7 +11182,7 @@ _Borrador de un movimiento de material guardado sin conexión en EC08._
 
 _Nota._ La aplicación muestra un movimiento de uso de 1 m³ de arena gruesa guardado en el dispositivo y pendiente de envío.
 
-**Figura 237**  
+**Figura 242**  
 _Confirmación de sincronización de un movimiento en EC08._
 
 <p align="center">
@@ -11156,17 +11216,17 @@ El [Backend de ArquiTech](https://github.com/UPC-1ASI0732-202620-9112-ArquiTech/
 
 | Historias y experimentos                                  | Recurso REST disponible                                                 | Evidencia de integración o contrato                                                                                                                                                                                                                                                                                                                                                                                                                                                                              |
 | --------------------------------------------------------- | ----------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **TB-HU01 / EC01 – Registro de materiales**               | `POST /api/v1/materials/{id}/entry` y `POST /api/v1/materials/{id}/use` | Swagger documenta las operaciones para registrar entradas y consumos; las figuras 243 y 244 muestran sus parámetros, cuerpo JSON y respuesta esperada 201.                                                                                                                                                                                                                                                                                                                                                       |
-| **TB-HU05 / EC05 – Historial**                            | `GET /api/v1/materials/project/{projectId}/history`                     | La figura 245 expone el contrato de lectura del historial y sus campos de auditoría (responsable y fecha).                                                                                                                                                                                                                                                                                                                                                                                                       |
+| **TB-HU01 / EC01 – Registro de materiales**               | `POST /api/v1/materials/{id}/entry` y `POST /api/v1/materials/{id}/use` | Swagger documenta las operaciones para registrar entradas y consumos; las figuras 248 y 249 muestran sus parámetros, cuerpo JSON y respuesta esperada 201.                                                                                                                                                                                                                                                                                                                                                       |
+| **TB-HU05 / EC05 – Historial**                            | `GET /api/v1/materials/project/{projectId}/history`                     | La figura 250 expone el contrato de lectura del historial y sus campos de auditoría (responsable y fecha).                                                                                                                                                                                                                                                                                                                                                                                                       |
 | **TB-HU08 / EC08 – Sincronización Mobile, ensayo previo** | Escritura de usos de materiales y consulta de movimientos posteriores   | El [informe de EC08](https://github.com/UPC-1ASI0732-202620-9112-ArquiTech/ArquiTech-FrontendMobile/blob/59cd61e2f90d2243f31765ad3ee3cfa345c66579/docs/ec08-mobile-evaluation.md) y la [conciliación de registros](https://github.com/UPC-1ASI0732-202620-9112-ArquiTech/ArquiTech-FrontendMobile/blob/59cd61e2f90d2243f31765ad3ee3cfa345c66579/docs/evidence/ec08/reconciliation/b-reconciliation.csv) acreditan **40/40 borradores B** sincronizados íntegros, sin duplicados, contra una API y MySQL locales. |
 
 **Contrato posterior de EC08:** el [Backend PR #8](https://github.com/UPC-1ASI0732-202620-9112-ArquiTech/Arquitech-Backend/pull/8), fusionado en `main`, incorporó `GET /api/v1/materials/offline-sync-capabilities` y `POST /api/v1/materials/{id}/offline-movements`. El identificador `clientRequestId` permite reconocer un movimiento repetido (HTTP 200), registrar uno nuevo (201) y rechazar el reuso conflictivo (409), con control transaccional del inventario. El cambio incluye una migración SQL que debe revisarse antes de su uso en la base de datos del despliegue.
 
 ##### Pruebas automatizadas y pipeline de integración
 
-Las figuras 238–241 permiten inspeccionar el [historial de GitHub Actions del Backend](https://github.com/UPC-1ASI0732-202620-9112-ArquiTech/Arquitech-Backend/actions). Se distinguen ejecuciones exitosas y fallidas del monitoreo continuo, y una ejecución específica de **CI #5** en `main` (commit `d29eaa4`). En esa ejecución, **Test and package** concluyó con **Success** en 41 segundos. El paso **Verify** utilizó `./mvnw clean verify` y demoró 28 segundos. El resumen de Maven informa **nueve pruebas, cero fallos, cero errores, cero omitidas** y `BUILD SUCCESS`, además del empaquetado JAR. Este resultado corresponde al commit histórico del Backend que aparece en las capturas, **no** a la revisión posterior EC08. En una ejecución posterior [Backend CI](https://github.com/UPC-1ASI0732-202620-9112-ArquiTech/Arquitech-Backend/actions/runs/42895215056) aprobó `mvn clean verify` con **10/10 pruebas**, incluidas operaciones idempotentes, entradas, usos y permisos. Los PR de Web, Mobile y Landing ya fueron fusionados en `main`; la publicación efectiva del backend actualizado en Railway se valida independientemente.
+Las figuras 243–246 permiten inspeccionar el [historial de GitHub Actions del Backend](https://github.com/UPC-1ASI0732-202620-9112-ArquiTech/Arquitech-Backend/actions). Se distinguen ejecuciones exitosas y fallidas del monitoreo continuo, y una ejecución específica de **CI #5** en `main` (commit `d29eaa4`). En esa ejecución, **Test and package** concluyó con **Success** en 41 segundos. El paso **Verify** utilizó `./mvnw clean verify` y demoró 28 segundos. El resumen de Maven informa **nueve pruebas, cero fallos, cero errores, cero omitidas** y `BUILD SUCCESS`, además del empaquetado JAR. Este resultado corresponde al commit histórico del Backend que aparece en las capturas, **no** a la revisión posterior EC08. En una ejecución posterior [Backend CI](https://github.com/UPC-1ASI0732-202620-9112-ArquiTech/Arquitech-Backend/actions/runs/42895215056) aprobó `mvn clean verify` con **10/10 pruebas**, incluidas operaciones idempotentes, entradas, usos y permisos. Los PR de Web, Mobile y Landing ya fueron fusionados en `main`; la publicación efectiva del backend actualizado en Railway se valida independientemente.
 
-**Figura 238**  
+**Figura 243**  
 _Ejecuciones de CI y monitoreo continuo del Backend en GitHub Actions._
 
 <p align="center">
@@ -11175,7 +11235,7 @@ _Ejecuciones de CI y monitoreo continuo del Backend en GitHub Actions._
 
 _Nota._ Historial de GitHub Actions con ejecuciones satisfactorias y otras fallidas. No se interpreta como un historial sin fallos.
 
-**Figura 239**  
+**Figura 244**  
 _Resumen del pipeline CI #5 del Backend aprobado._
 
 <p align="center">
@@ -11184,7 +11244,7 @@ _Resumen del pipeline CI #5 del Backend aprobado._
 
 _Nota._ GitHub Actions, CI #5 en main, commit d29eaa4, job Test and package con estado Success y duración total de 41 segundos.
 
-**Figura 240**  
+**Figura 245**  
 _Desglose de los pasos del job Test and package._
 
 <p align="center">
@@ -11193,7 +11253,7 @@ _Desglose de los pasos del job Test and package._
 
 _Nota._ GitHub Actions, workflow CI #5: paso Verify completado satisfactoriamente en 28 segundos. El recuento de pruebas figura en la siguiente captura.
 
-**Figura 241**  
+**Figura 246**  
 _Resultados de Maven: nueve pruebas aprobadas y compilación satisfactoria._
 
 <p align="center">
@@ -11204,9 +11264,9 @@ _Nota._ Salida Maven de ./mvnw clean verify: Tests run 9, Failures 0, Errors 0, 
 
 ##### Documentación Swagger de la API
 
-El Backend se inició localmente en `localhost:8080` y su Swagger UI presentó **ArquiTech REST API** con **OpenAPI 3.1**. Las figuras 242–245 registran la documentación disponible y los tres contratos REST más relacionados con EC01, EC05 y EC08. Los bloques `Example Value` y los códigos de respuesta de Swagger representan **esquemas y resultados definidos en el contrato**; estas capturas no muestran una invocación real de `Try it out`. Los intercambios y resultados de persistencia se sustentan de forma independiente en el informe y los registros de EC08.
+El Backend se inició localmente en `localhost:8080` y su Swagger UI presentó **ArquiTech REST API** con **OpenAPI 3.1**. Las figuras 247–250 registran la documentación disponible y los tres contratos REST más relacionados con EC01, EC05 y EC08. Los bloques `Example Value` y los códigos de respuesta de Swagger representan **esquemas y resultados definidos en el contrato**; estas capturas no muestran una invocación real de `Try it out`. Los intercambios y resultados de persistencia se sustentan de forma independiente en el informe y los registros de EC08.
 
-**Figura 242**  
+**Figura 247**  
 _Documentación Swagger de ArquiTech REST API en ejecución local._
 
 <p align="center">
@@ -11215,7 +11275,7 @@ _Documentación Swagger de ArquiTech REST API en ejecución local._
 
 _Nota._ Swagger UI en localhost:8080 con OpenAPI 3.1 y endpoints Workers y Tasks; muestra contratos, no ejecución HTTP de estos endpoints.
 
-**Figura 243**  
+**Figura 248**  
 _Contrato REST para registrar una entrada de materiales._
 
 <p align="center">
@@ -11224,7 +11284,7 @@ _Contrato REST para registrar una entrada de materiales._
 
 _Nota._ Swagger POST /api/v1/materials/{id}/entry con parámetro, cuerpo JSON y respuesta 201 documentada, no respuesta real de Try it out.
 
-**Figura 244**  
+**Figura 249**  
 _Contrato REST para registrar un uso de materiales._
 
 <p align="center">
@@ -11233,7 +11293,7 @@ _Contrato REST para registrar un uso de materiales._
 
 _Nota._ Swagger POST /api/v1/materials/{id}/use; cuerpo JSON y respuesta 201 documentada, sin ejecución HTTP en la captura.
 
-**Figura 245**  
+**Figura 250**  
 _Contrato REST para consultar el historial de movimientos por proyecto._
 
 <p align="center">
@@ -11266,7 +11326,7 @@ El resto de experimentos reutiliza recursos existentes o lógica cliente; no se 
 
 Los ocho escenarios BDD corresponden a asistencia (2), entrada de materiales (2), uso de materiales (2) y sincronización offline (2). La [suite ApiIntegrationTests](https://github.com/UPC-1ASI0732-202620-9112-ArquiTech/Arquitech-Backend/blob/f59de5a610a2162e517d52382db8da006734db9b/arquitech-back-end/src/test/java/com/acme/arquitech/platform/ApiIntegrationTests.java) incluye autenticación, autorización por rol y proyecto, validación del catálogo OpenAPI y bearerAuth, idempotencia, reglas de inventario, personal, tareas, incidencias, asistencia y eliminación transaccional de proyectos. El resultado global fue BUILD SUCCESS. Las cifras anteriores de 9 y 10 pruebas se mantienen como evidencia histórica, sin acumularlas con el total de TB2.
 
-**Figura 246**  
+**Figura 251**  
 _CI 24 de Backend sobre main con éxito y JAR conservado_
 
 <p align="center"><img src="assets/chapter-7/continuous-delivery/tb2-continuous-delivery-backend.png" width="850" alt="CI 24 de Backend sobre main con éxito y JAR conservado"></p>
@@ -11276,7 +11336,7 @@ _CI 24 de Backend sobre main con éxito y JAR conservado_
 
 **Evidencia posterior al despliegue correctivo (29/11/2026).** El [PR 17](https://github.com/UPC-1ASI0732-202620-9112-ArquiTech/Arquitech-Backend/pull/17), merge [bb2371f](https://github.com/UPC-1ASI0732-202620-9112-ArquiTech/Arquitech-Backend/commit/bb2371f972ea23062bf4156da8e1fc206cff80c0), corrigió la propiedad de fechas de Jackson 3 y alineó las pruebas. Railway registró el despliegue del PR 17 como activo y exitoso en el nuevo dominio, y el endpoint de salud respondió UP (capturas de la sección 7.3). La [documentación Swagger de producción](https://arquitech-backend-production-295b35f5.up.railway.app/swagger-ui/index.html) muestra ArquiTech REST API, versión de aplicación 0.0.1-SNAPSHOT, OpenAPI 3.1, servidor generado con el dominio 295b35f5, opción Authorize, endpoint Actuator y operaciones Workers. Esto demuestra la publicación y carga del contrato REST en el nuevo entorno; no sustituye pruebas autenticadas de negocio ni confirma por sí solo la ejecución de la migración SQL de EC08. No se realizaron escrituras de prueba en producción.
 
-**Figura 247**  
+**Figura 252**  
 _Swagger ArquiTech REST API OpenAPI 3.1 en Railway producción_
 
 <p align="center"><img src="assets/chapter-8/tb2-backend-swagger-production.png" width="950" alt="Swagger ArquiTech REST API OpenAPI 3.1 en Railway producción"></p>
@@ -11286,13 +11346,13 @@ La actualización de URL de los consumidores se integró en Web (PR 16) y Mobile
 
 **Verificación estructural de EC08 en MySQL de producción (30/11/2026).** Mediante consultas de solo lectura `SHOW COLUMNS` y `SHOW INDEX` sobre `material_movements` en el proyecto Railway `shimmering-optimism`, se observó la columna `client_request_id` de tipo `varchar(128)`, nullable, y el índice `uk_material_movements_client_request` con dos componentes y `Non_unique = 0`. Los nombres de las columnas del índice aparecen parcialmente recortados en la captura; su configuración esperada en el script de migración es `(material_id, client_request_id)`. La evidencia acredita la presencia de la columna y el índice único, no la ejecución histórica del script ni el comportamiento de reintentos en producción. No se realizaron escrituras ni cambios de esquema durante esta comprobación.
 
-**Figura 248**  
+**Figura 253**  
 _Columna client_request_id de material_movements en producción_
 
 <p align="center"><img src="assets/chapter-8/tb2-ec08-database-column.webp" width="650" alt="Columna client_request_id de material_movements en producción"></p>
 <p align="center"><em>Resultado de SHOW COLUMNS: varchar(128), NULL permitido. Fuente: Railway MySQL, 30/11/2026.</em></p>
 
-**Figura 249**  
+**Figura 254**  
 _Índice único de movimientos de materiales para EC08_
 
 <p align="center"><img src="assets/chapter-8/tb2-ec08-database-unique-index.webp" width="650" alt="Índice único de movimientos de materiales para EC08"></p>
@@ -11304,9 +11364,9 @@ Para describir las contribuciones se utilizaron dos fuentes complementarias: los
 
 ##### Distribución de commits en Frontend Web
 
-La figura 250 muestra el gráfico de contribuciones de Frontend Web con el filtro **Last 3 months** y tipo **Commits**. En esa vista, GitHub presenta a **educmz con 5 commits, BradenGarcia con 3, BrooklynKarmis con 2 y Vmer140 con 2**. La propia interfaz aclara que las contribuciones por semana corresponden a **`main`, excluyendo commits de fusión**. No debe compararse este conteo directamente con los cambios de los PR que se fusionaron después de la captura.
+La figura 255 muestra el gráfico de contribuciones de Frontend Web con el filtro **Last 3 months** y tipo **Commits**. En esa vista, GitHub presenta a **educmz con 5 commits, BradenGarcia con 3, BrooklynKarmis con 2 y Vmer140 con 2**. La propia interfaz aclara que las contribuciones por semana corresponden a **`main`, excluyendo commits de fusión**. No debe compararse este conteo directamente con los cambios de los PR que se fusionaron después de la captura.
 
-**Figura 250**  
+**Figura 255**  
 _Distribución de las contribuciones del repositorio Frontend Web._
 
 <p align="center">
@@ -11324,7 +11384,7 @@ _Nota._ GitHub Insights Contributors para main durante tres meses, sin merge com
 | [Landing Page #11](https://github.com/UPC-1ASI0732-202620-9112-ArquiTech/ArquiTech-LandingPage/pull/11)     | **9 commits**, **123 archivos modificados**, rama experimental, **Draft**.                                    | EC10: variantes, pruebas, defectos y correcciones.                                                                                  |
 | [Informe #34](https://github.com/UPC-1ASI0732-202620-9112-ArquiTech/ArquiTech-Report/pull/34)               | **4 commits** y **1 archivo modificado** en la captura, rama `experiments/ab-evidence-2026-11-09`, **Draft**. | Documentación de 8.3.3 y 8.4.1. Tras incorporar imágenes, el número del PR se incrementó: la figura conserva el estado histórico.   |
 
-**Figura 251**  
+**Figura 256**  
 _Historial de cambios del pull request experimental Frontend Web #8._
 
 <p align="center">
@@ -11333,7 +11393,7 @@ _Historial de cambios del pull request experimental Frontend Web #8._
 
 _Nota._ PR Web #8: 39 commits, 75 archivos modificados, rama experiment/ab-evaluation y estado Draft.
 
-**Figura 252**  
+**Figura 257**  
 _Historial de implementación y pruebas del pull request Mobile #8._
 
 <p align="center">
@@ -11342,7 +11402,7 @@ _Historial de implementación y pruebas del pull request Mobile #8._
 
 _Nota._ PR Mobile #8: 12 commits, 38 archivos modificados y estado Draft; se observan fallos de comprobación en commits intermedios.
 
-**Figura 253**  
+**Figura 258**  
 _Historial de cambios y corrección del pull request Landing #11._
 
 <p align="center">
@@ -11351,7 +11411,7 @@ _Historial de cambios y corrección del pull request Landing #11._
 
 _Nota._ PR Landing #11: 9 commits, 123 archivos modificados, rama experimental y estado Draft.
 
-**Figura 254**  
+**Figura 259**  
 _Historial de la documentación del capítulo VIII en el informe._
 
 <p align="center">
@@ -11360,7 +11420,7 @@ _Historial de la documentación del capítulo VIII en el informe._
 
 _Nota._ PR Report #34: cuatro commits y un archivo modificado en el momento de la captura; el número aumentó al subir las imágenes.
 
-**Estado posterior a las capturas:** GitHub confirma que [Web #8](https://github.com/UPC-1ASI0732-202620-9112-ArquiTech/ArquiTech-FrontendWeb/pull/8), [Mobile #8](https://github.com/UPC-1ASI0732-202620-9112-ArquiTech/ArquiTech-FrontendMobile/pull/8), [Landing #11](https://github.com/UPC-1ASI0732-202620-9112-ArquiTech/ArquiTech-LandingPage/pull/11) y [Backend #8](https://github.com/UPC-1ASI0732-202620-9112-ArquiTech/Arquitech-Backend/pull/8) están **fusionados en `main`**. Las cifras de commits, archivos y estados `Draft` de las figuras 251–254 son instantáneas históricas y se conservan sin corregirlas retroactivamente.
+**Estado posterior a las capturas:** GitHub confirma que [Web #8](https://github.com/UPC-1ASI0732-202620-9112-ArquiTech/ArquiTech-FrontendWeb/pull/8), [Mobile #8](https://github.com/UPC-1ASI0732-202620-9112-ArquiTech/ArquiTech-FrontendMobile/pull/8), [Landing #11](https://github.com/UPC-1ASI0732-202620-9112-ArquiTech/ArquiTech-LandingPage/pull/11) y [Backend #8](https://github.com/UPC-1ASI0732-202620-9112-ArquiTech/Arquitech-Backend/pull/8) están **fusionados en `main`**. Las cifras de commits, archivos y estados `Draft` de las figuras 256–259 son instantáneas históricas y se conservan sin corregirlas retroactivamente.
 
 **Interpretación:** los PR registran cambios versionados y contribuciones visibles, mientras la gráfica de Contributors documenta parte del historial de `main`. En conjunto muestran trabajo y seguimiento técnico, **pero no acreditan una revisión formal por otros integrantes ni el cierre de todos los sprints**. Si el equipo dispone de actas, revisiones, responsables y estimaciones de Sprint, deben anexarse a la evidencia correspondiente sin inventar actividades no documentadas.
 
@@ -11368,7 +11428,7 @@ _Nota._ PR Report #34: cuatro commits y un archivo modificado en el momento de l
 
 <div style="text-align: justify;">
 <p align="justify">
-Para el Trabajo Final se repitió el análisis sobre los cuatro productos con las mismas fuentes: el gráfico **Insights → Contributors** de cada repositorio, filtrado con un rango personalizado desde el 12 de noviembre de 2026, y la lista de **pull requests fusionados** en ese mismo periodo. Como en la entrega anterior, GitHub cuenta solo los commits que llegaron a `main` y excluye los commits de fusión. Además, agrupa las barras por semanas, por lo que el gráfico general muestra la semana iniciada el 11 de noviembre completa, aunque las tarjetas por cuenta y los conteos de este apartado corresponden únicamente al periodo del TB2.
+Para el Trabajo Final se repitió el análisis sobre los cuatro productos con las mismas fuentes: el gráfico **Insights → Contributors** de cada repositorio, filtrado con un rango personalizado desde el 12 de noviembre de 2026, y la lista de **pull requests fusionados** en ese mismo periodo. Como en la entrega anterior, GitHub cuenta solo los commits que llegaron a `main` y excluye los commits de fusión. Además, agrupa las barras por semanas, por lo que el gráfico general muestra la semana iniciada el 11 de noviembre completa, aunque las tarjetas por cuenta y los conteos de esta sección corresponden únicamente al periodo del TB2.
  
 </p>
 </div>
@@ -11386,7 +11446,7 @@ Las cuentas **educmz** y **BradenGarcia** corresponden a Chacaliaza Minaya, Edua
 </p>
 </div>
 
-**Figura 255**  
+**Figura 260**  
 _Contribuciones del TB2 en el repositorio Frontend Web._
 
 <p align="center">
@@ -11394,7 +11454,7 @@ _Contribuciones del TB2 en el repositorio Frontend Web._
 </p>
 _Nota._ GitHub Insights Contributors para `main` desde el 12/11/2026, sin commits de fusión: educmz 14 y BradenGarcia 14.
  
-**Figura 256**  
+**Figura 261**  
 _Contribuciones del TB2 en el repositorio Frontend Mobile._
  
 <p align="center">
@@ -11402,7 +11462,7 @@ _Contribuciones del TB2 en el repositorio Frontend Mobile._
 </p>
 _Nota._ GitHub Insights Contributors para `main` desde el 12/11/2026: educmz 10. La barra de la semana del 9 de noviembre del gráfico general corresponde a commits del AV2 anteriores al periodo; la tarjeta por cuenta solo cuenta el TB2.
  
-**Figura 257**  
+**Figura 262**  
 _Contribuciones del TB2 en el repositorio Landing Page._
  
 <p align="center">
@@ -11411,7 +11471,7 @@ _Contribuciones del TB2 en el repositorio Landing Page._
 
 _Nota._ GitHub Insights Contributors para `main` desde el 12/11/2026, sin commits de fusión: educmz 11 y BradenGarcia 4.
 
-**Figura 258**  
+**Figura 263**  
 _Contribuciones del TB2 en el repositorio Backend._
 
 <p align="center">
@@ -11420,7 +11480,7 @@ _Contribuciones del TB2 en el repositorio Backend._
 
 _Nota._ GitHub Insights Contributors para `main` desde el 12/11/2026, sin commits de fusión: educmz 14 y BradenGarcia 1.
 
-**Figura 259**  
+**Figura 264**  
 _Pull requests fusionados durante el TB2 en Frontend Web._
 
 <p align="center">
@@ -11428,7 +11488,7 @@ _Pull requests fusionados durante el TB2 en Frontend Web._
 </p>
 _Nota._ Búsqueda `is:pr is:merged merged:>=2026-11-12`: seis pull requests (#11 a #16), con aprobación registrada en #14 y #15.
  
-**Figura 260**  
+**Figura 265**  
 _Pull requests fusionados durante el TB2 en Frontend Mobile._
  
 <p align="center">
@@ -11436,7 +11496,7 @@ _Pull requests fusionados durante el TB2 en Frontend Mobile._
 </p>
 _Nota._ Cinco pull requests (#10 a #14), con aprobación registrada en #12 y #13 y todas las comprobaciones superadas.
  
-**Figura 261**  
+**Figura 266**  
 _Pull requests fusionados durante el TB2 en Landing Page._
  
 <p align="center">
@@ -11444,7 +11504,7 @@ _Pull requests fusionados durante el TB2 en Landing Page._
 </p>
 _Nota._ Cinco pull requests (#13 a #17), con aprobación registrada en #16 y #17 y todas las comprobaciones superadas.
  
-**Figura 262**  
+**Figura 267**  
 _Pull requests fusionados durante el TB2 en Backend._
  
 <p align="center">
@@ -11660,8 +11720,12 @@ El diálogo pasa al reporte semanal de Centro, con avance de referencia del 38 %
 | 02:18             | Incidencia prioritaria y avisos.                                        |
 | 02:40             | Registro en campo, borrador local, reinicio y retorno de conexión.      |
 
+**Figura 268**  
+_To-Be Validation — Supervisores_
+
 <p align="center"><img src="assets/chapter-8/tb2/ArquiTech-TB2-To-Be-Validation-Supervisores.png" width="800" alt="Captura de la videollamada To-Be del segmento de supervisores"></p>
-<p align="center"><em>Evidencia audiovisual TB2. To-Be Validation — Supervisores.</em></p>
+
+_Nota._ Elaboración propia a partir del video de la entrega TB2.
 
 ##### To-Be Validation — Contratantes
 
@@ -11689,8 +11753,12 @@ Se discute la identificación de la falta de fierro alta y pendiente (EC07), la 
 | 01:45             | Localización de Materiales y organización de la navegación.      |
 | 02:13             | Variante B, contacto de demostración y contexto de contratación. |
 
+**Figura 269**  
+_To-Be Validation — Contratantes_
+
 <p align="center"><img src="assets/chapter-8/tb2/ArquiTech-TB2-To-Be-Validation-Contratantes.png" width="800" alt="Captura de la videollamada To-Be del segmento de contratantes"></p>
-<p align="center"><em>Evidencia audiovisual TB2. To-Be Validation — Contratantes.</em></p>
+
+_Nota._ Elaboración propia a partir del video de la entrega TB2.
 
 <p align="justify">
 
@@ -12044,7 +12112,7 @@ El Learning Workflow describe cómo fluye el conocimiento en el ciclo Experiment
 | Insumos revisados | Sección 8.4.1 integrada mediante el [Pull Request #34](https://github.com/UPC-1ASI0732-202620-9112-ArquiTech/ArquiTech-Report/pull/34) y sección 8.4.2 con el Question Backlog re-puntuado. |
 | Agenda            | 1) Resultados por experimento y limitaciones de la evidencia. 2) Nuevas prioridades del Question Backlog. 3) Decisiones por experimento. 4) Responsables de la siguiente iteración.         |
 
-**Figura 263**  
+**Figura 270**  
 _Sesión de Shareback del equipo ArquiTech en Google Meet_
 
 <p align="center">
@@ -12114,8 +12182,12 @@ Foundex presenta ArquiTech como una plataforma que centraliza la información de
 - **Duración del MP4 local:** 2:09,25. El guion tiene una duración objetivo de 2:30. La fecha de publicación en OneDrive no se acreditó.
 - **Video:** [Ver About-the-Product Intro Video en OneDrive institucional](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202320442_upc_edu_pe/IQCx5meFT3SpS6XN7ktjBha7AVcw5Oc8WRIoFqUVXjYBfxQ?e=gUdlP1).
 
+**Figura 271**  
+_Portada de About-the-Product Intro Video · TB2_
+
 <p align="center"><img src="assets/chapter-8/tb2/ArquiTech-TB2-About-the-Product-Intro-Video.png" width="800" alt="Portada de ArquiTech para About-the-Product Intro Video"></p>
-<p align="center"><em>Portada de About-the-Product Intro Video · TB2.</em></p>
+
+_Nota._ Elaboración propia a partir del video de la entrega TB2.
 
 **Secuencia del video revisado**
 
@@ -12300,8 +12372,12 @@ El video presenta el proceso de acceso a una compilación de prueba de ArquiTech
 - **Duración del MP4 local:** 3:12,33. La exportación local está fechada el 01/12/2026. La fecha de publicación en OneDrive no se acreditó.
 - **Video:** [Ver Video App Validation en OneDrive institucional](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202320442_upc_edu_pe/IQBDbQFYkkf0RY6WZsbwQuAQAZflLfUqwbQwgqziQ8G_hWc?e=BofCBN).
 
+**Figura 272**  
+_Portada de Video App Validation · TB2_
+
 <p align="center"><img src="assets/chapter-8/tb2/ArquiTech-TB2-Video-App-Validation.png" width="800" alt="Portada de Video App Validation con ArquiTech y Firebase App Distribution"></p>
-<p align="center"><em>Portada de Video App Validation · TB2.</em></p>
+
+_Nota._ Elaboración propia a partir del video de la entrega TB2.
 
 **Secuencia de la grabación revisada**
 
