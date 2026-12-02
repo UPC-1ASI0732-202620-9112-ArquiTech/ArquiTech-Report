@@ -7700,6 +7700,8 @@ La entrevista AV2 de Oscar Vara conserva el alcance, resultados y limitaciones h
 
 Las duraciones corresponden a la pista de video de los MP4, con un promedio de 6:14,27 en las cinco entrevistas de TB2. Las fechas indicadas en el contenido son datos de laboratorio. Las fechas de grabación y de publicación no se acreditaron. Las valoraciones SEQ de referencia se sitúan entre 6 y 7 en las actividades puntuadas del guion. La recomendación guionizada es 8/10 en C02 y 9/10 en S02, S03, C01 y C03. Estas cifras y las valoraciones pronunciadas durante la representación quedan fuera de los indicadores de satisfacción y rendimiento.
 
+Las intervenciones del video introductorio actualizado proceden de las grabaciones S03 y C03. Los rótulos del montaje identifican al supervisor y al contratante, y los extractos de audio se cotejaron con el registro de cada entrevista. Sus valoraciones expresadas se documentan por separado en [8.6.1](#861-about-the-product-intro-video). La reutilización de los fragmentos conserva el tamaño de la muestra y las 65 actividades de la matriz.
+
 </p>
 
 <p align="justify">
@@ -11916,7 +11918,7 @@ El caso de referencia favorable de EC05 no anula los errores detectados al busca
 
 <p align="justify">
 
-Las cinco entrevistas individuales y las dos sesiones To-Be corroboran que se discutieron escenarios por rol. La revisión de los MP4 locales aporta duración y contenido del diálogo. Los videos promocional y móvil aportan demostraciones del presentador. La matriz de 6.3.2 y las marcas de 8.3.4.2 permiten localizar los escenarios. Estas fuentes no aportan series comparables de operaciones, sesiones de primer uso asignadas, bitácoras longitudinales ni datos de costos. Las escalas y valores verbalizados dentro de la representación quedan fuera de las métricas de satisfacción y de los contrastes H01–H10.
+Las cinco entrevistas individuales y las dos sesiones To-Be corroboran que se discutieron escenarios por rol. La revisión de los MP4 locales aporta duración y contenido del diálogo. Los videos promocional y móvil aportan demostraciones del presentador. La versión actualizada del video promocional incluye extractos de S03 y C03 sobre los filtros de asistencia, la retroalimentación durante la carga y la orientación inicial. Estos extractos refuerzan el contexto cualitativo de EC02, EC03 y EC09. Su reutilización no amplía la muestra ni aporta mediciones nuevas por condición. La matriz de 6.3.2 y las marcas de 8.3.4.2 permiten localizar los escenarios. Estas fuentes no aportan series comparables de operaciones, sesiones de primer uso asignadas, bitácoras longitudinales ni datos de costos. Las escalas y valores verbalizados dentro de la representación quedan fuera de las métricas de satisfacción y de los contrastes H01–H10.
 
 </p>
 
