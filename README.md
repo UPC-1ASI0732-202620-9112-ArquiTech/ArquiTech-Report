@@ -12202,14 +12202,15 @@ El seguimiento muestra que el TB2 avanzó en la obtención de contexto con usuar
 
 <p align="justify">
 
-Foundex presenta ArquiTech como una plataforma que centraliza la información de obra para facilitar el control operativo del supervisor y el seguimiento del contratante. La demostración combina la Landing Page, el entorno Web por roles y la consulta en Android. La propuesta de valor se apoya en la disponibilidad de información de materiales, equipos, actividades e incidencias en un entorno común.
+Foundex presenta ArquiTech como una plataforma digital que centraliza la información de obra y facilita la gestión, supervisión y seguimiento de proyectos de construcción. La demostración combina la Landing Page, la gestión Web por roles y las consultas en Android. La versión actualizada incorpora extractos de dos entrevistas en los que se valoran las funciones revisadas y se proponen mejoras de navegación, filtros de asistencia y retroalimentación del sistema.
 
 </p>
 
 - **Título:** ArquiTech · About-the-Product Intro Video · TB2.
 - **Responsable:** Fabricio Fabian Quispe Barzola (U202320442).
-- **Duración del MP4 local:** 2:09,25. El guion tiene una duración objetivo de 2:30. La fecha de publicación en OneDrive no se acreditó.
-- **Video:** [Ver About-the-Product Intro Video en OneDrive institucional](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202320442_upc_edu_pe/IQCx5meFT3SpS6XN7ktjBha7AVcw5Oc8WRIoFqUVXjYBfxQ?e=gUdlP1).
+- **Duración de la versión publicada en YouTube:** 4:37,57 según los metadatos del reproductor y la pista de video del MP4 local actualizado.
+- **YouTube:** [Ver About-the-Product Intro Video](https://youtu.be/pu3Juefr8Ec).
+- **OneDrive institucional:** [Ver About-the-Product Intro Video](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202320442_upc_edu_pe/IQApgP1uWNxDTbzsg1cZFdSKAQIn6WM9MM711YxEOdKy_Eo?e=olnf43). El enlace fue proporcionado por el responsable. La verificación sin acceso institucional devolvió HTTP 403.
 
 **Figura 274**  
 _Portada de About-the-Product Intro Video · TB2_
@@ -12218,25 +12219,43 @@ _Portada de About-the-Product Intro Video · TB2_
 
 _Nota._ Elaboración propia a partir del video de la entrega TB2.
 
-**Secuencia del video revisado**
+**Secuencia de la versión publicada**
 
-| Inicio aproximado | Contenido corroborado                                                                                                                                                                            |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| 00:00             | Presentación de Foundex y ArquiTech, introducción al problema de coordinación y muestra de la Landing Page.                                                                                      |
-| 00:39             | Perfil Supervisor. Demostración Web con el formulario de materiales y pantallas de asistencia y maquinaria. La narración también describe movimientos, personal, tareas, incidencias y reportes. |
-| 01:05             | Perfil Contratante. Presentación Web de proyectos y maquinaria. La narración explica el acceso al estado, avance, recursos e incidencias para apoyar el seguimiento.                             |
-| 01:31             | Presentación de la aplicación Android en emulador para consultar información de obra.                                                                                                            |
-| 01:52             | Cierre promocional con invitación a visitar el sitio de ArquiTech.                                                                                                                               |
+| Inicio aproximado | Contenido |
+| --- | --- |
+| 00:05 | Presentación de Foundex y ArquiTech; coordinación de obras, control de recursos y actualización de información. |
+| 00:33 | Supervisor. Gestión Web de materiales y movimientos, personal, asistencia, tareas, maquinaria, incidencias y reportes. |
+| 01:03 | Contratante. Consulta de proyectos, avance, recursos, maquinaria e incidencias para facilitar el seguimiento y la toma de decisiones. |
+| 01:30 | ArquiTech para Android. Acceso a la información de obra desde dispositivos móviles con conexión a Internet. |
+| 01:58 | Cierre promocional y transición a la intervención del supervisor; se comentan funciones y valoraciones. |
+| 02:28 | Valoraciones del supervisor. El bloque incluye sugerencias sobre los filtros de asistencia y el estado de carga de trabajadores. |
+| 02:57 | Recomendación del supervisor y transición a la intervención del contratante. |
+| 03:26 | Valoraciones del contratante sobre acceso Web, avance, maquinaria, materiales e incidencias. |
+| 03:52 | Sugerencia de orientación inicial y recomendación del contratante. |
+| 04:21 | Cierre de la conversación sobre Web, Mobile y la propuesta comercial. |
+
+**Opiniones y valoraciones complementarias**
 
 <p align="justify">
 
-El guion ilustra la consistencia del inventario con una entrada de 200 bolsas sobre 620 disponibles y el seguimiento con Torre Residencial Norte al 62 % y un equipo en mantenimiento. P1 y P6 respaldan estos casos como comprobaciones técnicas. El montaje revisado muestra pantallas de uso y narra los beneficios por rol. Las intervenciones de Supervisor y Contratante del guion son representaciones funcionales y no se acreditaron como opiniones independientes de los segmentos.
+Según la síntesis comunicada por el responsable, ambos participantes consideraron la plataforma fácil de usar, intuitiva y adecuada para las actividades representadas. El supervisor destacó la consulta y la gestión de información de obra, y planteó mejorar los filtros de asistencia y la retroalimentación durante la carga de trabajadores. El contratante valoró la consulta de avance, equipos, materiales e incidencias, y propuso reforzar la orientación inicial. El cotejo del audio con los MP4 de entrevista identificó fragmentos de S03 y C03. Se registran como intervenciones expresadas en los recorridos representados y no amplían la muestra de participantes. La pertenencia profesional a los segmentos y la autorización individual de difusión no se corroboraron por separado.
+
+</p>
+
+| Segmento representado | Valoraciones expresadas sobre 7 | Recomendación sobre 10 |
+| --- | --- | --- |
+| Supervisor de obra | Propuesta de valor 7; beneficios 6; plan 7; acceso a la obra 7; asistencia 6; historial 5; asignación 6; priorización 7; incidencias 6; reportes 7; consulta móvil de personal 6. | Entre 8 y 9. |
+| Contratante de empresa privada | Propuesta de valor 7; plan 6; solicitud de demostración 6; acceso Web 7; avance 7; maquinaria 7; materiales 6; incidencias 7. | 9. |
+
+<p align="justify">
+
+Las valoraciones corresponden al audio de los extractos y a la transcripción cotejada. El historial de asistencia se calificó con 5/7 en la intervención grabada. Las puntuaciones de reportes y consultas móviles del contratante no se incorporan porque no se recuperaron con suficiente claridad. Los valores no se agregan como mediciones SEQ autónomas ni se emplean para contrastar H01–H10.
 
 </p>
 
 <p align="justify">
 
-El MP4 local cumple la duración de 1 a 3 minutos del Anexo C. La revisión corrobora el enfoque promocional y las escenas de uso. El enlace institucional y la portada se mantienen en el informe. Quedan por acreditar una opinión por segmento, la publicación en YouTube y la inserción en la [Landing Page pública](https://upc-1asi0732-202620-9112-arquitech.github.io/ArquiTech-LandingPage/).
+El Anexo C exige entre 1 y 3 minutos. La versión publicada excede el límite. Se preparó un recorte local de 2:51,45 que conserva la demostración de Web y Android y una intervención por segmento. Su duración no se atribuye a los enlaces vigentes. El cierre del requisito requiere publicar el recorte y reemplazar las referencias al video largo.
 
 </p>
 
