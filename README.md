@@ -12578,7 +12578,7 @@ Como parte de la evidencia correspondiente a la entrega TB2, se adjunta el video
 
 </p>
 
-**Video de exposición TB2 (Microsoft Stream, OneDrive institucional):**  
+**Video de exposición TB2 (Microsoft Stream):**  
 [Exposición TB2 - ArquiTech](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202411567_upc_edu_pe/IQAej-8ulqGyRZCFyt_UAkuGAUHRhFSAc2AAzk5QXH3AYBc?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=ZwvcvH)
 
 **Video de exposición TB2 (YouTube):**  
