@@ -12213,13 +12213,28 @@ Foundex presenta ArquiTech como una plataforma digital que centraliza la informa
 - **Duración de la versión publicada en YouTube:** 4:37,57 según los metadatos del reproductor y la pista de video del MP4 local actualizado.
 - **YouTube:** [Ver About-the-Product Intro Video](https://youtu.be/pu3Juefr8Ec).
 - **OneDrive institucional:** [Ver About-the-Product Intro Video](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202320442_upc_edu_pe/IQApgP1uWNxDTbzsg1cZFdSKAQIn6WM9MM711YxEOdKy_Eo?e=olnf43). El enlace fue proporcionado por el responsable. La verificación sin acceso institucional devolvió HTTP 403.
+- **Landing Page:** [Descubre ArquiTech en acción](https://upc-1asi0732-202620-9112-arquitech.github.io/ArquiTech-LandingPage/#about-the-product).
 
 **Figura 274**  
-_Portada de About-the-Product Intro Video · TB2_
+_Portada de About-the-Product Intro Video y evidencia de inserción en la Landing Page · TB2_
 
 <p align="center"><img src="assets/chapter-8/tb2/ArquiTech-TB2-About-the-Product-Intro-Video.png" width="800" alt="Portada de ArquiTech para About-the-Product Intro Video"></p>
 
-_Nota._ Elaboración propia a partir del video de la entrega TB2.
+<p align="center"><em>(a) Portada del video.</em></p>
+
+<p align="center"><img src="assets/chapter-8/tb2/ArquiTech-TB2-About-the-Product-Landing-Desktop.png" width="800" alt="Reproducción del video de ArquiTech en la Landing Page pública a 1366 píxeles"></p>
+<p align="center"><em>(b) Reproducción en la Landing Page pública, vista de escritorio.</em></p>
+
+<p align="center"><img src="assets/chapter-8/tb2/ArquiTech-TB2-About-the-Product-Landing-Mobile.png" width="360" alt="Sección audiovisual de la Landing Page pública en móvil a 390 píxeles"></p>
+<p align="center"><em>(c) Reproductor y enlace alternativo en la vista móvil.</em></p>
+
+_Nota._ Elaboración propia. Portada del video y capturas de la Landing Page pública correspondientes al [despliegue de GitHub Pages](https://github.com/UPC-1ASI0732-202620-9112-ArquiTech/ArquiTech-LandingPage/actions/runs/46795252671) del commit `bd490b6`.
+
+<p align="justify">
+
+La sección audiovisual está ubicada entre la presentación de funcionalidades y el plan del servicio. Utiliza el reproductor de YouTube en modo de privacidad mejorada, con carga diferida, relación 16:9, título accesible, pantalla completa y enlace alternativo. La verificación en producción confirmó el inicio de reproducción, los textos en español e inglés y la ausencia de desbordamiento horizontal a 1920, 1366, 768, 375 y 390 píxeles. La sección pertenece a la portada pública y se mantiene fuera de las condiciones del experimento EC10.
+
+</p>
 
 **Secuencia de la versión publicada**
 
