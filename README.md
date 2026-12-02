@@ -87,6 +87,7 @@ Quispe Barzola, Fabricio Fabian - U202320442
 |  4.17   | 01/12/2026 | Garcia Cerpa, Braden Raid         | <span style="display:block; text-align:justify;">Tablero de Trello público con las listas del Sprint TB2: estados de las tareas TB2-T45 a TB2-T48, nueva tarea TB2-T49 y tres capturas del Sprint TB2 y del To-Be Product Backlog - TB2 en 8.3.3.1.</span>                                                                                                                                                                                                                                                                                                                 |
 |  4.18   | 01/12/2026 | Quispe Barzola, Fabricio Fabian   | <span style="display:block; text-align:justify;">Actualización de About-the-Product Intro Video con los enlaces de OneDrive y YouTube, las intervenciones por segmento y sus implicaciones heurísticas, y evidencia del reproductor desplegado en la Landing Page. Se deja constancia del límite de duración del Anexo C y del recorte pendiente de publicación.</span> |
 |  4.19   | 01/12/2026 | Garcia Cerpa, Braden Raid         | <span style="display:block; text-align:justify;">Enlace a la sección Nosotros de la Landing Page, donde se incrusta el Video About-the-Team.</span> |
+|  4.20   | 01/12/2026 | Quispe Barzola, Fabricio Fabian   | <span style="display:block; text-align:justify;">Sustitución del About-the-Product Intro Video por la edición de 2:51,45 en YouTube, OneDrive y la Landing Page. Actualización de la secuencia audiovisual y verificación del límite de duración del Anexo C.</span> |
 
 # Project Report Collaboration Insights
 
@@ -12212,9 +12213,9 @@ Foundex presenta ArquiTech como una plataforma digital que centraliza la informa
 
 - **Título:** ArquiTech · About-the-Product Intro Video · TB2.
 - **Responsable:** Fabricio Fabian Quispe Barzola (U202320442).
-- **Duración de la versión publicada en YouTube:** 4:37,57 según los metadatos del reproductor y la pista de video del MP4 local actualizado.
-- **YouTube:** [Ver About-the-Product Intro Video](https://youtu.be/pu3Juefr8Ec).
-- **OneDrive institucional:** [Ver About-the-Product Intro Video](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202320442_upc_edu_pe/IQApgP1uWNxDTbzsg1cZFdSKAQIn6WM9MM711YxEOdKy_Eo?e=olnf43). El enlace fue proporcionado por el responsable. La verificación sin acceso institucional devolvió HTTP 403.
+- **Duración de la edición publicada en YouTube:** 2:51,45 (2:52 en el contador del reproductor).
+- **YouTube:** [Ver el About-the-Product Intro Video recortado](https://youtu.be/Les0B-XiSuE).
+- **OneDrive institucional:** [Ver el About-the-Product Intro Video recortado](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202320442_upc_edu_pe/IQCMt_yEei-5RJxct6upIZ5XAeqA6JTytMpN0vqTLEBLnuA?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=RDxsD3). El enlace fue proporcionado por el responsable. La verificación sin acceso institucional devolvió HTTP 403.
 - **Landing Page:** [Descubre ArquiTech en acción](https://upc-1asi0732-202620-9112-arquitech.github.io/ArquiTech-LandingPage/#about-the-product).
 
 **Figura 274**  
@@ -12230,11 +12231,11 @@ _Portada de About-the-Product Intro Video y evidencia de inserción en la Landin
 <p align="center"><img src="assets/chapter-8/tb2/ArquiTech-TB2-About-the-Product-Landing-Mobile.png" width="360" alt="Sección audiovisual de la Landing Page pública en móvil a 390 píxeles"></p>
 <p align="center"><em>(c) Reproductor y enlace alternativo en la vista móvil.</em></p>
 
-_Nota._ Elaboración propia. Portada del video y capturas de la Landing Page pública correspondientes al [despliegue de GitHub Pages](https://github.com/UPC-1ASI0732-202620-9112-ArquiTech/ArquiTech-LandingPage/actions/runs/46795252671) del commit `bd490b6`.
+_Nota._ Elaboración propia. Portada del video vigente y capturas históricas de la edición anterior en la Landing Page pública, correspondientes al [despliegue de GitHub Pages](https://github.com/UPC-1ASI0732-202620-9112-ArquiTech/ArquiTech-LandingPage/actions/runs/46795252671) del commit `bd490b6`.
 
 <p align="justify">
 
-La sección audiovisual está ubicada entre la presentación de funcionalidades y el plan del servicio. Utiliza el reproductor de YouTube en modo de privacidad mejorada, con carga diferida, relación 16:9, título accesible, pantalla completa y enlace alternativo. La verificación en producción confirmó el inicio de reproducción, los textos en español e inglés y la ausencia de desbordamiento horizontal a 1920, 1366, 768, 375 y 390 píxeles. La sección pertenece a la portada pública y se mantiene fuera de las condiciones del experimento EC10.
+La sección audiovisual está ubicada dentro de Producto, debajo de los tres cuadros y antes del plan del servicio. Utiliza el reproductor de YouTube en modo de privacidad mejorada, con carga diferida, relación 16:9, título accesible, pantalla completa y enlace alternativo. La verificación en producción confirmó el inicio de reproducción, los textos en español e inglés y la ausencia de desbordamiento horizontal a 1920, 1366, 768, 375 y 390 píxeles. La sección pertenece a la portada pública y se mantiene fuera de las condiciones del experimento EC10.
 
 </p>
 
@@ -12246,12 +12247,10 @@ La sección audiovisual está ubicada entre la presentación de funcionalidades 
 | 00:33 | Supervisor. Gestión Web de materiales y movimientos, personal, asistencia, tareas, maquinaria, incidencias y reportes. |
 | 01:03 | Contratante. Consulta de proyectos, avance, recursos, maquinaria e incidencias para facilitar el seguimiento y la toma de decisiones. |
 | 01:30 | ArquiTech para Android. Acceso a la información de obra desde dispositivos móviles con conexión a Internet. |
-| 01:58 | Cierre promocional y transición a la intervención del supervisor; se comentan funciones y valoraciones. |
-| 02:28 | Valoraciones del supervisor. El bloque incluye sugerencias sobre los filtros de asistencia y el estado de carga de trabajadores. |
-| 02:57 | Recomendación del supervisor y transición a la intervención del contratante. |
-| 03:26 | Valoraciones del contratante sobre acceso Web, avance, maquinaria, materiales e incidencias. |
-| 03:52 | Sugerencia de orientación inicial y recomendación del contratante. |
-| 04:21 | Cierre de la conversación sobre Web, Mobile y la propuesta comercial. |
+| 01:58 | Cierre de la presentación promocional. |
+| 02:05 | Intervención del supervisor sobre los filtros de asistencia y el estado de carga de trabajadores. |
+| 02:19 | Intervención del contratante sobre la orientación inicial. |
+| 02:35 | Cierre sobre las funcionalidades Web y Mobile y la propuesta comercial. |
 
 **Opiniones y valoraciones complementarias**
 
@@ -12268,13 +12267,13 @@ Según la síntesis comunicada por el responsable, ambos participantes considera
 
 <p align="justify">
 
-Las valoraciones corresponden al audio de los extractos y a la transcripción cotejada. El historial de asistencia se calificó con 5/7 en la intervención grabada. Las puntuaciones de reportes y consultas móviles del contratante no se incorporan porque no se recuperaron con suficiente claridad. Los valores no se agregan como mediciones SEQ autónomas ni se emplean para contrastar H01–H10.
+Las valoraciones corresponden a las grabaciones de las entrevistas de origen y a la transcripción cotejada. La edición publicada conserva las sugerencias de mejora de ambos segmentos. El historial de asistencia se calificó con 5/7 en la intervención grabada. Las puntuaciones de reportes y consultas móviles del contratante no se incorporan porque no se recuperaron con suficiente claridad. Los valores no se agregan como mediciones SEQ autónomas ni se emplean para contrastar H01–H10.
 
 </p>
 
 <p align="justify">
 
-El Anexo C exige entre 1 y 3 minutos. La versión publicada excede el límite. Se preparó un recorte local de 2:51,45 que conserva la demostración de Web y Android y una intervención por segmento. Su duración no se atribuye a los enlaces vigentes. El cierre del requisito requiere publicar el recorte y reemplazar las referencias al video largo.
+El Anexo C exige entre 1 y 3 minutos. La edición publicada en YouTube dura 2:51,45 y cumple ese límite. Conserva la demostración de Web y Android y una intervención por segmento.
 
 </p>
 
